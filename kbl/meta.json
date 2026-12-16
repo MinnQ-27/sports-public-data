@@ -1,0 +1,11 @@
+{
+  "mode": "pregame",
+  "source": "KBL_LIVE_API",
+  "sync_message": "KBL 1군 정규리그 공식 API 동기화 완료 (10개 구단, 32경기 · D리그 제외)",
+  "batch_label": "평일 18:00 선발 명단 반영 & AI 예측 갱신 (1군 정규리그)",
+  "is_holiday_or_weekend": false,
+  "updated_at_kst": "2026-12-16 15:17 KST",
+  "schedule_policy": "평일 18:00 · 주말/공휴일 12:00, 16:00 선발 반영 | 매일 22:00 결과 정산",
+  "teams_count": 10,
+  "games_count": 32
+}

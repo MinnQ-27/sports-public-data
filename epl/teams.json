@@ -1,0 +1,2202 @@
+[
+  {
+    "code": "ARS",
+    "name": "아스널 FC",
+    "short_name": "아스널",
+    "city": "런던",
+    "primary_color": "#EF0107",
+    "secondary_color": "#063672",
+    "rank": 1,
+    "played": 15,
+    "wins": 10,
+    "draws": 4,
+    "losses": 1,
+    "points": 34,
+    "win_pct": 0.667,
+    "home_wins": 6,
+    "home_draws": 2,
+    "home_losses": 0,
+    "away_wins": 5,
+    "away_draws": 1,
+    "away_losses": 2,
+    "avg_scored": 1.67,
+    "avg_conceded": 0.8,
+    "xg_for": 1.6,
+    "xg_against": 0.77,
+    "streak": "3연승",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "BOU",
+        "opponent_name": "본머스",
+        "is_home": true,
+        "scored": 4,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-07",
+        "opponent_code": "TOT",
+        "opponent_name": "토트넘",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "BRE",
+        "opponent_name": "브렌트포드",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-30",
+        "opponent_code": "MCI",
+        "opponent_name": "맨시티",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "ars-1",
+        "name": "부카요 사카",
+        "position": "RW",
+        "goals": 9,
+        "assists": 8,
+        "xg_per90": 0.58,
+        "rating": 7.82,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ars-2",
+        "name": "빅토르 요케레스",
+        "position": "ST",
+        "goals": 11,
+        "assists": 2,
+        "xg_per90": 0.69,
+        "rating": 7.54,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ars-3",
+        "name": "마르틴 외데고르",
+        "position": "CAM",
+        "goals": 4,
+        "assists": 7,
+        "xg_per90": 0.34,
+        "rating": 7.61,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ars-4",
+        "name": "가브리엘 마갈량이스",
+        "position": "CB",
+        "goals": 3,
+        "assists": 0,
+        "xg_per90": 0.14,
+        "rating": 7.42,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "MCI",
+    "name": "맨체스터 시티",
+    "short_name": "맨시티",
+    "city": "맨체스터",
+    "primary_color": "#6CABDD",
+    "secondary_color": "#1C2C5B",
+    "rank": 2,
+    "played": 15,
+    "wins": 8,
+    "draws": 4,
+    "losses": 3,
+    "points": 28,
+    "win_pct": 0.533,
+    "home_wins": 5,
+    "home_draws": 2,
+    "home_losses": 1,
+    "away_wins": 4,
+    "away_draws": 1,
+    "away_losses": 3,
+    "avg_scored": 2.0,
+    "avg_conceded": 1.33,
+    "xg_for": 1.92,
+    "xg_against": 1.28,
+    "streak": "1패",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "CHE",
+        "opponent_name": "첼시",
+        "is_home": true,
+        "scored": 3,
+        "conceded": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "BRE",
+        "opponent_name": "브렌트포드",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "LEE",
+        "opponent_name": "리즈",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-30",
+        "opponent_code": "ARS",
+        "opponent_name": "아스널",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "mci-1",
+        "name": "엘링 홀란",
+        "position": "ST",
+        "goals": 13,
+        "assists": 2,
+        "xg_per90": 0.85,
+        "rating": 7.64,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "mci-2",
+        "name": "필 포든",
+        "position": "RW/CAM",
+        "goals": 6,
+        "assists": 4,
+        "xg_per90": 0.43,
+        "rating": 7.28,
+        "form_trend": "COLD",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "mci-3",
+        "name": "오마르 마르무시",
+        "position": "LW",
+        "goals": 5,
+        "assists": 4,
+        "xg_per90": 0.44,
+        "rating": 7.21,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "mci-4",
+        "name": "로드리",
+        "position": "CDM",
+        "goals": 1,
+        "assists": 2,
+        "xg_per90": 0.15,
+        "rating": 7.12,
+        "form_trend": "COLD",
+        "status": "OUT"
+      }
+    ]
+  },
+  {
+    "code": "BHA",
+    "name": "브라이튼 앤 호브 알비온",
+    "short_name": "브라이튼",
+    "city": "브라이튼",
+    "primary_color": "#0057B8",
+    "secondary_color": "#FFCD00",
+    "rank": 3,
+    "played": 15,
+    "wins": 8,
+    "draws": 3,
+    "losses": 4,
+    "points": 27,
+    "win_pct": 0.533,
+    "home_wins": 3,
+    "home_draws": 3,
+    "home_losses": 2,
+    "away_wins": 3,
+    "away_draws": 3,
+    "away_losses": 2,
+    "avg_scored": 1.87,
+    "avg_conceded": 0.73,
+    "xg_for": 1.8,
+    "xg_against": 0.7,
+    "streak": "1패",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "EVE",
+        "opponent_name": "에버튼",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "NFO",
+        "opponent_name": "노팅엄",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "BOU",
+        "opponent_name": "본머스",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "NEW",
+        "opponent_name": "뉴캐슬",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 1,
+        "result": "L"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "bha-1",
+        "name": "미토마 카오루",
+        "position": "LW",
+        "goals": 5,
+        "assists": 4,
+        "xg_per90": 0.36,
+        "rating": 7.21,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bha-2",
+        "name": "대니 웰백",
+        "position": "ST",
+        "goals": 6,
+        "assists": 2,
+        "xg_per90": 0.44,
+        "rating": 7.14,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bha-3",
+        "name": "얀쿠바 민테",
+        "position": "RW",
+        "goals": 4,
+        "assists": 4,
+        "xg_per90": 0.31,
+        "rating": 7.08,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bha-4",
+        "name": "카를로스 발레바",
+        "position": "CDM",
+        "goals": 2,
+        "assists": 2,
+        "xg_per90": 0.14,
+        "rating": 7.16,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "LIV",
+    "name": "리버풀 FC",
+    "short_name": "리버풀",
+    "city": "리버풀",
+    "primary_color": "#C8102E",
+    "secondary_color": "#00B2A9",
+    "rank": 4,
+    "played": 15,
+    "wins": 7,
+    "draws": 5,
+    "losses": 3,
+    "points": 26,
+    "win_pct": 0.467,
+    "home_wins": 6,
+    "home_draws": 1,
+    "home_losses": 1,
+    "away_wins": 5,
+    "away_draws": 1,
+    "away_losses": 2,
+    "avg_scored": 1.4,
+    "avg_conceded": 1.0,
+    "xg_for": 1.34,
+    "xg_against": 0.96,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "LEE",
+        "opponent_name": "리즈",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent_code": "CHE",
+        "opponent_name": "첼시",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "SUN",
+        "opponent_name": "선덜랜드",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "EVE",
+        "opponent_name": "에버튼",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "liv-1",
+        "name": "모하메드 살라",
+        "position": "RW",
+        "goals": 12,
+        "assists": 9,
+        "xg_per90": 0.72,
+        "rating": 7.91,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "liv-2",
+        "name": "알렉산더 이삭",
+        "position": "ST",
+        "goals": 9,
+        "assists": 3,
+        "xg_per90": 0.64,
+        "rating": 7.48,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "liv-3",
+        "name": "플로리안 비르츠",
+        "position": "CAM",
+        "goals": 5,
+        "assists": 7,
+        "xg_per90": 0.41,
+        "rating": 7.52,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "liv-4",
+        "name": "버질 판 다이크",
+        "position": "CB",
+        "goals": 2,
+        "assists": 1,
+        "xg_per90": 0.11,
+        "rating": 7.45,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "BRE",
+    "name": "브렌트포드 FC",
+    "short_name": "브렌트포드",
+    "city": "런던",
+    "primary_color": "#E30613",
+    "secondary_color": "#111111",
+    "rank": 5,
+    "played": 15,
+    "wins": 6,
+    "draws": 7,
+    "losses": 2,
+    "points": 25,
+    "win_pct": 0.4,
+    "home_wins": 4,
+    "home_draws": 1,
+    "home_losses": 3,
+    "away_wins": 3,
+    "away_draws": 1,
+    "away_losses": 4,
+    "avg_scored": 1.87,
+    "avg_conceded": 0.87,
+    "xg_for": 1.8,
+    "xg_against": 0.84,
+    "streak": "1패",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "FUL",
+        "opponent_name": "풀럼",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "MCI",
+        "opponent_name": "맨시티",
+        "is_home": true,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "ARS",
+        "opponent_name": "아스널",
+        "is_home": true,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "MUN",
+        "opponent_name": "맨유",
+        "is_home": false,
+        "scored": 4,
+        "conceded": 0,
+        "result": "W"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "bre-1",
+        "name": "브라이언 음뵈모",
+        "position": "RW",
+        "goals": 10,
+        "assists": 3,
+        "xg_per90": 0.52,
+        "rating": 7.42,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bre-2",
+        "name": "요아네 위사",
+        "position": "ST",
+        "goals": 9,
+        "assists": 2,
+        "xg_per90": 0.56,
+        "rating": 7.34,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bre-3",
+        "name": "미켈 담스고르",
+        "position": "CAM",
+        "goals": 2,
+        "assists": 6,
+        "xg_per90": 0.22,
+        "rating": 7.19,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bre-4",
+        "name": "네이선 콜린스",
+        "position": "CB",
+        "goals": 2,
+        "assists": 1,
+        "xg_per90": 0.11,
+        "rating": 7.05,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "HUL",
+    "name": "헐 시티 AFC",
+    "short_name": "헐 시티",
+    "city": "헐",
+    "primary_color": "#F5A12D",
+    "secondary_color": "#111111",
+    "rank": 6,
+    "played": 15,
+    "wins": 6,
+    "draws": 6,
+    "losses": 3,
+    "points": 24,
+    "win_pct": 0.4,
+    "home_wins": 3,
+    "home_draws": 3,
+    "home_losses": 1,
+    "away_wins": 3,
+    "away_draws": 3,
+    "away_losses": 2,
+    "avg_scored": 1.4,
+    "avg_conceded": 0.93,
+    "xg_for": 1.34,
+    "xg_against": 0.89,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-15",
+        "opponent_code": "TOT",
+        "opponent_name": "토트넘",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "BOU",
+        "opponent_name": "본머스",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "NFO",
+        "opponent_name": "노팅엄",
+        "is_home": true,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "CRY",
+        "opponent_name": "팰리스",
+        "is_home": false,
+        "scored": 3,
+        "conceded": 2,
+        "result": "W"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "hul-1",
+        "name": "리암 델랍/조 겔하르트",
+        "position": "ST",
+        "goals": 7,
+        "assists": 2,
+        "xg_per90": 0.45,
+        "rating": 7.28,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "hul-2",
+        "name": "아부 카마라",
+        "position": "RW",
+        "goals": 4,
+        "assists": 3,
+        "xg_per90": 0.31,
+        "rating": 7.12,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "hul-3",
+        "name": "구스타보 푸에르타",
+        "position": "CM",
+        "goals": 2,
+        "assists": 4,
+        "xg_per90": 0.16,
+        "rating": 7.09,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "hul-4",
+        "name": "찰리 휴즈",
+        "position": "CB",
+        "goals": 1,
+        "assists": 0,
+        "xg_per90": 0.08,
+        "rating": 7.15,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "LEE",
+    "name": "리즈 유나이티드",
+    "short_name": "리즈",
+    "city": "리즈",
+    "primary_color": "#1D428A",
+    "secondary_color": "#FFCD00",
+    "rank": 7,
+    "played": 15,
+    "wins": 6,
+    "draws": 6,
+    "losses": 3,
+    "points": 24,
+    "win_pct": 0.4,
+    "home_wins": 2,
+    "home_draws": 2,
+    "home_losses": 4,
+    "away_wins": 1,
+    "away_draws": 3,
+    "away_losses": 4,
+    "avg_scored": 1.27,
+    "avg_conceded": 0.8,
+    "xg_for": 1.22,
+    "xg_against": 0.77,
+    "streak": "2연패",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "LIV",
+        "opponent_name": "리버풀",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "IPS",
+        "opponent_name": "입스위치",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "MCI",
+        "opponent_name": "맨시티",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "COV",
+        "opponent_name": "코벤트리",
+        "is_home": true,
+        "scored": 3,
+        "conceded": 0,
+        "result": "W"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "lee-1",
+        "name": "다니엘 제임스",
+        "position": "RW",
+        "goals": 5,
+        "assists": 3,
+        "xg_per90": 0.33,
+        "rating": 6.95,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "lee-2",
+        "name": "조엘 피루",
+        "position": "ST",
+        "goals": 5,
+        "assists": 1,
+        "xg_per90": 0.39,
+        "rating": 6.88,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "lee-3",
+        "name": "다나카 아오",
+        "position": "CM",
+        "goals": 2,
+        "assists": 3,
+        "xg_per90": 0.16,
+        "rating": 7.04,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "lee-4",
+        "name": "일란 멜리에",
+        "position": "GK",
+        "goals": 0,
+        "assists": 0,
+        "xg_per90": 0.0,
+        "rating": 6.72,
+        "form_trend": "COLD",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "CHE",
+    "name": "첼시 FC",
+    "short_name": "첼시",
+    "city": "런던",
+    "primary_color": "#034694",
+    "secondary_color": "#DBA111",
+    "rank": 8,
+    "played": 15,
+    "wins": 7,
+    "draws": 2,
+    "losses": 6,
+    "points": 23,
+    "win_pct": 0.467,
+    "home_wins": 6,
+    "home_draws": 2,
+    "home_losses": 0,
+    "away_wins": 4,
+    "away_draws": 1,
+    "away_losses": 3,
+    "avg_scored": 2.0,
+    "avg_conceded": 1.8,
+    "xg_for": 1.92,
+    "xg_against": 1.73,
+    "streak": "4연승",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "MCI",
+        "opponent_name": "맨시티",
+        "is_home": false,
+        "scored": 3,
+        "conceded": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-05",
+        "opponent_code": "LIV",
+        "opponent_name": "리버풀",
+        "is_home": true,
+        "scored": 3,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "CRY",
+        "opponent_name": "팰리스",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent_code": "NFO",
+        "opponent_name": "노팅엄",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 3,
+        "result": "L"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "che-1",
+        "name": "콜 파머",
+        "position": "CAM",
+        "goals": 11,
+        "assists": 7,
+        "xg_per90": 0.66,
+        "rating": 7.88,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "che-2",
+        "name": "주앙 페드루",
+        "position": "ST",
+        "goals": 8,
+        "assists": 4,
+        "xg_per90": 0.54,
+        "rating": 7.39,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "che-3",
+        "name": "엔소 페르난데스",
+        "position": "CM",
+        "goals": 4,
+        "assists": 6,
+        "xg_per90": 0.25,
+        "rating": 7.36,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "che-4",
+        "name": "모이세스 카이세도",
+        "position": "CDM",
+        "goals": 2,
+        "assists": 3,
+        "xg_per90": 0.12,
+        "rating": 7.44,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "AVL",
+    "name": "아스톤 빌라",
+    "short_name": "빌라",
+    "city": "버밍엄",
+    "primary_color": "#670E36",
+    "secondary_color": "#95BFE5",
+    "rank": 9,
+    "played": 15,
+    "wins": 5,
+    "draws": 7,
+    "losses": 3,
+    "points": 22,
+    "win_pct": 0.333,
+    "home_wins": 5,
+    "home_draws": 2,
+    "home_losses": 1,
+    "away_wins": 3,
+    "away_draws": 1,
+    "away_losses": 4,
+    "avg_scored": 1.8,
+    "avg_conceded": 1.53,
+    "xg_for": 1.73,
+    "xg_against": 1.47,
+    "streak": "1패",
+    "recent_games": [
+      {
+        "date": "2026-12-14",
+        "opponent_code": "COV",
+        "opponent_name": "코벤트리",
+        "is_home": false,
+        "scored": 6,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "CRY",
+        "opponent_name": "팰리스",
+        "is_home": true,
+        "scored": 3,
+        "conceded": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "EVE",
+        "opponent_name": "에버튼",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "IPS",
+        "opponent_name": "입스위치",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "avl-1",
+        "name": "올리 왓킨스",
+        "position": "ST",
+        "goals": 8,
+        "assists": 4,
+        "xg_per90": 0.57,
+        "rating": 7.26,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "avl-2",
+        "name": "모건 로저스",
+        "position": "CAM",
+        "goals": 6,
+        "assists": 4,
+        "xg_per90": 0.38,
+        "rating": 7.29,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "avl-3",
+        "name": "유리 틸레만스",
+        "position": "CM",
+        "goals": 2,
+        "assists": 5,
+        "xg_per90": 0.19,
+        "rating": 7.18,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "avl-4",
+        "name": "에밀리아노 마르티네스",
+        "position": "GK",
+        "goals": 0,
+        "assists": 0,
+        "xg_per90": 0.0,
+        "rating": 7.15,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "NEW",
+    "name": "뉴캐슬 유나이티드",
+    "short_name": "뉴캐슬",
+    "city": "뉴캐슬",
+    "primary_color": "#241F20",
+    "secondary_color": "#41B6E6",
+    "rank": 10,
+    "played": 15,
+    "wins": 6,
+    "draws": 4,
+    "losses": 5,
+    "points": 22,
+    "win_pct": 0.4,
+    "home_wins": 4,
+    "home_draws": 2,
+    "home_losses": 2,
+    "away_wins": 3,
+    "away_draws": 2,
+    "away_losses": 3,
+    "avg_scored": 1.4,
+    "avg_conceded": 1.33,
+    "xg_for": 1.34,
+    "xg_against": 1.28,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "IPS",
+        "opponent_name": "입스위치",
+        "is_home": false,
+        "scored": 3,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "SUN",
+        "opponent_name": "선덜랜드",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 1,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "MUN",
+        "opponent_name": "맨유",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "BHA",
+        "opponent_name": "브라이튼",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 0,
+        "result": "W"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "new-1",
+        "name": "앤서니 고든",
+        "position": "LW",
+        "goals": 7,
+        "assists": 5,
+        "xg_per90": 0.44,
+        "rating": 7.33,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "new-2",
+        "name": "브루노 기마랑이스",
+        "position": "CM",
+        "goals": 3,
+        "assists": 6,
+        "xg_per90": 0.21,
+        "rating": 7.41,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "new-3",
+        "name": "하비 반스",
+        "position": "RW",
+        "goals": 5,
+        "assists": 2,
+        "xg_per90": 0.37,
+        "rating": 7.12,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "new-4",
+        "name": "산드로 토날리",
+        "position": "CM",
+        "goals": 2,
+        "assists": 3,
+        "xg_per90": 0.16,
+        "rating": 7.24,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "BOU",
+    "name": "AFC 본머스",
+    "short_name": "본머스",
+    "city": "본머스",
+    "primary_color": "#DA291C",
+    "secondary_color": "#111111",
+    "rank": 11,
+    "played": 15,
+    "wins": 6,
+    "draws": 4,
+    "losses": 5,
+    "points": 22,
+    "win_pct": 0.4,
+    "home_wins": 4,
+    "home_draws": 2,
+    "home_losses": 2,
+    "away_wins": 3,
+    "away_draws": 2,
+    "away_losses": 3,
+    "avg_scored": 1.4,
+    "avg_conceded": 1.4,
+    "xg_for": 1.34,
+    "xg_against": 1.34,
+    "streak": "1무",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "ARS",
+        "opponent_name": "아스널",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 4,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "HUL",
+        "opponent_name": "헐 시티",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "BHA",
+        "opponent_name": "브라이튼",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "FUL",
+        "opponent_name": "풀럼",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "bou-1",
+        "name": "앙투안 세메뇨",
+        "position": "RW",
+        "goals": 7,
+        "assists": 3,
+        "xg_per90": 0.42,
+        "rating": 7.31,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bou-2",
+        "name": "에바니우송",
+        "position": "ST",
+        "goals": 6,
+        "assists": 2,
+        "xg_per90": 0.48,
+        "rating": 7.14,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bou-3",
+        "name": "저스틴 클라위베르트",
+        "position": "CAM",
+        "goals": 5,
+        "assists": 3,
+        "xg_per90": 0.39,
+        "rating": 7.19,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "bou-4",
+        "name": "밀로시 케르케즈",
+        "position": "LB",
+        "goals": 1,
+        "assists": 4,
+        "xg_per90": 0.11,
+        "rating": 7.22,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "TOT",
+    "name": "토트넘 홋스퍼",
+    "short_name": "토트넘",
+    "city": "런던",
+    "primary_color": "#132257",
+    "secondary_color": "#00AEEF",
+    "rank": 12,
+    "played": 15,
+    "wins": 5,
+    "draws": 5,
+    "losses": 5,
+    "points": 20,
+    "win_pct": 0.333,
+    "home_wins": 4,
+    "home_draws": 1,
+    "home_losses": 3,
+    "away_wins": 3,
+    "away_draws": 1,
+    "away_losses": 4,
+    "avg_scored": 1.07,
+    "avg_conceded": 1.0,
+    "xg_for": 1.03,
+    "xg_against": 0.96,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-15",
+        "opponent_code": "HUL",
+        "opponent_name": "헐 시티",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-07",
+        "opponent_code": "ARS",
+        "opponent_name": "아스널",
+        "is_home": true,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-04",
+        "opponent_code": "FUL",
+        "opponent_name": "풀럼",
+        "is_home": true,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "SUN",
+        "opponent_name": "선덜랜드",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 0,
+        "result": "W"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "tot-1",
+        "name": "도미닉 솔란케",
+        "position": "ST",
+        "goals": 8,
+        "assists": 3,
+        "xg_per90": 0.54,
+        "rating": 7.25,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "tot-2",
+        "name": "브레넌 존슨",
+        "position": "RW",
+        "goals": 7,
+        "assists": 2,
+        "xg_per90": 0.45,
+        "rating": 7.18,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "tot-3",
+        "name": "제임스 매디슨",
+        "position": "CAM",
+        "goals": 6,
+        "assists": 5,
+        "xg_per90": 0.39,
+        "rating": 7.36,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "tot-4",
+        "name": "미키 판 더 펜",
+        "position": "CB",
+        "goals": 1,
+        "assists": 0,
+        "xg_per90": 0.08,
+        "rating": 7.12,
+        "form_trend": "COLD",
+        "status": "GTD"
+      }
+    ]
+  },
+  {
+    "code": "EVE",
+    "name": "에버튼 FC",
+    "short_name": "에버튼",
+    "city": "리버풀",
+    "primary_color": "#003399",
+    "secondary_color": "#F59E0B",
+    "rank": 13,
+    "played": 15,
+    "wins": 4,
+    "draws": 6,
+    "losses": 5,
+    "points": 18,
+    "win_pct": 0.267,
+    "home_wins": 2,
+    "home_draws": 3,
+    "home_losses": 3,
+    "away_wins": 1,
+    "away_draws": 3,
+    "away_losses": 4,
+    "avg_scored": 1.13,
+    "avg_conceded": 1.4,
+    "xg_for": 1.08,
+    "xg_against": 1.34,
+    "streak": "1패",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "BHA",
+        "opponent_name": "브라이튼",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "FUL",
+        "opponent_name": "풀럼",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "AVL",
+        "opponent_name": "빌라",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "LIV",
+        "opponent_name": "리버풀",
+        "is_home": true,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "eve-1",
+        "name": "일라이만 은디아예",
+        "position": "LW",
+        "goals": 4,
+        "assists": 2,
+        "xg_per90": 0.31,
+        "rating": 7.05,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "eve-2",
+        "name": "드와이트 맥닐",
+        "position": "CAM",
+        "goals": 3,
+        "assists": 4,
+        "xg_per90": 0.24,
+        "rating": 7.02,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "eve-3",
+        "name": "도미닉 칼버트-르윈",
+        "position": "ST",
+        "goals": 3,
+        "assists": 1,
+        "xg_per90": 0.34,
+        "rating": 6.78,
+        "form_trend": "COLD",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "eve-4",
+        "name": "조던 픽포드",
+        "position": "GK",
+        "goals": 0,
+        "assists": 0,
+        "xg_per90": 0.0,
+        "rating": 7.14,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "NFO",
+    "name": "노팅엄 포레스트",
+    "short_name": "노팅엄",
+    "city": "노팅엄",
+    "primary_color": "#DD0000",
+    "secondary_color": "#1E293B",
+    "rank": 14,
+    "played": 15,
+    "wins": 3,
+    "draws": 6,
+    "losses": 6,
+    "points": 15,
+    "win_pct": 0.2,
+    "home_wins": 5,
+    "home_draws": 2,
+    "home_losses": 1,
+    "away_wins": 4,
+    "away_draws": 1,
+    "away_losses": 3,
+    "avg_scored": 1.0,
+    "avg_conceded": 1.33,
+    "xg_for": 0.96,
+    "xg_against": 1.28,
+    "streak": "2연승",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "SUN",
+        "opponent_name": "선덜랜드",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "BHA",
+        "opponent_name": "브라이튼",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 0,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "HUL",
+        "opponent_name": "헐 시티",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-28",
+        "opponent_code": "CHE",
+        "opponent_name": "첼시",
+        "is_home": true,
+        "scored": 3,
+        "conceded": 2,
+        "result": "W"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "nfo-1",
+        "name": "크리스 우드",
+        "position": "ST",
+        "goals": 10,
+        "assists": 1,
+        "xg_per90": 0.56,
+        "rating": 7.38,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "nfo-2",
+        "name": "모건 깁스-화이트",
+        "position": "CAM",
+        "goals": 5,
+        "assists": 6,
+        "xg_per90": 0.36,
+        "rating": 7.32,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "nfo-3",
+        "name": "칼럼 허드슨-오도이",
+        "position": "LW",
+        "goals": 4,
+        "assists": 3,
+        "xg_per90": 0.29,
+        "rating": 7.11,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "nfo-4",
+        "name": "무릴로",
+        "position": "CB",
+        "goals": 1,
+        "assists": 0,
+        "xg_per90": 0.08,
+        "rating": 7.29,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "COV",
+    "name": "코벤트리 시티",
+    "short_name": "코벤트리",
+    "city": "코벤트리",
+    "primary_color": "#27A9E1",
+    "secondary_color": "#0A2240",
+    "rank": 15,
+    "played": 15,
+    "wins": 5,
+    "draws": 0,
+    "losses": 10,
+    "points": 15,
+    "win_pct": 0.333,
+    "home_wins": 3,
+    "home_draws": 0,
+    "home_losses": 4,
+    "away_wins": 2,
+    "away_draws": 0,
+    "away_losses": 6,
+    "avg_scored": 1.07,
+    "avg_conceded": 2.2,
+    "xg_for": 1.03,
+    "xg_against": 2.11,
+    "streak": "1패",
+    "recent_games": [
+      {
+        "date": "2026-12-14",
+        "opponent_code": "AVL",
+        "opponent_name": "빌라",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 6,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "MUN",
+        "opponent_name": "맨유",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent_code": "IPS",
+        "opponent_name": "입스위치",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "LEE",
+        "opponent_name": "리즈",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 3,
+        "result": "L"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "cov-1",
+        "name": "하지 라이트",
+        "position": "ST",
+        "goals": 6,
+        "assists": 2,
+        "xg_per90": 0.42,
+        "rating": 7.04,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "cov-2",
+        "name": "잭 루도니",
+        "position": "CAM",
+        "goals": 3,
+        "assists": 4,
+        "xg_per90": 0.25,
+        "rating": 7.01,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "cov-3",
+        "name": "엘리스 심스",
+        "position": "ST",
+        "goals": 4,
+        "assists": 1,
+        "xg_per90": 0.34,
+        "rating": 6.89,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "cov-4",
+        "name": "바비 토마스",
+        "position": "CB",
+        "goals": 1,
+        "assists": 0,
+        "xg_per90": 0.09,
+        "rating": 6.75,
+        "form_trend": "COLD",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "FUL",
+    "name": "풀럼 FC",
+    "short_name": "풀럼",
+    "city": "런던",
+    "primary_color": "#111111",
+    "secondary_color": "#CC0000",
+    "rank": 16,
+    "played": 15,
+    "wins": 2,
+    "draws": 7,
+    "losses": 6,
+    "points": 13,
+    "win_pct": 0.133,
+    "home_wins": 3,
+    "home_draws": 3,
+    "home_losses": 2,
+    "away_wins": 3,
+    "away_draws": 3,
+    "away_losses": 2,
+    "avg_scored": 1.0,
+    "avg_conceded": 1.33,
+    "xg_for": 0.96,
+    "xg_against": 1.28,
+    "streak": "2무",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "BRE",
+        "opponent_name": "브렌트포드",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "EVE",
+        "opponent_name": "에버튼",
+        "is_home": false,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-04",
+        "opponent_code": "TOT",
+        "opponent_name": "토트넘",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 1,
+        "result": "D"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "BOU",
+        "opponent_name": "본머스",
+        "is_home": true,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "ful-1",
+        "name": "라울 히메네스",
+        "position": "ST",
+        "goals": 6,
+        "assists": 2,
+        "xg_per90": 0.46,
+        "rating": 7.11,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ful-2",
+        "name": "알렉스 이워비",
+        "position": "LW",
+        "goals": 5,
+        "assists": 4,
+        "xg_per90": 0.31,
+        "rating": 7.24,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ful-3",
+        "name": "에밀 스미스 로우",
+        "position": "CAM",
+        "goals": 4,
+        "assists": 3,
+        "xg_per90": 0.29,
+        "rating": 7.12,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ful-4",
+        "name": "안토니 로빈슨",
+        "position": "LB",
+        "goals": 0,
+        "assists": 6,
+        "xg_per90": 0.09,
+        "rating": 7.35,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "SUN",
+    "name": "선덜랜드 AFC",
+    "short_name": "선덜랜드",
+    "city": "선덜랜드",
+    "primary_color": "#EB172B",
+    "secondary_color": "#1E293B",
+    "rank": 17,
+    "played": 15,
+    "wins": 3,
+    "draws": 4,
+    "losses": 8,
+    "points": 13,
+    "win_pct": 0.2,
+    "home_wins": 1,
+    "home_draws": 2,
+    "home_losses": 5,
+    "away_wins": 1,
+    "away_draws": 1,
+    "away_losses": 6,
+    "avg_scored": 0.8,
+    "avg_conceded": 1.53,
+    "xg_for": 0.77,
+    "xg_against": 1.47,
+    "streak": "2연패",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "NFO",
+        "opponent_name": "노팅엄",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "NEW",
+        "opponent_name": "뉴캐슬",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 0,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "LIV",
+        "opponent_name": "리버풀",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "TOT",
+        "opponent_name": "토트넘",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 2,
+        "result": "L"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "sun-1",
+        "name": "조브 벨링엄",
+        "position": "CM",
+        "goals": 4,
+        "assists": 3,
+        "xg_per90": 0.26,
+        "rating": 6.92,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "sun-2",
+        "name": "윌슨 이시도르",
+        "position": "ST",
+        "goals": 4,
+        "assists": 1,
+        "xg_per90": 0.34,
+        "rating": 6.81,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "sun-3",
+        "name": "크리스 리그",
+        "position": "CAM",
+        "goals": 2,
+        "assists": 2,
+        "xg_per90": 0.18,
+        "rating": 6.79,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "sun-4",
+        "name": "대니얼 발라드",
+        "position": "CB",
+        "goals": 1,
+        "assists": 0,
+        "xg_per90": 0.07,
+        "rating": 6.71,
+        "form_trend": "COLD",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "IPS",
+    "name": "입스위치 타운",
+    "short_name": "입스위치",
+    "city": "입스위치",
+    "primary_color": "#0033A0",
+    "secondary_color": "#DE2C37",
+    "rank": 18,
+    "played": 15,
+    "wins": 3,
+    "draws": 3,
+    "losses": 9,
+    "points": 12,
+    "win_pct": 0.2,
+    "home_wins": 2,
+    "home_draws": 2,
+    "home_losses": 3,
+    "away_wins": 1,
+    "away_draws": 1,
+    "away_losses": 6,
+    "avg_scored": 1.2,
+    "avg_conceded": 2.07,
+    "xg_for": 1.15,
+    "xg_against": 1.99,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-13",
+        "opponent_code": "NEW",
+        "opponent_name": "뉴캐슬",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 3,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "LEE",
+        "opponent_name": "리즈",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-02",
+        "opponent_code": "COV",
+        "opponent_name": "코벤트리",
+        "is_home": false,
+        "scored": 0,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "AVL",
+        "opponent_name": "빌라",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 2,
+        "result": "D"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "ips-1",
+        "name": "리암 델랍",
+        "position": "ST",
+        "goals": 7,
+        "assists": 2,
+        "xg_per90": 0.48,
+        "rating": 7.18,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ips-2",
+        "name": "오마리 허친슨",
+        "position": "RW",
+        "goals": 4,
+        "assists": 3,
+        "xg_per90": 0.31,
+        "rating": 7.06,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ips-3",
+        "name": "레이프 데이비스",
+        "position": "LB",
+        "goals": 1,
+        "assists": 5,
+        "xg_per90": 0.12,
+        "rating": 7.11,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "ips-4",
+        "name": "다라 오셰이",
+        "position": "CB",
+        "goals": 1,
+        "assists": 0,
+        "xg_per90": 0.07,
+        "rating": 6.84,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "MUN",
+    "name": "맨체스터 유나이티드",
+    "short_name": "맨유",
+    "city": "맨체스터",
+    "primary_color": "#DA291C",
+    "secondary_color": "#FBE122",
+    "rank": 19,
+    "played": 15,
+    "wins": 2,
+    "draws": 5,
+    "losses": 8,
+    "points": 11,
+    "win_pct": 0.133,
+    "home_wins": 3,
+    "home_draws": 2,
+    "home_losses": 3,
+    "away_wins": 3,
+    "away_draws": 2,
+    "away_losses": 3,
+    "avg_scored": 1.27,
+    "avg_conceded": 2.13,
+    "xg_for": 1.22,
+    "xg_against": 2.04,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-14",
+        "opponent_code": "CRY",
+        "opponent_name": "팰리스",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "COV",
+        "opponent_name": "코벤트리",
+        "is_home": true,
+        "scored": 3,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "NEW",
+        "opponent_name": "뉴캐슬",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "BRE",
+        "opponent_name": "브렌트포드",
+        "is_home": true,
+        "scored": 0,
+        "conceded": 4,
+        "result": "L"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "mun-1",
+        "name": "브루노 페르난데스",
+        "position": "CAM",
+        "goals": 6,
+        "assists": 7,
+        "xg_per90": 0.42,
+        "rating": 7.39,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "mun-2",
+        "name": "아마드 디알로",
+        "position": "RW",
+        "goals": 5,
+        "assists": 5,
+        "xg_per90": 0.36,
+        "rating": 7.34,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "mun-3",
+        "name": "라스무스 호일룬",
+        "position": "ST",
+        "goals": 5,
+        "assists": 1,
+        "xg_per90": 0.41,
+        "rating": 6.98,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "mun-4",
+        "name": "마누엘 우가르테",
+        "position": "CDM",
+        "goals": 1,
+        "assists": 1,
+        "xg_per90": 0.09,
+        "rating": 7.08,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "code": "CRY",
+    "name": "크리스탈 팰리스",
+    "short_name": "팰리스",
+    "city": "런던",
+    "primary_color": "#1B458F",
+    "secondary_color": "#C4122E",
+    "rank": 20,
+    "played": 15,
+    "wins": 3,
+    "draws": 2,
+    "losses": 10,
+    "points": 11,
+    "win_pct": 0.2,
+    "home_wins": 2,
+    "home_draws": 4,
+    "home_losses": 2,
+    "away_wins": 1,
+    "away_draws": 3,
+    "away_losses": 4,
+    "avg_scored": 1.33,
+    "avg_conceded": 2.4,
+    "xg_for": 1.28,
+    "xg_against": 2.3,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-14",
+        "opponent_code": "MUN",
+        "opponent_name": "맨유",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 1,
+        "result": "W"
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "AVL",
+        "opponent_name": "빌라",
+        "is_home": false,
+        "scored": 3,
+        "conceded": 3,
+        "result": "D"
+      },
+      {
+        "date": "2026-12-03",
+        "opponent_code": "CHE",
+        "opponent_name": "첼시",
+        "is_home": false,
+        "scored": 1,
+        "conceded": 2,
+        "result": "L"
+      },
+      {
+        "date": "2026-11-29",
+        "opponent_code": "HUL",
+        "opponent_name": "헐 시티",
+        "is_home": true,
+        "scored": 2,
+        "conceded": 3,
+        "result": "L"
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "cry-1",
+        "name": "장-필리프 마테타",
+        "position": "ST",
+        "goals": 6,
+        "assists": 1,
+        "xg_per90": 0.45,
+        "rating": 7.09,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "cry-2",
+        "name": "이스마일라 사르",
+        "position": "RW",
+        "goals": 4,
+        "assists": 3,
+        "xg_per90": 0.34,
+        "rating": 7.12,
+        "form_trend": "HOT",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "cry-3",
+        "name": "마크 게히",
+        "position": "CB",
+        "goals": 2,
+        "assists": 0,
+        "xg_per90": 0.09,
+        "rating": 7.18,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      },
+      {
+        "player_id": "cry-4",
+        "name": "딘 헨더슨",
+        "position": "GK",
+        "goals": 0,
+        "assists": 0,
+        "xg_per90": 0.0,
+        "rating": 7.06,
+        "form_trend": "STEADY",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]
