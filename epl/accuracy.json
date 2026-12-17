@@ -115,7 +115,7 @@
         "key_players": [
           {
             "player_id": "HUL-ESPN-1",
-            "name": "Oliver McBurnie",
+            "name": "올리버 맥버니",
             "position": "FW",
             "goals": 7,
             "assists": 3,
@@ -127,7 +127,7 @@
           },
           {
             "player_id": "HUL-ESPN-2",
-            "name": "Mohamed Belloumi",
+            "name": "모하메드 벨루미",
             "position": "FW",
             "goals": 4,
             "assists": 3,
@@ -139,7 +139,7 @@
           },
           {
             "player_id": "HUL-ESPN-3",
-            "name": "Regan Slater",
+            "name": "리건 슬레이터",
             "position": "MF",
             "goals": 1,
             "assists": 2,
@@ -217,7 +217,7 @@
         "key_players": [
           {
             "player_id": "TOT-ESPN-1",
-            "name": "James Maddison",
+            "name": "제임스 매디슨",
             "position": "MF",
             "goals": 3,
             "assists": 0,
@@ -229,7 +229,7 @@
           },
           {
             "player_id": "TOT-ESPN-2",
-            "name": "Mohammed Kudus",
+            "name": "모하메드 쿠두스",
             "position": "MF",
             "goals": 1,
             "assists": 3,
@@ -241,7 +241,7 @@
           },
           {
             "player_id": "TOT-ESPN-3",
-            "name": "Dominic Solanke",
+            "name": "도미닉 솔란케",
             "position": "FW",
             "goals": 2,
             "assists": 1,
@@ -289,7 +289,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.25골 vs 토트넘 0.88골로 가장 유력한 스코어는 1 : 0입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.12골로 UNDER 확률 65.0%, 양팀 모두 득점할 확률은 41.8%입니다.",
-          "핵심 선수 매치업: 헐 시티 Oliver McBurnie(7골 3도움) vs 토트넘 James Maddison(3골 0도움)."
+          "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 토트넘 제임스 매디슨(3골 0도움)."
         ],
         "factors": [
           {
@@ -311,7 +311,7 @@
             "home_score": 54.6,
             "away_score": 20.0,
             "weight": 0.2,
-            "summary": "Oliver McBurnie(7골) vs James Maddison(3골)"
+            "summary": "올리버 맥버니(7골) vs 제임스 매디슨(3골)"
           },
           {
             "label": "상대 전적 상성",
@@ -415,7 +415,7 @@
         "key_players": [
           {
             "player_id": "COV-ESPN-1",
-            "name": "Jack Rudoni",
+            "name": "잭 루도니",
             "position": "MF",
             "goals": 4,
             "assists": 3,
@@ -427,7 +427,7 @@
           },
           {
             "player_id": "COV-ESPN-2",
-            "name": "Brandon Thomas-Asante",
+            "name": "브랜든 토마스-아산테",
             "position": "FW",
             "goals": 2,
             "assists": 2,
@@ -439,7 +439,7 @@
           },
           {
             "player_id": "COV-ESPN-3",
-            "name": "Tatsuhiro Sakamoto",
+            "name": "사카모토 타츠히로",
             "position": "MF",
             "goals": 2,
             "assists": 0,
@@ -517,7 +517,7 @@
         "key_players": [
           {
             "player_id": "AVL-ESPN-1",
-            "name": "Nicolas Jackson",
+            "name": "니콜라 잭슨",
             "position": "FW",
             "goals": 9,
             "assists": 1,
@@ -529,7 +529,7 @@
           },
           {
             "player_id": "AVL-ESPN-2",
-            "name": "Alysson",
+            "name": "알리송",
             "position": "FW",
             "goals": 6,
             "assists": 0,
@@ -541,7 +541,7 @@
           },
           {
             "player_id": "AVL-ESPN-3",
-            "name": "Johan Manzambi",
+            "name": "요한 만잠비",
             "position": "MF",
             "goals": 3,
             "assists": 5,
@@ -589,7 +589,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.34골 vs 빌라 1.83골로 가장 유력한 스코어는 1 : 2입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.17골로 OVER 확률 60.6%, 양팀 모두 득점할 확률은 62.1%입니다.",
-          "핵심 선수 매치업: 코벤트리 Jack Rudoni(4골 3도움) vs 빌라 Nicolas Jackson(9골 1도움)."
+          "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 빌라 니콜라 잭슨(9골 1도움)."
         ],
         "factors": [
           {
@@ -611,7 +611,7 @@
             "home_score": 28.3,
             "away_score": 75.8,
             "weight": 0.2,
-            "summary": "Jack Rudoni(4골) vs Nicolas Jackson(9골)"
+            "summary": "잭 루도니(4골) vs 니콜라 잭슨(9골)"
           },
           {
             "label": "상대 전적 상성",
@@ -715,7 +715,7 @@
         "key_players": [
           {
             "player_id": "CRY-ESPN-1",
-            "name": "Jean-Philippe Mateta",
+            "name": "장-필리프 마테타",
             "position": "FW",
             "goals": 5,
             "assists": 0,
@@ -727,7 +727,7 @@
           },
           {
             "player_id": "CRY-ESPN-2",
-            "name": "Yéremy Pino",
+            "name": "예레미 피노",
             "position": "MF",
             "goals": 3,
             "assists": 2,
@@ -739,7 +739,7 @@
           },
           {
             "player_id": "CRY-ESPN-3",
-            "name": "Jørgen Strand Larsen",
+            "name": "예르겐 스트란 라르센",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -817,7 +817,7 @@
         "key_players": [
           {
             "player_id": "MUN-ESPN-1",
-            "name": "Bruno Fernandes",
+            "name": "브루노 페르난데스",
             "position": "MF",
             "goals": 5,
             "assists": 4,
@@ -829,7 +829,7 @@
           },
           {
             "player_id": "MUN-ESPN-2",
-            "name": "Bryan Mbeumo",
+            "name": "브라이언 음뵈모",
             "position": "FW",
             "goals": 5,
             "assists": 1,
@@ -841,7 +841,7 @@
           },
           {
             "player_id": "MUN-ESPN-3",
-            "name": "Matheus Cunha",
+            "name": "마테우스 쿠냐",
             "position": "FW",
             "goals": 3,
             "assists": 2,
@@ -889,7 +889,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.91골 vs 맨유 1.63골로 가장 유력한 스코어는 2 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.54골로 OVER 확률 67.9%, 양팀 모두 득점할 확률은 68.6%입니다.",
-          "핵심 선수 매치업: 팰리스 Jean-Philippe Mateta(5골 0도움) vs 맨유 Bruno Fernandes(5골 4도움)."
+          "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 맨유 브루노 페르난데스(5골 4도움)."
         ],
         "factors": [
           {
@@ -911,7 +911,7 @@
             "home_score": 42.0,
             "away_score": 63.4,
             "weight": 0.2,
-            "summary": "Jean-Philippe Mateta(5골) vs Bruno Fernandes(5골)"
+            "summary": "장-필리프 마테타(5골) vs 브루노 페르난데스(5골)"
           },
           {
             "label": "상대 전적 상성",
@@ -1015,7 +1015,7 @@
         "key_players": [
           {
             "player_id": "FUL-ESPN-1",
-            "name": "Rodrigo Muniz",
+            "name": "호드리구 무니스",
             "position": "FW",
             "goals": 4,
             "assists": 1,
@@ -1027,7 +1027,7 @@
           },
           {
             "player_id": "FUL-ESPN-2",
-            "name": "Josh King",
+            "name": "조쉬 킹",
             "position": "MF",
             "goals": 2,
             "assists": 1,
@@ -1039,7 +1039,7 @@
           },
           {
             "player_id": "FUL-ESPN-3",
-            "name": "Oscar Bobb",
+            "name": "오스카 보브",
             "position": "MF",
             "goals": 1,
             "assists": 1,
@@ -1117,7 +1117,7 @@
         "key_players": [
           {
             "player_id": "BRE-ESPN-1",
-            "name": "Keane Lewis-Potter",
+            "name": "킨 루이스-포터",
             "position": "FW",
             "goals": 5,
             "assists": 1,
@@ -1129,7 +1129,7 @@
           },
           {
             "player_id": "BRE-ESPN-2",
-            "name": "Jaidon Anthony",
+            "name": "제이든 앤서니",
             "position": "FW",
             "goals": 2,
             "assists": 4,
@@ -1141,7 +1141,7 @@
           },
           {
             "player_id": "BRE-ESPN-3",
-            "name": "Igor Thiago",
+            "name": "이고르 티아고",
             "position": "FW",
             "goals": 3,
             "assists": 2,
@@ -1189,7 +1189,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.94골 vs 브렌트포드 1.42골로 가장 유력한 스코어는 0 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.36골로 UNDER 확률 58.7%, 양팀 모두 득점할 확률은 46.4%입니다.",
-          "핵심 선수 매치업: 풀럼 Rodrigo Muniz(4골 1도움) vs 브렌트포드 Keane Lewis-Potter(5골 1도움)."
+          "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
         ],
         "factors": [
           {
@@ -1211,7 +1211,7 @@
             "home_score": 21.0,
             "away_score": 53.5,
             "weight": 0.2,
-            "summary": "Rodrigo Muniz(4골) vs Keane Lewis-Potter(5골)"
+            "summary": "호드리구 무니스(4골) vs 킨 루이스-포터(5골)"
           },
           {
             "label": "상대 전적 상성",
@@ -1315,7 +1315,7 @@
         "key_players": [
           {
             "player_id": "ARS-ESPN-1",
-            "name": "Martin Ødegaard",
+            "name": "마르틴 외데고르",
             "position": "MF",
             "goals": 5,
             "assists": 1,
@@ -1327,7 +1327,7 @@
           },
           {
             "player_id": "ARS-ESPN-2",
-            "name": "Kai Havertz",
+            "name": "카이 하베르츠",
             "position": "FW",
             "goals": 5,
             "assists": 1,
@@ -1339,7 +1339,7 @@
           },
           {
             "player_id": "ARS-ESPN-3",
-            "name": "Declan Rice",
+            "name": "데클란 라이스",
             "position": "MF",
             "goals": 0,
             "assists": 6,
@@ -1417,7 +1417,7 @@
         "key_players": [
           {
             "player_id": "BOU-ESPN-1",
-            "name": "Evanilson",
+            "name": "에바니우송",
             "position": "FW",
             "goals": 6,
             "assists": 5,
@@ -1429,7 +1429,7 @@
           },
           {
             "player_id": "BOU-ESPN-2",
-            "name": "Marcus Tavernier",
+            "name": "마커스 태버니어",
             "position": "MF",
             "goals": 6,
             "assists": 1,
@@ -1441,7 +1441,7 @@
           },
           {
             "player_id": "BOU-ESPN-3",
-            "name": "Justin Kluivert",
+            "name": "저스틴 클라위버르트",
             "position": "FW",
             "goals": 3,
             "assists": 3,
@@ -1489,7 +1489,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 아스널 1.44골 vs 본머스 0.94골로 가장 유력한 스코어는 1 : 0입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.38골로 UNDER 확률 58.2%, 양팀 모두 득점할 확률은 46.7%입니다.",
-          "핵심 선수 매치업: 아스널 Martin Ødegaard(5골 1도움) vs 본머스 Evanilson(6골 5도움)."
+          "핵심 선수 매치업: 아스널 마르틴 외데고르(5골 1도움) vs 본머스 에바니우송(6골 5도움)."
         ],
         "factors": [
           {
@@ -1511,7 +1511,7 @@
             "home_score": 56.0,
             "away_score": 73.3,
             "weight": 0.2,
-            "summary": "Martin Ødegaard(5골) vs Evanilson(6골)"
+            "summary": "마르틴 외데고르(5골) vs 에바니우송(6골)"
           },
           {
             "label": "상대 전적 상성",
@@ -1615,7 +1615,7 @@
         "key_players": [
           {
             "player_id": "BHA-ESPN-1",
-            "name": "Pascal Gross",
+            "name": "파스칼 그로스",
             "position": "MF",
             "goals": 5,
             "assists": 4,
@@ -1627,7 +1627,7 @@
           },
           {
             "player_id": "BHA-ESPN-2",
-            "name": "Charalambos Kostoulas",
+            "name": "하랄람보스 코스툴라스",
             "position": "FW",
             "goals": 4,
             "assists": 2,
@@ -1639,7 +1639,7 @@
           },
           {
             "player_id": "BHA-ESPN-3",
-            "name": "Diego Gómez",
+            "name": "디에고 고메스",
             "position": "MF",
             "goals": 2,
             "assists": 4,
@@ -1717,7 +1717,7 @@
         "key_players": [
           {
             "player_id": "EVE-ESPN-1",
-            "name": "Thierno Barry",
+            "name": "티에르노 바리",
             "position": "FW",
             "goals": 7,
             "assists": 2,
@@ -1729,7 +1729,7 @@
           },
           {
             "player_id": "EVE-ESPN-2",
-            "name": "Kiernan Dewsbury-Hall",
+            "name": "키어넌 듀스버리-홀",
             "position": "MF",
             "goals": 4,
             "assists": 1,
@@ -1741,7 +1741,7 @@
           },
           {
             "player_id": "EVE-ESPN-3",
-            "name": "James Tarkowski",
+            "name": "제임스 타르코프스키",
             "position": "DF",
             "goals": 1,
             "assists": 1,
@@ -1789,7 +1789,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.44골 vs 에버튼 0.78골로 가장 유력한 스코어는 1 : 0입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.22골로 UNDER 확률 62.6%, 양팀 모두 득점할 확률은 41.5%입니다.",
-          "핵심 선수 매치업: 브라이튼 Pascal Gross(5골 4도움) vs 에버튼 Thierno Barry(7골 2도움)."
+          "핵심 선수 매치업: 브라이튼 파스칼 그로스(5골 4도움) vs 에버튼 티에르노 바리(7골 2도움)."
         ],
         "factors": [
           {
@@ -1811,7 +1811,7 @@
             "home_score": 61.0,
             "away_score": 44.8,
             "weight": 0.2,
-            "summary": "Pascal Gross(5골) vs Thierno Barry(7골)"
+            "summary": "파스칼 그로스(5골) vs 티에르노 바리(7골)"
           },
           {
             "label": "상대 전적 상성",
@@ -1915,7 +1915,7 @@
         "key_players": [
           {
             "player_id": "IPS-ESPN-1",
-            "name": "Julio Enciso",
+            "name": "훌리오 엔시소",
             "position": "MF",
             "goals": 2,
             "assists": 3,
@@ -1927,7 +1927,7 @@
           },
           {
             "player_id": "IPS-ESPN-2",
-            "name": "Leif Davis",
+            "name": "리프 데이비스",
             "position": "DF",
             "goals": 3,
             "assists": 1,
@@ -1939,7 +1939,7 @@
           },
           {
             "player_id": "IPS-ESPN-3",
-            "name": "Emersonn",
+            "name": "에메르송",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -2017,7 +2017,7 @@
         "key_players": [
           {
             "player_id": "NEW-ESPN-1",
-            "name": "Harvey Barnes",
+            "name": "하비 반스",
             "position": "MF",
             "goals": 6,
             "assists": 2,
@@ -2029,7 +2029,7 @@
           },
           {
             "player_id": "NEW-ESPN-2",
-            "name": "Jacob Murphy",
+            "name": "제이콥 머피",
             "position": "MF",
             "goals": 1,
             "assists": 3,
@@ -2041,7 +2041,7 @@
           },
           {
             "player_id": "NEW-ESPN-3",
-            "name": "Joe Willock",
+            "name": "조 윌록",
             "position": "MF",
             "goals": 2,
             "assists": 1,
@@ -2089,7 +2089,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.14골 vs 뉴캐슬 1.42골로 가장 유력한 스코어는 0 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.56골로 UNDER 확률 53.7%, 양팀 모두 득점할 확률은 51.7%입니다.",
-          "핵심 선수 매치업: 입스위치 Julio Enciso(2골 3도움) vs 뉴캐슬 Harvey Barnes(6골 2도움)."
+          "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 뉴캐슬 하비 반스(6골 2도움)."
         ],
         "factors": [
           {
@@ -2111,7 +2111,7 @@
             "home_score": 28.0,
             "away_score": 35.6,
             "weight": 0.2,
-            "summary": "Julio Enciso(2골) vs Harvey Barnes(6골)"
+            "summary": "훌리오 엔시소(2골) vs 하비 반스(6골)"
           },
           {
             "label": "상대 전적 상성",
@@ -2215,7 +2215,7 @@
         "key_players": [
           {
             "player_id": "LIV-ESPN-1",
-            "name": "Alexander Isak",
+            "name": "알렉산데르 이사크",
             "position": "FW",
             "goals": 7,
             "assists": 0,
@@ -2227,7 +2227,7 @@
           },
           {
             "player_id": "LIV-ESPN-2",
-            "name": "Florian Wirtz",
+            "name": "플로리안 비르츠",
             "position": "MF",
             "goals": 3,
             "assists": 5,
@@ -2239,7 +2239,7 @@
           },
           {
             "player_id": "LIV-ESPN-3",
-            "name": "Víctor Muñoz",
+            "name": "빅토르 무뇨스",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -2317,7 +2317,7 @@
         "key_players": [
           {
             "player_id": "LEE-ESPN-1",
-            "name": "Dominic Calvert-Lewin",
+            "name": "도미닉 칼버트-르윈",
             "position": "FW",
             "goals": 7,
             "assists": 2,
@@ -2329,7 +2329,7 @@
           },
           {
             "player_id": "LEE-ESPN-2",
-            "name": "Noah Okafor",
+            "name": "노아 오카포르",
             "position": "FW",
             "goals": 4,
             "assists": 0,
@@ -2341,7 +2341,7 @@
           },
           {
             "player_id": "LEE-ESPN-3",
-            "name": "Sean Longstaff",
+            "name": "션 롱스태프",
             "position": "MF",
             "goals": 2,
             "assists": 1,
@@ -2389,7 +2389,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.09골 vs 리즈 1.11골로 가장 유력한 스코어는 0 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.20골로 UNDER 확률 63.0%, 양팀 모두 득점할 확률은 44.7%입니다.",
-          "핵심 선수 매치업: 리버풀 Alexander Isak(7골 0도움) vs 리즈 Dominic Calvert-Lewin(7골 2도움)."
+          "핵심 선수 매치업: 리버풀 알렉산데르 이사크(7골 0도움) vs 리즈 도미닉 칼버트-르윈(7골 2도움)."
         ],
         "factors": [
           {
@@ -2411,7 +2411,7 @@
             "home_score": 54.4,
             "away_score": 49.5,
             "weight": 0.2,
-            "summary": "Alexander Isak(7골) vs Dominic Calvert-Lewin(7골)"
+            "summary": "알렉산데르 이사크(7골) vs 도미닉 칼버트-르윈(7골)"
           },
           {
             "label": "상대 전적 상성",
@@ -2515,7 +2515,7 @@
         "key_players": [
           {
             "player_id": "MCI-ESPN-1",
-            "name": "Erling Haaland",
+            "name": "엘링 홀란드",
             "position": "FW",
             "goals": 13,
             "assists": 0,
@@ -2527,7 +2527,7 @@
           },
           {
             "player_id": "MCI-ESPN-2",
-            "name": "Rayan Cherki",
+            "name": "라얀 셰르키",
             "position": "MF",
             "goals": 5,
             "assists": 2,
@@ -2539,7 +2539,7 @@
           },
           {
             "player_id": "MCI-ESPN-3",
-            "name": "Antoine Semenyo",
+            "name": "앙투안 세메뇨",
             "position": "FW",
             "goals": 2,
             "assists": 3,
@@ -2617,7 +2617,7 @@
         "key_players": [
           {
             "player_id": "CHE-ESPN-1",
-            "name": "Morgan Rogers",
+            "name": "모건 로저스",
             "position": "MF",
             "goals": 6,
             "assists": 2,
@@ -2629,7 +2629,7 @@
           },
           {
             "player_id": "CHE-ESPN-2",
-            "name": "João Pedro",
+            "name": "주앙 페드루",
             "position": "FW",
             "goals": 5,
             "assists": 3,
@@ -2641,7 +2641,7 @@
           },
           {
             "player_id": "CHE-ESPN-3",
-            "name": "Pedro Neto",
+            "name": "페드루 네투",
             "position": "FW",
             "goals": 3,
             "assists": 5,
@@ -2689,7 +2689,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.91골 vs 첼시 1.51골로 가장 유력한 스코어는 2 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.42골로 OVER 확률 65.6%, 양팀 모두 득점할 확률은 66.4%입니다.",
-          "핵심 선수 매치업: 맨시티 Erling Haaland(13골 0도움) vs 첼시 Morgan Rogers(6골 2도움)."
+          "핵심 선수 매치업: 맨시티 엘링 홀란드(13골 0도움) vs 첼시 모건 로저스(6골 2도움)."
         ],
         "factors": [
           {
@@ -2711,7 +2711,7 @@
             "home_score": 83.2,
             "away_score": 70.9,
             "weight": 0.2,
-            "summary": "Erling Haaland(13골) vs Morgan Rogers(6골)"
+            "summary": "엘링 홀란드(13골) vs 모건 로저스(6골)"
           },
           {
             "label": "상대 전적 상성",
@@ -2815,7 +2815,7 @@
         "key_players": [
           {
             "player_id": "SUN-ESPN-1",
-            "name": "Enzo Le Fée",
+            "name": "엔조 르 페",
             "position": "MF",
             "goals": 3,
             "assists": 1,
@@ -2827,7 +2827,7 @@
           },
           {
             "player_id": "SUN-ESPN-2",
-            "name": "Wilson Isidor",
+            "name": "윌슨 이시도르",
             "position": "FW",
             "goals": 3,
             "assists": 0,
@@ -2839,7 +2839,7 @@
           },
           {
             "player_id": "SUN-ESPN-3",
-            "name": "Brian Brobbey",
+            "name": "브라이언 브로비",
             "position": "FW",
             "goals": 3,
             "assists": 0,
@@ -2917,7 +2917,7 @@
         "key_players": [
           {
             "player_id": "NFO-ESPN-1",
-            "name": "Morgan Gibbs-White",
+            "name": "모건 깁스-화이트",
             "position": "MF",
             "goals": 3,
             "assists": 4,
@@ -2929,7 +2929,7 @@
           },
           {
             "player_id": "NFO-ESPN-2",
-            "name": "Liam Delap",
+            "name": "리암 델랍",
             "position": "FW",
             "goals": 4,
             "assists": 0,
@@ -2941,7 +2941,7 @@
           },
           {
             "player_id": "NFO-ESPN-3",
-            "name": "Dan Ndoye",
+            "name": "단 은도예",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -2989,7 +2989,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.02골 vs 노팅엄 1.10골로 가장 유력한 스코어는 0 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.12골로 UNDER 확률 65.3%, 양팀 모두 득점할 확률은 42.7%입니다.",
-          "핵심 선수 매치업: 선덜랜드 Enzo Le Fée(3골 1도움) vs 노팅엄 Morgan Gibbs-White(3골 4도움)."
+          "핵심 선수 매치업: 선덜랜드 엔조 르 페(3골 1도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
         ],
         "factors": [
           {
@@ -3011,7 +3011,7 @@
             "home_score": 20.0,
             "away_score": 42.0,
             "weight": 0.2,
-            "summary": "Enzo Le Fée(3골) vs Morgan Gibbs-White(3골)"
+            "summary": "엔조 르 페(3골) vs 모건 깁스-화이트(3골)"
           },
           {
             "label": "상대 전적 상성",
@@ -3115,7 +3115,7 @@
         "key_players": [
           {
             "player_id": "TOT-ESPN-1",
-            "name": "James Maddison",
+            "name": "제임스 매디슨",
             "position": "MF",
             "goals": 3,
             "assists": 0,
@@ -3127,7 +3127,7 @@
           },
           {
             "player_id": "TOT-ESPN-2",
-            "name": "Mohammed Kudus",
+            "name": "모하메드 쿠두스",
             "position": "MF",
             "goals": 1,
             "assists": 3,
@@ -3139,7 +3139,7 @@
           },
           {
             "player_id": "TOT-ESPN-3",
-            "name": "Dominic Solanke",
+            "name": "도미닉 솔란케",
             "position": "FW",
             "goals": 2,
             "assists": 1,
@@ -3217,7 +3217,7 @@
         "key_players": [
           {
             "player_id": "ARS-ESPN-1",
-            "name": "Martin Ødegaard",
+            "name": "마르틴 외데고르",
             "position": "MF",
             "goals": 5,
             "assists": 1,
@@ -3229,7 +3229,7 @@
           },
           {
             "player_id": "ARS-ESPN-2",
-            "name": "Kai Havertz",
+            "name": "카이 하베르츠",
             "position": "FW",
             "goals": 5,
             "assists": 1,
@@ -3241,7 +3241,7 @@
           },
           {
             "player_id": "ARS-ESPN-3",
-            "name": "Declan Rice",
+            "name": "데클란 라이스",
             "position": "MF",
             "goals": 0,
             "assists": 6,
@@ -3289,7 +3289,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 토트넘 1.06골 vs 아스널 1.06골로 가장 유력한 스코어는 0 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.13골로 UNDER 확률 65.0%, 양팀 모두 득점할 확률은 43.1%입니다.",
-          "핵심 선수 매치업: 토트넘 James Maddison(3골 0도움) vs 아스널 Martin Ødegaard(5골 1도움)."
+          "핵심 선수 매치업: 토트넘 제임스 매디슨(3골 0도움) vs 아스널 마르틴 외데고르(5골 1도움)."
         ],
         "factors": [
           {
@@ -3311,7 +3311,7 @@
             "home_score": 20.0,
             "away_score": 56.0,
             "weight": 0.2,
-            "summary": "James Maddison(3골) vs Martin Ødegaard(5골)"
+            "summary": "제임스 매디슨(3골) vs 마르틴 외데고르(5골)"
           },
           {
             "label": "상대 전적 상성",
@@ -3415,7 +3415,7 @@
         "key_players": [
           {
             "player_id": "BOU-ESPN-1",
-            "name": "Evanilson",
+            "name": "에바니우송",
             "position": "FW",
             "goals": 6,
             "assists": 5,
@@ -3427,7 +3427,7 @@
           },
           {
             "player_id": "BOU-ESPN-2",
-            "name": "Marcus Tavernier",
+            "name": "마커스 태버니어",
             "position": "MF",
             "goals": 6,
             "assists": 1,
@@ -3439,7 +3439,7 @@
           },
           {
             "player_id": "BOU-ESPN-3",
-            "name": "Justin Kluivert",
+            "name": "저스틴 클라위버르트",
             "position": "FW",
             "goals": 3,
             "assists": 3,
@@ -3517,7 +3517,7 @@
         "key_players": [
           {
             "player_id": "HUL-ESPN-1",
-            "name": "Oliver McBurnie",
+            "name": "올리버 맥버니",
             "position": "FW",
             "goals": 7,
             "assists": 3,
@@ -3529,7 +3529,7 @@
           },
           {
             "player_id": "HUL-ESPN-2",
-            "name": "Mohamed Belloumi",
+            "name": "모하메드 벨루미",
             "position": "FW",
             "goals": 4,
             "assists": 3,
@@ -3541,7 +3541,7 @@
           },
           {
             "player_id": "HUL-ESPN-3",
-            "name": "Regan Slater",
+            "name": "리건 슬레이터",
             "position": "MF",
             "goals": 1,
             "assists": 2,
@@ -3589,7 +3589,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 본머스 1.22골 vs 헐 시티 1.18골로 가장 유력한 스코어는 1 : 0입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.40골로 UNDER 확률 57.8%, 양팀 모두 득점할 확률은 48.9%입니다.",
-          "핵심 선수 매치업: 본머스 Evanilson(6골 5도움) vs 헐 시티 Oliver McBurnie(7골 3도움)."
+          "핵심 선수 매치업: 본머스 에바니우송(6골 5도움) vs 헐 시티 올리버 맥버니(7골 3도움)."
         ],
         "factors": [
           {
@@ -3611,7 +3611,7 @@
             "home_score": 73.3,
             "away_score": 54.6,
             "weight": 0.2,
-            "summary": "Evanilson(6골) vs Oliver McBurnie(7골)"
+            "summary": "에바니우송(6골) vs 올리버 맥버니(7골)"
           },
           {
             "label": "상대 전적 상성",
@@ -3715,7 +3715,7 @@
         "key_players": [
           {
             "player_id": "AVL-ESPN-1",
-            "name": "Nicolas Jackson",
+            "name": "니콜라 잭슨",
             "position": "FW",
             "goals": 9,
             "assists": 1,
@@ -3727,7 +3727,7 @@
           },
           {
             "player_id": "AVL-ESPN-2",
-            "name": "Alysson",
+            "name": "알리송",
             "position": "FW",
             "goals": 6,
             "assists": 0,
@@ -3739,7 +3739,7 @@
           },
           {
             "player_id": "AVL-ESPN-3",
-            "name": "Johan Manzambi",
+            "name": "요한 만잠비",
             "position": "MF",
             "goals": 3,
             "assists": 5,
@@ -3817,7 +3817,7 @@
         "key_players": [
           {
             "player_id": "CRY-ESPN-1",
-            "name": "Jean-Philippe Mateta",
+            "name": "장-필리프 마테타",
             "position": "FW",
             "goals": 5,
             "assists": 0,
@@ -3829,7 +3829,7 @@
           },
           {
             "player_id": "CRY-ESPN-2",
-            "name": "Yéremy Pino",
+            "name": "예레미 피노",
             "position": "MF",
             "goals": 3,
             "assists": 2,
@@ -3841,7 +3841,7 @@
           },
           {
             "player_id": "CRY-ESPN-3",
-            "name": "Jørgen Strand Larsen",
+            "name": "예르겐 스트란 라르센",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -3889,7 +3889,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 빌라 2.25골 vs 팰리스 1.28골로 가장 유력한 스코어는 2 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.53골로 OVER 확률 67.6%, 양팀 모두 득점할 확률은 64.7%입니다.",
-          "핵심 선수 매치업: 빌라 Nicolas Jackson(9골 1도움) vs 팰리스 Jean-Philippe Mateta(5골 0도움)."
+          "핵심 선수 매치업: 빌라 니콜라 잭슨(9골 1도움) vs 팰리스 장-필리프 마테타(5골 0도움)."
         ],
         "factors": [
           {
@@ -3911,7 +3911,7 @@
             "home_score": 75.8,
             "away_score": 42.0,
             "weight": 0.2,
-            "summary": "Nicolas Jackson(9골) vs Jean-Philippe Mateta(5골)"
+            "summary": "니콜라 잭슨(9골) vs 장-필리프 마테타(5골)"
           },
           {
             "label": "상대 전적 상성",
@@ -4015,7 +4015,7 @@
         "key_players": [
           {
             "player_id": "BRE-ESPN-1",
-            "name": "Keane Lewis-Potter",
+            "name": "킨 루이스-포터",
             "position": "FW",
             "goals": 5,
             "assists": 1,
@@ -4027,7 +4027,7 @@
           },
           {
             "player_id": "BRE-ESPN-2",
-            "name": "Jaidon Anthony",
+            "name": "제이든 앤서니",
             "position": "FW",
             "goals": 2,
             "assists": 4,
@@ -4039,7 +4039,7 @@
           },
           {
             "player_id": "BRE-ESPN-3",
-            "name": "Igor Thiago",
+            "name": "이고르 티아고",
             "position": "FW",
             "goals": 3,
             "assists": 2,
@@ -4117,7 +4117,7 @@
         "key_players": [
           {
             "player_id": "MCI-ESPN-1",
-            "name": "Erling Haaland",
+            "name": "엘링 홀란드",
             "position": "FW",
             "goals": 13,
             "assists": 0,
@@ -4129,7 +4129,7 @@
           },
           {
             "player_id": "MCI-ESPN-2",
-            "name": "Rayan Cherki",
+            "name": "라얀 셰르키",
             "position": "MF",
             "goals": 5,
             "assists": 2,
@@ -4141,7 +4141,7 @@
           },
           {
             "player_id": "MCI-ESPN-3",
-            "name": "Antoine Semenyo",
+            "name": "앙투안 세메뇨",
             "position": "FW",
             "goals": 2,
             "assists": 3,
@@ -4189,7 +4189,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 브렌트포드 1.65골 vs 맨시티 1.26골로 가장 유력한 스코어는 2 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.91골로 OVER 확률 54.7%, 양팀 모두 득점할 확률은 57.9%입니다.",
-          "핵심 선수 매치업: 브렌트포드 Keane Lewis-Potter(5골 1도움) vs 맨시티 Erling Haaland(13골 0도움)."
+          "핵심 선수 매치업: 브렌트포드 킨 루이스-포터(5골 1도움) vs 맨시티 엘링 홀란드(13골 0도움)."
         ],
         "factors": [
           {
@@ -4211,7 +4211,7 @@
             "home_score": 53.5,
             "away_score": 83.2,
             "weight": 0.2,
-            "summary": "Keane Lewis-Potter(5골) vs Erling Haaland(13골)"
+            "summary": "킨 루이스-포터(5골) vs 엘링 홀란드(13골)"
           },
           {
             "label": "상대 전적 상성",
@@ -4315,7 +4315,7 @@
         "key_players": [
           {
             "player_id": "EVE-ESPN-1",
-            "name": "Thierno Barry",
+            "name": "티에르노 바리",
             "position": "FW",
             "goals": 7,
             "assists": 2,
@@ -4327,7 +4327,7 @@
           },
           {
             "player_id": "EVE-ESPN-2",
-            "name": "Kiernan Dewsbury-Hall",
+            "name": "키어넌 듀스버리-홀",
             "position": "MF",
             "goals": 4,
             "assists": 1,
@@ -4339,7 +4339,7 @@
           },
           {
             "player_id": "EVE-ESPN-3",
-            "name": "James Tarkowski",
+            "name": "제임스 타르코프스키",
             "position": "DF",
             "goals": 1,
             "assists": 1,
@@ -4417,7 +4417,7 @@
         "key_players": [
           {
             "player_id": "FUL-ESPN-1",
-            "name": "Rodrigo Muniz",
+            "name": "호드리구 무니스",
             "position": "FW",
             "goals": 4,
             "assists": 1,
@@ -4429,7 +4429,7 @@
           },
           {
             "player_id": "FUL-ESPN-2",
-            "name": "Josh King",
+            "name": "조쉬 킹",
             "position": "MF",
             "goals": 2,
             "assists": 1,
@@ -4441,7 +4441,7 @@
           },
           {
             "player_id": "FUL-ESPN-3",
-            "name": "Oscar Bobb",
+            "name": "오스카 보브",
             "position": "MF",
             "goals": 1,
             "assists": 1,
@@ -4489,7 +4489,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.25골 vs 풀럼 1.02골로 가장 유력한 스코어는 1 : 0입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.27골로 UNDER 확률 61.2%, 양팀 모두 득점할 확률은 45.8%입니다.",
-          "핵심 선수 매치업: 에버튼 Thierno Barry(7골 2도움) vs 풀럼 Rodrigo Muniz(4골 1도움)."
+          "핵심 선수 매치업: 에버튼 티에르노 바리(7골 2도움) vs 풀럼 호드리구 무니스(4골 1도움)."
         ],
         "factors": [
           {
@@ -4511,7 +4511,7 @@
             "home_score": 44.8,
             "away_score": 21.0,
             "weight": 0.2,
-            "summary": "Thierno Barry(7골) vs Rodrigo Muniz(4골)"
+            "summary": "티에르노 바리(7골) vs 호드리구 무니스(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -4615,7 +4615,7 @@
         "key_players": [
           {
             "player_id": "LEE-ESPN-1",
-            "name": "Dominic Calvert-Lewin",
+            "name": "도미닉 칼버트-르윈",
             "position": "FW",
             "goals": 7,
             "assists": 2,
@@ -4627,7 +4627,7 @@
           },
           {
             "player_id": "LEE-ESPN-2",
-            "name": "Noah Okafor",
+            "name": "노아 오카포르",
             "position": "FW",
             "goals": 4,
             "assists": 0,
@@ -4639,7 +4639,7 @@
           },
           {
             "player_id": "LEE-ESPN-3",
-            "name": "Sean Longstaff",
+            "name": "션 롱스태프",
             "position": "MF",
             "goals": 2,
             "assists": 1,
@@ -4717,7 +4717,7 @@
         "key_players": [
           {
             "player_id": "IPS-ESPN-1",
-            "name": "Julio Enciso",
+            "name": "훌리오 엔시소",
             "position": "MF",
             "goals": 2,
             "assists": 3,
@@ -4729,7 +4729,7 @@
           },
           {
             "player_id": "IPS-ESPN-2",
-            "name": "Leif Davis",
+            "name": "리프 데이비스",
             "position": "DF",
             "goals": 3,
             "assists": 1,
@@ -4741,7 +4741,7 @@
           },
           {
             "player_id": "IPS-ESPN-3",
-            "name": "Emersonn",
+            "name": "에메르송",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -4789,7 +4789,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 리즈 1.73골 vs 입스위치 0.84골로 가장 유력한 스코어는 1 : 0입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.57골로 UNDER 확률 53.4%, 양팀 모두 득점할 확률은 46.9%입니다.",
-          "핵심 선수 매치업: 리즈 Dominic Calvert-Lewin(7골 2도움) vs 입스위치 Julio Enciso(2골 3도움)."
+          "핵심 선수 매치업: 리즈 도미닉 칼버트-르윈(7골 2도움) vs 입스위치 훌리오 엔시소(2골 3도움)."
         ],
         "factors": [
           {
@@ -4811,7 +4811,7 @@
             "home_score": 49.5,
             "away_score": 28.0,
             "weight": 0.2,
-            "summary": "Dominic Calvert-Lewin(7골) vs Julio Enciso(2골)"
+            "summary": "도미닉 칼버트-르윈(7골) vs 훌리오 엔시소(2골)"
           },
           {
             "label": "상대 전적 상성",
@@ -4915,7 +4915,7 @@
         "key_players": [
           {
             "player_id": "MUN-ESPN-1",
-            "name": "Bruno Fernandes",
+            "name": "브루노 페르난데스",
             "position": "MF",
             "goals": 5,
             "assists": 4,
@@ -4927,7 +4927,7 @@
           },
           {
             "player_id": "MUN-ESPN-2",
-            "name": "Bryan Mbeumo",
+            "name": "브라이언 음뵈모",
             "position": "FW",
             "goals": 5,
             "assists": 1,
@@ -4939,7 +4939,7 @@
           },
           {
             "player_id": "MUN-ESPN-3",
-            "name": "Matheus Cunha",
+            "name": "마테우스 쿠냐",
             "position": "FW",
             "goals": 3,
             "assists": 2,
@@ -5017,7 +5017,7 @@
         "key_players": [
           {
             "player_id": "COV-ESPN-1",
-            "name": "Jack Rudoni",
+            "name": "잭 루도니",
             "position": "MF",
             "goals": 4,
             "assists": 3,
@@ -5029,7 +5029,7 @@
           },
           {
             "player_id": "COV-ESPN-2",
-            "name": "Brandon Thomas-Asante",
+            "name": "브랜든 토마스-아산테",
             "position": "FW",
             "goals": 2,
             "assists": 2,
@@ -5041,7 +5041,7 @@
           },
           {
             "player_id": "COV-ESPN-3",
-            "name": "Tatsuhiro Sakamoto",
+            "name": "사카모토 타츠히로",
             "position": "MF",
             "goals": 2,
             "assists": 0,
@@ -5089,7 +5089,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 맨유 1.58골 vs 코벤트리 1.44골로 가장 유력한 스코어는 2 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.02골로 OVER 확률 57.2%, 양팀 모두 득점할 확률은 60.6%입니다.",
-          "핵심 선수 매치업: 맨유 Bruno Fernandes(5골 4도움) vs 코벤트리 Jack Rudoni(4골 3도움)."
+          "핵심 선수 매치업: 맨유 브루노 페르난데스(5골 4도움) vs 코벤트리 잭 루도니(4골 3도움)."
         ],
         "factors": [
           {
@@ -5111,7 +5111,7 @@
             "home_score": 63.4,
             "away_score": 28.3,
             "weight": 0.2,
-            "summary": "Bruno Fernandes(5골) vs Jack Rudoni(4골)"
+            "summary": "브루노 페르난데스(5골) vs 잭 루도니(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -5215,7 +5215,7 @@
         "key_players": [
           {
             "player_id": "NEW-ESPN-1",
-            "name": "Harvey Barnes",
+            "name": "하비 반스",
             "position": "MF",
             "goals": 6,
             "assists": 2,
@@ -5227,7 +5227,7 @@
           },
           {
             "player_id": "NEW-ESPN-2",
-            "name": "Jacob Murphy",
+            "name": "제이콥 머피",
             "position": "MF",
             "goals": 1,
             "assists": 3,
@@ -5239,7 +5239,7 @@
           },
           {
             "player_id": "NEW-ESPN-3",
-            "name": "Joe Willock",
+            "name": "조 윌록",
             "position": "MF",
             "goals": 2,
             "assists": 1,
@@ -5317,7 +5317,7 @@
         "key_players": [
           {
             "player_id": "SUN-ESPN-1",
-            "name": "Enzo Le Fée",
+            "name": "엔조 르 페",
             "position": "MF",
             "goals": 3,
             "assists": 1,
@@ -5329,7 +5329,7 @@
           },
           {
             "player_id": "SUN-ESPN-2",
-            "name": "Wilson Isidor",
+            "name": "윌슨 이시도르",
             "position": "FW",
             "goals": 3,
             "assists": 0,
@@ -5341,7 +5341,7 @@
           },
           {
             "player_id": "SUN-ESPN-3",
-            "name": "Brian Brobbey",
+            "name": "브라이언 브로비",
             "position": "FW",
             "goals": 3,
             "assists": 0,
@@ -5389,7 +5389,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.53골 vs 선덜랜드 0.79골로 가장 유력한 스코어는 1 : 0입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.32골로 UNDER 확률 59.9%, 양팀 모두 득점할 확률은 43.1%입니다.",
-          "핵심 선수 매치업: 뉴캐슬 Harvey Barnes(6골 2도움) vs 선덜랜드 Enzo Le Fée(3골 1도움)."
+          "핵심 선수 매치업: 뉴캐슬 하비 반스(6골 2도움) vs 선덜랜드 엔조 르 페(3골 1도움)."
         ],
         "factors": [
           {
@@ -5411,7 +5411,7 @@
             "home_score": 35.6,
             "away_score": 20.0,
             "weight": 0.2,
-            "summary": "Harvey Barnes(6골) vs Enzo Le Fée(3골)"
+            "summary": "하비 반스(6골) vs 엔조 르 페(3골)"
           },
           {
             "label": "상대 전적 상성",
@@ -5515,7 +5515,7 @@
         "key_players": [
           {
             "player_id": "NFO-ESPN-1",
-            "name": "Morgan Gibbs-White",
+            "name": "모건 깁스-화이트",
             "position": "MF",
             "goals": 3,
             "assists": 4,
@@ -5527,7 +5527,7 @@
           },
           {
             "player_id": "NFO-ESPN-2",
-            "name": "Liam Delap",
+            "name": "리암 델랍",
             "position": "FW",
             "goals": 4,
             "assists": 0,
@@ -5539,7 +5539,7 @@
           },
           {
             "player_id": "NFO-ESPN-3",
-            "name": "Dan Ndoye",
+            "name": "단 은도예",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -5617,7 +5617,7 @@
         "key_players": [
           {
             "player_id": "BHA-ESPN-1",
-            "name": "Pascal Gross",
+            "name": "파스칼 그로스",
             "position": "MF",
             "goals": 5,
             "assists": 4,
@@ -5629,7 +5629,7 @@
           },
           {
             "player_id": "BHA-ESPN-2",
-            "name": "Charalambos Kostoulas",
+            "name": "하랄람보스 코스툴라스",
             "position": "FW",
             "goals": 4,
             "assists": 2,
@@ -5641,7 +5641,7 @@
           },
           {
             "player_id": "BHA-ESPN-3",
-            "name": "Diego Gómez",
+            "name": "디에고 고메스",
             "position": "MF",
             "goals": 2,
             "assists": 4,
@@ -5689,7 +5689,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 노팅엄 0.97골 vs 브라이튼 1.19골로 가장 유력한 스코어는 0 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.15골로 UNDER 확률 64.2%, 양팀 모두 득점할 확률은 43.3%입니다.",
-          "핵심 선수 매치업: 노팅엄 Morgan Gibbs-White(3골 4도움) vs 브라이튼 Pascal Gross(5골 4도움)."
+          "핵심 선수 매치업: 노팅엄 모건 깁스-화이트(3골 4도움) vs 브라이튼 파스칼 그로스(5골 4도움)."
         ],
         "factors": [
           {
@@ -5711,7 +5711,7 @@
             "home_score": 42.0,
             "away_score": 61.0,
             "weight": 0.2,
-            "summary": "Morgan Gibbs-White(3골) vs Pascal Gross(5골)"
+            "summary": "모건 깁스-화이트(3골) vs 파스칼 그로스(5골)"
           },
           {
             "label": "상대 전적 상성",
@@ -5815,7 +5815,7 @@
         "key_players": [
           {
             "player_id": "CHE-ESPN-1",
-            "name": "Morgan Rogers",
+            "name": "모건 로저스",
             "position": "MF",
             "goals": 6,
             "assists": 2,
@@ -5827,7 +5827,7 @@
           },
           {
             "player_id": "CHE-ESPN-2",
-            "name": "João Pedro",
+            "name": "주앙 페드루",
             "position": "FW",
             "goals": 5,
             "assists": 3,
@@ -5839,7 +5839,7 @@
           },
           {
             "player_id": "CHE-ESPN-3",
-            "name": "Pedro Neto",
+            "name": "페드루 네투",
             "position": "FW",
             "goals": 3,
             "assists": 5,
@@ -5917,7 +5917,7 @@
         "key_players": [
           {
             "player_id": "LIV-ESPN-1",
-            "name": "Alexander Isak",
+            "name": "알렉산데르 이사크",
             "position": "FW",
             "goals": 7,
             "assists": 0,
@@ -5929,7 +5929,7 @@
           },
           {
             "player_id": "LIV-ESPN-2",
-            "name": "Florian Wirtz",
+            "name": "플로리안 비르츠",
             "position": "MF",
             "goals": 3,
             "assists": 5,
@@ -5941,7 +5941,7 @@
           },
           {
             "player_id": "LIV-ESPN-3",
-            "name": "Víctor Muñoz",
+            "name": "빅토르 무뇨스",
             "position": "FW",
             "goals": 3,
             "assists": 1,
@@ -5989,7 +5989,7 @@
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 첼시 1.59골 vs 리버풀 1.42골로 가장 유력한 스코어는 2 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.01골로 OVER 확률 57.1%, 양팀 모두 득점할 확률은 60.5%입니다.",
-          "핵심 선수 매치업: 첼시 Morgan Rogers(6골 2도움) vs 리버풀 Alexander Isak(7골 0도움)."
+          "핵심 선수 매치업: 첼시 모건 로저스(6골 2도움) vs 리버풀 알렉산데르 이사크(7골 0도움)."
         ],
         "factors": [
           {
@@ -6011,7 +6011,7 @@
             "home_score": 70.9,
             "away_score": 54.4,
             "weight": 0.2,
-            "summary": "Morgan Rogers(6골) vs Alexander Isak(7골)"
+            "summary": "모건 로저스(6골) vs 알렉산데르 이사크(7골)"
           },
           {
             "label": "상대 전적 상성",
