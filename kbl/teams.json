@@ -8,19 +8,32 @@
     "secondary_color": "#231F20",
     "rank": 1,
     "wins": 15,
-    "losses": 6,
-    "win_pct": 0.714,
+    "losses": 7,
+    "win_pct": 0.682,
     "home_wins": 9,
     "home_losses": 2,
     "away_wins": 6,
-    "away_losses": 4,
-    "avg_scored": 83.1,
-    "avg_conceded": 77.6,
+    "away_losses": 5,
+    "avg_scored": 82.8,
+    "avg_conceded": 78.5,
     "pace": 71.8,
-    "off_rating": 115.7,
-    "def_rating": 108.1,
-    "streak": "1패",
+    "off_rating": 115.3,
+    "def_rating": 109.3,
+    "streak": "2연패",
     "recent_games": [
+      {
+        "date": "2026-12-16",
+        "opponent_code": "KCC",
+        "opponent_name": "부산 KCC",
+        "is_home": false,
+        "scored": 80,
+        "conceded": 90,
+        "result": "L",
+        "fg_pct": 43.4,
+        "three_p_pct": 30.0,
+        "turnovers": 5,
+        "fastbreak": 0
+      },
       {
         "date": "2026-12-13",
         "opponent_code": "SK",
@@ -28,7 +41,11 @@
         "is_home": false,
         "scored": 64,
         "conceded": 69,
-        "result": "L"
+        "result": "L",
+        "fg_pct": 29.2,
+        "three_p_pct": 20.0,
+        "turnovers": 6,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-12",
@@ -37,7 +54,11 @@
         "is_home": true,
         "scored": 81,
         "conceded": 76,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 41.7,
+        "three_p_pct": 35.7,
+        "turnovers": 8,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-08",
@@ -46,7 +67,11 @@
         "is_home": true,
         "scored": 86,
         "conceded": 70,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-05",
@@ -55,16 +80,11 @@
         "is_home": false,
         "scored": 91,
         "conceded": 68,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-03",
-        "opponent_code": "LG",
-        "opponent_name": "창원 LG",
-        "is_home": false,
-        "scored": 79,
-        "conceded": 82,
-        "result": "L"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -81,7 +101,9 @@
         "eff": 23.7,
         "is_foreign": true,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "jk-2",
@@ -96,7 +118,9 @@
         "eff": 16.9,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "jk-3",
@@ -111,7 +135,9 @@
         "eff": 14.4,
         "is_foreign": false,
         "form_trend": "COLD",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "jk-4",
@@ -126,7 +152,9 @@
         "eff": 11.3,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -159,7 +187,11 @@
         "is_home": false,
         "scored": 69,
         "conceded": 83,
-        "result": "L"
+        "result": "L",
+        "fg_pct": 46.6,
+        "three_p_pct": 28.6,
+        "turnovers": 6,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-12",
@@ -168,7 +200,11 @@
         "is_home": true,
         "scored": 73,
         "conceded": 92,
-        "result": "L"
+        "result": "L",
+        "fg_pct": 33.3,
+        "three_p_pct": 21.2,
+        "turnovers": 11,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-09",
@@ -177,7 +213,11 @@
         "is_home": true,
         "scored": 78,
         "conceded": 86,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-06",
@@ -186,7 +226,11 @@
         "is_home": false,
         "scored": 69,
         "conceded": 82,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-04",
@@ -195,7 +239,11 @@
         "is_home": false,
         "scored": 94,
         "conceded": 93,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -212,7 +260,9 @@
         "eff": 24.1,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "ss-2",
@@ -227,7 +277,9 @@
         "eff": 17.6,
         "is_foreign": true,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "ss-3",
@@ -242,7 +294,9 @@
         "eff": 14.8,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "ss-4",
@@ -257,7 +311,9 @@
         "eff": 12.9,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -276,11 +332,11 @@
     "home_losses": 3,
     "away_wins": 2,
     "away_losses": 6,
-    "avg_scored": 78.5,
-    "avg_conceded": 79.9,
+    "avg_scored": 77.3,
+    "avg_conceded": 79.4,
     "pace": 74.8,
-    "off_rating": 104.9,
-    "def_rating": 106.8,
+    "off_rating": 103.3,
+    "def_rating": 106.1,
     "streak": "1패",
     "recent_games": [
       {
@@ -290,7 +346,11 @@
         "is_home": true,
         "scored": 75,
         "conceded": 92,
-        "result": "L"
+        "result": "L",
+        "fg_pct": 47.8,
+        "three_p_pct": 31.0,
+        "turnovers": 13,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-13",
@@ -299,7 +359,11 @@
         "is_home": true,
         "scored": 69,
         "conceded": 64,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 43.9,
+        "three_p_pct": 20.0,
+        "turnovers": 12,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-11",
@@ -308,7 +372,11 @@
         "is_home": true,
         "scored": 87,
         "conceded": 81,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 48.6,
+        "three_p_pct": 42.9,
+        "turnovers": 5,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-07",
@@ -317,7 +385,11 @@
         "is_home": false,
         "scored": 61,
         "conceded": 85,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-05",
@@ -326,7 +398,11 @@
         "is_home": false,
         "scored": 82,
         "conceded": 65,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -343,7 +419,9 @@
         "eff": 31.5,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "sk-2",
@@ -358,7 +436,9 @@
         "eff": 18.9,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "sk-3",
@@ -373,7 +453,9 @@
         "eff": 15.2,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "sk-4",
@@ -388,7 +470,9 @@
         "eff": 13.5,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -421,7 +505,11 @@
         "is_home": false,
         "scored": 100,
         "conceded": 79,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 58.2,
+        "three_p_pct": 40.0,
+        "turnovers": 8,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-10",
@@ -430,7 +518,11 @@
         "is_home": true,
         "scored": 86,
         "conceded": 81,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-06",
@@ -439,7 +531,11 @@
         "is_home": true,
         "scored": 82,
         "conceded": 69,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-05",
@@ -448,7 +544,11 @@
         "is_home": false,
         "scored": 73,
         "conceded": 58,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-11-15",
@@ -457,7 +557,11 @@
         "is_home": false,
         "scored": 77,
         "conceded": 80,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -474,7 +578,9 @@
         "eff": 25.2,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "kg-2",
@@ -489,7 +595,9 @@
         "eff": 16.1,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "kg-3",
@@ -504,7 +612,9 @@
         "eff": 15.3,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "kg-4",
@@ -519,7 +629,9 @@
         "eff": 11.9,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -552,7 +664,11 @@
         "is_home": true,
         "scored": 83,
         "conceded": 69,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 41.8,
+        "three_p_pct": 29.0,
+        "turnovers": 7,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-12",
@@ -561,7 +677,11 @@
         "is_home": true,
         "scored": 94,
         "conceded": 81,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 55.1,
+        "three_p_pct": 46.2,
+        "turnovers": 4,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-07",
@@ -570,7 +690,11 @@
         "is_home": true,
         "scored": 85,
         "conceded": 61,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-05",
@@ -579,7 +703,11 @@
         "is_home": true,
         "scored": 58,
         "conceded": 73,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-03",
@@ -588,7 +716,11 @@
         "is_home": true,
         "scored": 82,
         "conceded": 79,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -605,7 +737,9 @@
         "eff": 31.2,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "lg-2",
@@ -620,7 +754,9 @@
         "eff": 18.4,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "lg-3",
@@ -635,7 +771,9 @@
         "eff": 17.1,
         "is_foreign": true,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "lg-4",
@@ -650,7 +788,9 @@
         "eff": 15.0,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -683,7 +823,11 @@
         "is_home": false,
         "scored": 92,
         "conceded": 73,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 47.9,
+        "three_p_pct": 25.9,
+        "turnovers": 7,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-10",
@@ -692,7 +836,11 @@
         "is_home": false,
         "scored": 81,
         "conceded": 86,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-06",
@@ -701,7 +849,11 @@
         "is_home": true,
         "scored": 79,
         "conceded": 74,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-05",
@@ -710,7 +862,11 @@
         "is_home": true,
         "scored": 65,
         "conceded": 82,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-11-17",
@@ -719,7 +875,11 @@
         "is_home": true,
         "scored": 77,
         "conceded": 82,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -736,7 +896,9 @@
         "eff": 26.1,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "db-2",
@@ -751,7 +913,9 @@
         "eff": 22.4,
         "is_foreign": true,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "db-3",
@@ -766,7 +930,9 @@
         "eff": 21.9,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "db-4",
@@ -781,7 +947,168 @@
         "eff": 13.6,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
+      }
+    ]
+  },
+  {
+    "code": "KCC",
+    "name": "부산 KCC 이지스",
+    "short_name": "부산 KCC",
+    "city": "부산",
+    "primary_color": "#003DA5",
+    "secondary_color": "#D9272E",
+    "rank": 7,
+    "wins": 10,
+    "losses": 12,
+    "win_pct": 0.455,
+    "home_wins": 6,
+    "home_losses": 5,
+    "away_wins": 4,
+    "away_losses": 7,
+    "avg_scored": 87.4,
+    "avg_conceded": 86.1,
+    "pace": 75.6,
+    "off_rating": 115.6,
+    "def_rating": 113.9,
+    "streak": "1승",
+    "recent_games": [
+      {
+        "date": "2026-12-16",
+        "opponent_code": "JKG",
+        "opponent_name": "안양 정관장",
+        "is_home": true,
+        "scored": 90,
+        "conceded": 80,
+        "result": "W",
+        "fg_pct": 52.5,
+        "three_p_pct": 44.0,
+        "turnovers": 15,
+        "fastbreak": 0
+      },
+      {
+        "date": "2026-12-13",
+        "opponent_code": "KOGAS",
+        "opponent_name": "대구 한국가스공사",
+        "is_home": true,
+        "scored": 79,
+        "conceded": 100,
+        "result": "L",
+        "fg_pct": 47.8,
+        "three_p_pct": 22.2,
+        "turnovers": 6,
+        "fastbreak": 0
+      },
+      {
+        "date": "2026-12-11",
+        "opponent_code": "SK",
+        "opponent_name": "서울 SK",
+        "is_home": false,
+        "scored": 81,
+        "conceded": 87,
+        "result": "L",
+        "fg_pct": 42.1,
+        "three_p_pct": 30.6,
+        "turnovers": 6,
+        "fastbreak": 0
+      },
+      {
+        "date": "2026-12-09",
+        "opponent_code": "SAMSUNG",
+        "opponent_name": "서울 삼성",
+        "is_home": false,
+        "scored": 86,
+        "conceded": 78,
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
+      },
+      {
+        "date": "2026-12-06",
+        "opponent_code": "KT",
+        "opponent_name": "수원 KT",
+        "is_home": false,
+        "scored": 102,
+        "conceded": 101,
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
+      }
+    ],
+    "key_players": [
+      {
+        "player_id": "kcc-1",
+        "name": "숀 롱",
+        "position": "C",
+        "ppg": 21.8,
+        "rpg": 10.6,
+        "apg": 2.3,
+        "spg": 0.9,
+        "fg_pct": 56.4,
+        "three_p_pct": 24.0,
+        "eff": 27.5,
+        "is_foreign": true,
+        "form_trend": "HOT",
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
+      },
+      {
+        "player_id": "kcc-2",
+        "name": "허훈",
+        "position": "PG",
+        "ppg": 16.9,
+        "rpg": 2.7,
+        "apg": 6.2,
+        "spg": 1.2,
+        "fg_pct": 45.6,
+        "three_p_pct": 38.1,
+        "eff": 19.8,
+        "is_foreign": false,
+        "form_trend": "STEADY",
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
+      },
+      {
+        "player_id": "kcc-3",
+        "name": "루이스 킹",
+        "position": "SF/PF",
+        "ppg": 15.4,
+        "rpg": 5.8,
+        "apg": 2.5,
+        "spg": 1.1,
+        "fg_pct": 46.8,
+        "three_p_pct": 35.1,
+        "eff": 17.9,
+        "is_foreign": true,
+        "form_trend": "STEADY",
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
+      },
+      {
+        "player_id": "kcc-4",
+        "name": "장재석",
+        "position": "C/PF",
+        "ppg": 9.8,
+        "rpg": 5.2,
+        "apg": 2.1,
+        "spg": 0.8,
+        "fg_pct": 53.2,
+        "three_p_pct": 0.0,
+        "eff": 13.4,
+        "is_foreign": false,
+        "form_trend": "STEADY",
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -792,7 +1119,7 @@
     "city": "수원",
     "primary_color": "#D71920",
     "secondary_color": "#111111",
-    "rank": 7,
+    "rank": 8,
     "wins": 9,
     "losses": 11,
     "win_pct": 0.45,
@@ -814,7 +1141,11 @@
         "is_home": false,
         "scored": 92,
         "conceded": 75,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 45.3,
+        "three_p_pct": 32.4,
+        "turnovers": 9,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-13",
@@ -823,7 +1154,11 @@
         "is_home": false,
         "scored": 88,
         "conceded": 96,
-        "result": "L"
+        "result": "L",
+        "fg_pct": 46.8,
+        "three_p_pct": 33.3,
+        "turnovers": 6,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-06",
@@ -832,7 +1167,11 @@
         "is_home": true,
         "scored": 101,
         "conceded": 102,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-04",
@@ -841,7 +1180,11 @@
         "is_home": true,
         "scored": 85,
         "conceded": 69,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-11-19",
@@ -850,7 +1193,11 @@
         "is_home": true,
         "scored": 85,
         "conceded": 75,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -867,7 +1214,9 @@
         "eff": 30.8,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "kt-2",
@@ -882,7 +1231,9 @@
         "eff": 19.6,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "kt-3",
@@ -897,7 +1248,9 @@
         "eff": 15.9,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "kt-4",
@@ -912,138 +1265,9 @@
         "eff": 16.1,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
-      }
-    ]
-  },
-  {
-    "code": "KCC",
-    "name": "부산 KCC 이지스",
-    "short_name": "부산 KCC",
-    "city": "부산",
-    "primary_color": "#003DA5",
-    "secondary_color": "#D9272E",
-    "rank": 8,
-    "wins": 9,
-    "losses": 12,
-    "win_pct": 0.429,
-    "home_wins": 5,
-    "home_losses": 5,
-    "away_wins": 4,
-    "away_losses": 7,
-    "avg_scored": 87.2,
-    "avg_conceded": 87.3,
-    "pace": 75.6,
-    "off_rating": 115.3,
-    "def_rating": 115.5,
-    "streak": "2연패",
-    "recent_games": [
-      {
-        "date": "2026-12-13",
-        "opponent_code": "KOGAS",
-        "opponent_name": "대구 한국가스공사",
-        "is_home": true,
-        "scored": 79,
-        "conceded": 100,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-11",
-        "opponent_code": "SK",
-        "opponent_name": "서울 SK",
-        "is_home": false,
-        "scored": 81,
-        "conceded": 87,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-09",
-        "opponent_code": "SAMSUNG",
-        "opponent_name": "서울 삼성",
-        "is_home": false,
-        "scored": 86,
-        "conceded": 78,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-06",
-        "opponent_code": "KT",
-        "opponent_name": "수원 KT",
-        "is_home": false,
-        "scored": 102,
-        "conceded": 101,
-        "result": "W"
-      },
-      {
-        "date": "2026-12-04",
-        "opponent_code": "SAMSUNG",
-        "opponent_name": "서울 삼성",
-        "is_home": true,
-        "scored": 93,
-        "conceded": 94,
-        "result": "L"
-      }
-    ],
-    "key_players": [
-      {
-        "player_id": "kcc-1",
-        "name": "숀 롱",
-        "position": "C",
-        "ppg": 21.8,
-        "rpg": 10.6,
-        "apg": 2.3,
-        "spg": 0.9,
-        "fg_pct": 56.4,
-        "three_p_pct": 24.0,
-        "eff": 27.5,
-        "is_foreign": true,
-        "form_trend": "HOT",
-        "status": "ACTIVE"
-      },
-      {
-        "player_id": "kcc-2",
-        "name": "허훈",
-        "position": "PG",
-        "ppg": 16.9,
-        "rpg": 2.7,
-        "apg": 6.2,
-        "spg": 1.2,
-        "fg_pct": 45.6,
-        "three_p_pct": 38.1,
-        "eff": 19.8,
-        "is_foreign": false,
-        "form_trend": "STEADY",
-        "status": "ACTIVE"
-      },
-      {
-        "player_id": "kcc-3",
-        "name": "루이스 킹",
-        "position": "SF/PF",
-        "ppg": 15.4,
-        "rpg": 5.8,
-        "apg": 2.5,
-        "spg": 1.1,
-        "fg_pct": 46.8,
-        "three_p_pct": 35.1,
-        "eff": 17.9,
-        "is_foreign": true,
-        "form_trend": "STEADY",
-        "status": "ACTIVE"
-      },
-      {
-        "player_id": "kcc-4",
-        "name": "장재석",
-        "position": "C/PF",
-        "ppg": 9.8,
-        "rpg": 5.2,
-        "apg": 2.1,
-        "spg": 0.8,
-        "fg_pct": 53.2,
-        "three_p_pct": 0.0,
-        "eff": 13.4,
-        "is_foreign": false,
-        "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -1076,7 +1300,11 @@
         "is_home": false,
         "scored": 76,
         "conceded": 81,
-        "result": "L"
+        "result": "L",
+        "fg_pct": 41.4,
+        "three_p_pct": 40.6,
+        "turnovers": 16,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-05",
@@ -1085,7 +1313,11 @@
         "is_home": true,
         "scored": 68,
         "conceded": 91,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-03",
@@ -1094,7 +1326,11 @@
         "is_home": true,
         "scored": 81,
         "conceded": 73,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-11-15",
@@ -1103,7 +1339,11 @@
         "is_home": true,
         "scored": 89,
         "conceded": 83,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-11-12",
@@ -1112,7 +1352,11 @@
         "is_home": false,
         "scored": 88,
         "conceded": 87,
-        "result": "W"
+        "result": "W",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -1129,7 +1373,9 @@
         "eff": 22.1,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "sn-2",
@@ -1144,7 +1390,9 @@
         "eff": 21.5,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "sn-3",
@@ -1159,7 +1407,9 @@
         "eff": 20.6,
         "is_foreign": true,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "sn-4",
@@ -1174,7 +1424,9 @@
         "eff": 12.5,
         "is_foreign": false,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "sn-5",
@@ -1189,7 +1441,9 @@
         "eff": 23.6,
         "is_foreign": true,
         "form_trend": "COLD",
-        "status": "OUT"
+        "status": "OUT",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   },
@@ -1222,7 +1476,11 @@
         "is_home": true,
         "scored": 96,
         "conceded": 88,
-        "result": "W"
+        "result": "W",
+        "fg_pct": 48.7,
+        "three_p_pct": 46.4,
+        "turnovers": 8,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-12",
@@ -1231,7 +1489,11 @@
         "is_home": false,
         "scored": 81,
         "conceded": 94,
-        "result": "L"
+        "result": "L",
+        "fg_pct": 39.7,
+        "three_p_pct": 35.5,
+        "turnovers": 8,
+        "fastbreak": 0
       },
       {
         "date": "2026-12-08",
@@ -1240,7 +1502,11 @@
         "is_home": false,
         "scored": 70,
         "conceded": 86,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-06",
@@ -1249,7 +1515,11 @@
         "is_home": false,
         "scored": 74,
         "conceded": 79,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-12-04",
@@ -1258,7 +1528,11 @@
         "is_home": false,
         "scored": 69,
         "conceded": 85,
-        "result": "L"
+        "result": "L",
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -1275,7 +1549,9 @@
         "eff": 25.4,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "mb-2",
@@ -1290,7 +1566,9 @@
         "eff": 23.6,
         "is_foreign": true,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "mb-3",
@@ -1305,7 +1583,9 @@
         "eff": 18.9,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       },
       {
         "player_id": "mb-4",
@@ -1320,7 +1600,9 @@
         "eff": 14.6,
         "is_foreign": false,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null,
+        "last_fg_pct": null
       }
     ]
   }
