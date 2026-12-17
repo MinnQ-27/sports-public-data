@@ -72,7 +72,8 @@
         "xg_per90": 0.58,
         "rating": 7.82,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ars-2",
@@ -83,7 +84,8 @@
         "xg_per90": 0.69,
         "rating": 7.54,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ars-3",
@@ -94,7 +96,8 @@
         "xg_per90": 0.34,
         "rating": 7.61,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ars-4",
@@ -105,7 +108,8 @@
         "xg_per90": 0.14,
         "rating": 7.42,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -182,7 +186,8 @@
         "xg_per90": 0.85,
         "rating": 7.64,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "mci-2",
@@ -193,7 +198,8 @@
         "xg_per90": 0.43,
         "rating": 7.28,
         "form_trend": "COLD",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "mci-3",
@@ -204,7 +210,8 @@
         "xg_per90": 0.44,
         "rating": 7.21,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "mci-4",
@@ -215,7 +222,8 @@
         "xg_per90": 0.15,
         "rating": 7.12,
         "form_trend": "COLD",
-        "status": "OUT"
+        "status": "OUT",
+        "status_reason": null
       }
     ]
   },
@@ -292,7 +300,8 @@
         "xg_per90": 0.36,
         "rating": 7.21,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bha-2",
@@ -303,7 +312,8 @@
         "xg_per90": 0.44,
         "rating": 7.14,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bha-3",
@@ -314,7 +324,8 @@
         "xg_per90": 0.31,
         "rating": 7.08,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bha-4",
@@ -325,7 +336,8 @@
         "xg_per90": 0.14,
         "rating": 7.16,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -402,7 +414,8 @@
         "xg_per90": 0.72,
         "rating": 7.91,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "liv-2",
@@ -413,7 +426,8 @@
         "xg_per90": 0.64,
         "rating": 7.48,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "liv-3",
@@ -424,7 +438,8 @@
         "xg_per90": 0.41,
         "rating": 7.52,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "liv-4",
@@ -435,7 +450,8 @@
         "xg_per90": 0.11,
         "rating": 7.45,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -512,7 +528,8 @@
         "xg_per90": 0.52,
         "rating": 7.42,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bre-2",
@@ -523,7 +540,8 @@
         "xg_per90": 0.56,
         "rating": 7.34,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bre-3",
@@ -534,7 +552,8 @@
         "xg_per90": 0.22,
         "rating": 7.19,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bre-4",
@@ -545,7 +564,8 @@
         "xg_per90": 0.11,
         "rating": 7.05,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -622,7 +642,8 @@
         "xg_per90": 0.45,
         "rating": 7.28,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "hul-2",
@@ -633,7 +654,8 @@
         "xg_per90": 0.31,
         "rating": 7.12,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "hul-3",
@@ -644,7 +666,8 @@
         "xg_per90": 0.16,
         "rating": 7.09,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "hul-4",
@@ -655,7 +678,8 @@
         "xg_per90": 0.08,
         "rating": 7.15,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -732,7 +756,8 @@
         "xg_per90": 0.33,
         "rating": 6.95,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "lee-2",
@@ -743,7 +768,8 @@
         "xg_per90": 0.39,
         "rating": 6.88,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "lee-3",
@@ -754,7 +780,8 @@
         "xg_per90": 0.16,
         "rating": 7.04,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "lee-4",
@@ -765,7 +792,8 @@
         "xg_per90": 0.0,
         "rating": 6.72,
         "form_trend": "COLD",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -842,7 +870,8 @@
         "xg_per90": 0.66,
         "rating": 7.88,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "che-2",
@@ -853,7 +882,8 @@
         "xg_per90": 0.54,
         "rating": 7.39,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "che-3",
@@ -864,7 +894,8 @@
         "xg_per90": 0.25,
         "rating": 7.36,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "che-4",
@@ -875,7 +906,8 @@
         "xg_per90": 0.12,
         "rating": 7.44,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -952,7 +984,8 @@
         "xg_per90": 0.57,
         "rating": 7.26,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "avl-2",
@@ -963,7 +996,8 @@
         "xg_per90": 0.38,
         "rating": 7.29,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "avl-3",
@@ -974,7 +1008,8 @@
         "xg_per90": 0.19,
         "rating": 7.18,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "avl-4",
@@ -985,7 +1020,8 @@
         "xg_per90": 0.0,
         "rating": 7.15,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1062,7 +1098,8 @@
         "xg_per90": 0.44,
         "rating": 7.33,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "new-2",
@@ -1073,7 +1110,8 @@
         "xg_per90": 0.21,
         "rating": 7.41,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "new-3",
@@ -1084,7 +1122,8 @@
         "xg_per90": 0.37,
         "rating": 7.12,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "new-4",
@@ -1095,7 +1134,8 @@
         "xg_per90": 0.16,
         "rating": 7.24,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1172,7 +1212,8 @@
         "xg_per90": 0.42,
         "rating": 7.31,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bou-2",
@@ -1183,7 +1224,8 @@
         "xg_per90": 0.48,
         "rating": 7.14,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bou-3",
@@ -1194,7 +1236,8 @@
         "xg_per90": 0.39,
         "rating": 7.19,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "bou-4",
@@ -1205,7 +1248,8 @@
         "xg_per90": 0.11,
         "rating": 7.22,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1282,7 +1326,8 @@
         "xg_per90": 0.54,
         "rating": 7.25,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "tot-2",
@@ -1293,7 +1338,8 @@
         "xg_per90": 0.45,
         "rating": 7.18,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "tot-3",
@@ -1304,7 +1350,8 @@
         "xg_per90": 0.39,
         "rating": 7.36,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "tot-4",
@@ -1315,7 +1362,8 @@
         "xg_per90": 0.08,
         "rating": 7.12,
         "form_trend": "COLD",
-        "status": "GTD"
+        "status": "GTD",
+        "status_reason": null
       }
     ]
   },
@@ -1392,7 +1440,8 @@
         "xg_per90": 0.31,
         "rating": 7.05,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "eve-2",
@@ -1403,7 +1452,8 @@
         "xg_per90": 0.24,
         "rating": 7.02,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "eve-3",
@@ -1414,7 +1464,8 @@
         "xg_per90": 0.34,
         "rating": 6.78,
         "form_trend": "COLD",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "eve-4",
@@ -1425,7 +1476,8 @@
         "xg_per90": 0.0,
         "rating": 7.14,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1502,7 +1554,8 @@
         "xg_per90": 0.56,
         "rating": 7.38,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "nfo-2",
@@ -1513,7 +1566,8 @@
         "xg_per90": 0.36,
         "rating": 7.32,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "nfo-3",
@@ -1524,7 +1578,8 @@
         "xg_per90": 0.29,
         "rating": 7.11,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "nfo-4",
@@ -1535,7 +1590,8 @@
         "xg_per90": 0.08,
         "rating": 7.29,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1612,7 +1668,8 @@
         "xg_per90": 0.42,
         "rating": 7.04,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "cov-2",
@@ -1623,7 +1680,8 @@
         "xg_per90": 0.25,
         "rating": 7.01,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "cov-3",
@@ -1634,7 +1692,8 @@
         "xg_per90": 0.34,
         "rating": 6.89,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "cov-4",
@@ -1645,7 +1704,8 @@
         "xg_per90": 0.09,
         "rating": 6.75,
         "form_trend": "COLD",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1722,7 +1782,8 @@
         "xg_per90": 0.46,
         "rating": 7.11,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ful-2",
@@ -1733,7 +1794,8 @@
         "xg_per90": 0.31,
         "rating": 7.24,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ful-3",
@@ -1744,7 +1806,8 @@
         "xg_per90": 0.29,
         "rating": 7.12,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ful-4",
@@ -1755,7 +1818,8 @@
         "xg_per90": 0.09,
         "rating": 7.35,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1832,7 +1896,8 @@
         "xg_per90": 0.26,
         "rating": 6.92,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "sun-2",
@@ -1843,7 +1908,8 @@
         "xg_per90": 0.34,
         "rating": 6.81,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "sun-3",
@@ -1854,7 +1920,8 @@
         "xg_per90": 0.18,
         "rating": 6.79,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "sun-4",
@@ -1865,7 +1932,8 @@
         "xg_per90": 0.07,
         "rating": 6.71,
         "form_trend": "COLD",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -1942,7 +2010,8 @@
         "xg_per90": 0.48,
         "rating": 7.18,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ips-2",
@@ -1953,7 +2022,8 @@
         "xg_per90": 0.31,
         "rating": 7.06,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ips-3",
@@ -1964,7 +2034,8 @@
         "xg_per90": 0.12,
         "rating": 7.11,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "ips-4",
@@ -1975,7 +2046,8 @@
         "xg_per90": 0.07,
         "rating": 6.84,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -2052,7 +2124,8 @@
         "xg_per90": 0.42,
         "rating": 7.39,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "mun-2",
@@ -2063,7 +2136,8 @@
         "xg_per90": 0.36,
         "rating": 7.34,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "mun-3",
@@ -2074,7 +2148,8 @@
         "xg_per90": 0.41,
         "rating": 6.98,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "mun-4",
@@ -2085,7 +2160,8 @@
         "xg_per90": 0.09,
         "rating": 7.08,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   },
@@ -2162,7 +2238,8 @@
         "xg_per90": 0.45,
         "rating": 7.09,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "cry-2",
@@ -2173,7 +2250,8 @@
         "xg_per90": 0.34,
         "rating": 7.12,
         "form_trend": "HOT",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "cry-3",
@@ -2184,7 +2262,8 @@
         "xg_per90": 0.09,
         "rating": 7.18,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       },
       {
         "player_id": "cry-4",
@@ -2195,7 +2274,8 @@
         "xg_per90": 0.0,
         "rating": 7.06,
         "form_trend": "STEADY",
-        "status": "ACTIVE"
+        "status": "ACTIVE",
+        "status_reason": null
       }
     ]
   }
