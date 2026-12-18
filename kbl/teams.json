@@ -558,10 +558,10 @@
         "scored": 77,
         "conceded": 80,
         "result": "L",
-        "fg_pct": 38.2,
-        "three_p_pct": 24.1,
-        "turnovers": 11,
-        "fastbreak": 0
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -1194,10 +1194,10 @@
         "scored": 85,
         "conceded": 75,
         "result": "W",
-        "fg_pct": 47.8,
-        "three_p_pct": 35.5,
-        "turnovers": 10,
-        "fastbreak": 0
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       }
     ],
     "key_players": [
@@ -1340,10 +1340,10 @@
         "scored": 89,
         "conceded": 83,
         "result": "W",
-        "fg_pct": 45.3,
-        "three_p_pct": 30.8,
-        "turnovers": 9,
-        "fastbreak": 0
+        "fg_pct": null,
+        "three_p_pct": null,
+        "turnovers": null,
+        "fastbreak": null
       },
       {
         "date": "2026-11-12",
