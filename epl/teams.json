@@ -765,15 +765,6 @@
         "scored": 2,
         "conceded": 1,
         "result": "W"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent_code": "NFO",
-        "opponent_name": "노팅엄",
-        "is_home": false,
-        "scored": 2,
-        "conceded": 3,
-        "result": "L"
       }
     ],
     "key_players": [
@@ -1377,15 +1368,6 @@
         "scored": 1,
         "conceded": 1,
         "result": "D"
-      },
-      {
-        "date": "2026-11-28",
-        "opponent_code": "CHE",
-        "opponent_name": "첼시",
-        "is_home": true,
-        "scored": 3,
-        "conceded": 2,
-        "result": "W"
       }
     ],
     "key_players": [
