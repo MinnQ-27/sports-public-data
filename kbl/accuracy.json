@@ -3,38 +3,453 @@
   "win_hits": 13,
   "win_misses": 7,
   "win_accuracy_pct": 65.0,
-  "total_ou_hits": 5,
-  "total_ou_misses": 15,
-  "total_ou_accuracy_pct": 25.0,
-  "avg_total_error": 13.5,
-  "recent_streak_text": "최근 승패 예측 1연속 적중 중",
+  "total_ou_hits": 7,
+  "total_ou_misses": 13,
+  "total_ou_accuracy_pct": 35.0,
+  "avg_total_error": 12.7,
+  "recent_streak_text": "최근 승패 예측 1연속 미적중",
   "by_confidence": [
     {
       "tier": "HIGH",
-      "games": 10,
-      "win_hits": 6,
-      "win_accuracy": 60.0,
+      "games": 12,
+      "win_hits": 8,
+      "win_accuracy": 66.7,
       "total_hits": 0,
       "total_accuracy": 0.0
     },
     {
       "tier": "MEDIUM",
-      "games": 6,
-      "win_hits": 4,
-      "win_accuracy": 66.7,
+      "games": 4,
+      "win_hits": 3,
+      "win_accuracy": 75.0,
       "total_hits": 3,
       "total_accuracy": 37.5
     },
     {
       "tier": "LOW",
       "games": 4,
-      "win_hits": 3,
-      "win_accuracy": 75.0,
-      "total_hits": 2,
-      "total_accuracy": 22.2
+      "win_hits": 2,
+      "win_accuracy": 50.0,
+      "total_hits": 4,
+      "total_accuracy": 50.0
     }
   ],
   "evaluated_games": [
+    {
+      "game": {
+        "game_id": "S49G01N103",
+        "date": "2026-12-18",
+        "time": "19:00",
+        "arena": "잠실학생체육관",
+        "season": "2026-2027",
+        "status": "FINISHED",
+        "home_code": "SAMSUNG",
+        "away_code": "SONO",
+        "total_line": 167.5,
+        "actual_home_score": 71,
+        "actual_away_score": 79,
+        "home_back_to_back": false,
+        "away_back_to_back": false
+      },
+      "home_team": {
+        "code": "SAMSUNG",
+        "name": "서울 삼성 썬더스",
+        "short_name": "서울 삼성",
+        "city": "서울",
+        "primary_color": "#1428A0",
+        "secondary_color": "#00B5E2",
+        "rank": 2,
+        "wins": 13,
+        "losses": 8,
+        "win_pct": 0.619,
+        "home_wins": 6,
+        "home_losses": 5,
+        "away_wins": 7,
+        "away_losses": 3,
+        "avg_scored": 80.1,
+        "avg_conceded": 85.0,
+        "pace": 72.4,
+        "off_rating": 110.6,
+        "def_rating": 117.4,
+        "streak": "5연패",
+        "recent_games": [
+          {
+            "date": "2026-12-18",
+            "opponent_code": "SONO",
+            "opponent_name": "고양 소노",
+            "is_home": true,
+            "scored": 71,
+            "conceded": 79,
+            "result": "L",
+            "fg_pct": 42.4,
+            "three_p_pct": 33.3,
+            "turnovers": 11,
+            "fastbreak": 0
+          },
+          {
+            "date": "2026-12-14",
+            "opponent_code": "LG",
+            "opponent_name": "창원 LG",
+            "is_home": false,
+            "scored": 69,
+            "conceded": 83,
+            "result": "L",
+            "fg_pct": 46.6,
+            "three_p_pct": 28.6,
+            "turnovers": 6,
+            "fastbreak": 0
+          },
+          {
+            "date": "2026-12-12",
+            "opponent_code": "DB",
+            "opponent_name": "원주 DB",
+            "is_home": true,
+            "scored": 73,
+            "conceded": 92,
+            "result": "L",
+            "fg_pct": 33.3,
+            "three_p_pct": 21.2,
+            "turnovers": 11,
+            "fastbreak": 0
+          },
+          {
+            "date": "2026-12-09",
+            "opponent_code": "KCC",
+            "opponent_name": "부산 KCC",
+            "is_home": true,
+            "scored": 78,
+            "conceded": 86,
+            "result": "L",
+            "fg_pct": 41.1,
+            "three_p_pct": 22.6,
+            "turnovers": 12,
+            "fastbreak": 0
+          },
+          {
+            "date": "2026-12-06",
+            "opponent_code": "KOGAS",
+            "opponent_name": "대구 한국가스공사",
+            "is_home": false,
+            "scored": 69,
+            "conceded": 82,
+            "result": "L",
+            "fg_pct": 40.0,
+            "three_p_pct": 15.4,
+            "turnovers": 13,
+            "fastbreak": 0
+          }
+        ],
+        "key_players": [
+          {
+            "player_id": "ss-1",
+            "name": "케렘 칸터",
+            "position": "C/PF",
+            "ppg": 19.8,
+            "rpg": 9.6,
+            "apg": 2.4,
+            "spg": 0.8,
+            "fg_pct": 54.2,
+            "three_p_pct": 31.0,
+            "eff": 24.1,
+            "is_foreign": true,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          },
+          {
+            "player_id": "ss-2",
+            "name": "크리스 맥컬러",
+            "position": "PF",
+            "ppg": 15.2,
+            "rpg": 6.8,
+            "apg": 1.9,
+            "spg": 1.0,
+            "fg_pct": 47.5,
+            "three_p_pct": 34.2,
+            "eff": 17.6,
+            "is_foreign": true,
+            "form_trend": "STEADY",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          },
+          {
+            "player_id": "ss-3",
+            "name": "이관희",
+            "position": "SG",
+            "ppg": 13.6,
+            "rpg": 3.4,
+            "apg": 3.5,
+            "spg": 1.2,
+            "fg_pct": 44.1,
+            "three_p_pct": 36.2,
+            "eff": 14.8,
+            "is_foreign": false,
+            "form_trend": "STEADY",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          },
+          {
+            "player_id": "ss-4",
+            "name": "최성모",
+            "position": "PG/SG",
+            "ppg": 10.2,
+            "rpg": 3.1,
+            "apg": 4.3,
+            "spg": 1.3,
+            "fg_pct": 43.6,
+            "three_p_pct": 35.4,
+            "eff": 12.9,
+            "is_foreign": false,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          }
+        ]
+      },
+      "away_team": {
+        "code": "SONO",
+        "name": "고양 소노 스카이거너스",
+        "short_name": "고양 소노",
+        "city": "고양",
+        "primary_color": "#009FE3",
+        "secondary_color": "#1D2951",
+        "rank": 8,
+        "wins": 9,
+        "losses": 11,
+        "win_pct": 0.45,
+        "home_wins": 5,
+        "home_losses": 4,
+        "away_wins": 4,
+        "away_losses": 7,
+        "avg_scored": 85.2,
+        "avg_conceded": 86.7,
+        "pace": 75.1,
+        "off_rating": 113.4,
+        "def_rating": 115.4,
+        "streak": "1승",
+        "recent_games": [
+          {
+            "date": "2026-12-18",
+            "opponent_code": "SAMSUNG",
+            "opponent_name": "서울 삼성",
+            "is_home": false,
+            "scored": 79,
+            "conceded": 71,
+            "result": "W",
+            "fg_pct": 41.4,
+            "three_p_pct": 38.2,
+            "turnovers": 5,
+            "fastbreak": 0
+          },
+          {
+            "date": "2026-12-12",
+            "opponent_code": "JKG",
+            "opponent_name": "안양 정관장",
+            "is_home": false,
+            "scored": 76,
+            "conceded": 81,
+            "result": "L",
+            "fg_pct": 41.4,
+            "three_p_pct": 40.6,
+            "turnovers": 16,
+            "fastbreak": 0
+          },
+          {
+            "date": "2026-12-05",
+            "opponent_code": "JKG",
+            "opponent_name": "안양 정관장",
+            "is_home": true,
+            "scored": 68,
+            "conceded": 91,
+            "result": "L",
+            "fg_pct": 33.3,
+            "three_p_pct": 32.4,
+            "turnovers": 12,
+            "fastbreak": 0
+          },
+          {
+            "date": "2026-12-03",
+            "opponent_code": "SK",
+            "opponent_name": "서울 SK",
+            "is_home": true,
+            "scored": 81,
+            "conceded": 73,
+            "result": "W",
+            "fg_pct": null,
+            "three_p_pct": null,
+            "turnovers": null,
+            "fastbreak": null
+          },
+          {
+            "date": "2026-11-15",
+            "opponent_code": "DB",
+            "opponent_name": "원주 DB",
+            "is_home": true,
+            "scored": 89,
+            "conceded": 83,
+            "result": "W",
+            "fg_pct": null,
+            "three_p_pct": null,
+            "turnovers": null,
+            "fastbreak": null
+          }
+        ],
+        "key_players": [
+          {
+            "player_id": "sn-1",
+            "name": "이정현",
+            "position": "PG/SG",
+            "ppg": 19.6,
+            "rpg": 3.5,
+            "apg": 6.1,
+            "spg": 1.8,
+            "fg_pct": 45.1,
+            "three_p_pct": 37.9,
+            "eff": 22.1,
+            "is_foreign": false,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          },
+          {
+            "player_id": "sn-2",
+            "name": "자니 오브라이언트",
+            "position": "C/PF",
+            "ppg": 17.4,
+            "rpg": 8.9,
+            "apg": 2.3,
+            "spg": 0.8,
+            "fg_pct": 48.6,
+            "three_p_pct": 34.2,
+            "eff": 21.5,
+            "is_foreign": true,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          },
+          {
+            "player_id": "sn-3",
+            "name": "올루페미 올루조비",
+            "position": "C",
+            "ppg": 16.2,
+            "rpg": 9.1,
+            "apg": 2.1,
+            "spg": 0.8,
+            "fg_pct": 52.1,
+            "three_p_pct": 25.0,
+            "eff": 20.6,
+            "is_foreign": true,
+            "form_trend": "STEADY",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          },
+          {
+            "player_id": "sn-4",
+            "name": "김진유",
+            "position": "SG",
+            "ppg": 9.8,
+            "rpg": 4.1,
+            "apg": 3.2,
+            "spg": 1.4,
+            "fg_pct": 43.9,
+            "three_p_pct": 33.5,
+            "eff": 12.5,
+            "is_foreign": false,
+            "form_trend": "STEADY",
+            "status": "ACTIVE",
+            "status_reason": null,
+            "last_fg_pct": null
+          }
+        ]
+      },
+      "h2h": {
+        "home_code": "SAMSUNG",
+        "away_code": "SONO",
+        "home_wins": 1,
+        "away_wins": 0,
+        "avg_total_points": 182.0,
+        "avg_home_margin": 8.0,
+        "recent_meetings": [
+          {
+            "date": "2026-10-30",
+            "home_code": "SONO",
+            "away_code": "SAMSUNG",
+            "home_score": 87,
+            "away_score": 95
+          }
+        ]
+      },
+      "prediction": {
+        "home_win_prob": 51.6,
+        "away_win_prob": 48.4,
+        "predicted_winner_code": "SAMSUNG",
+        "predicted_winner_name": "서울 삼성",
+        "win_confidence": "LOW",
+        "predicted_home_score": 86.2,
+        "predicted_away_score": 84.9,
+        "predicted_total_points": 171.1,
+        "total_line": 167.5,
+        "total_pick": "OVER",
+        "total_prob": 76.9,
+        "total_confidence": "HIGH",
+        "summary_headline": "서울 삼성 승리 유력 (51.6%) · 총득점 167.5 기준 OVER (171.1점 예상)",
+        "deep_insights": [
+          "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 고양 소노 이정현(평균 19.6점·3.5리바운드)의 효율 싸움이 승부처입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.8(리그 평균 73.0)와 맞대결 평균 총득점 182.0점을 반영할 때 예상 총득점은 171.1점으로 기준점(167.5) 대비 +3.6점 높은 오버 흐름입니다.",
+          "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -13.5점 마진을 기록 중이며, 고양 소노은 -3.5점 마진을 보이고 있습니다.",
+          "상성 포인트: 최근 1차례 맞대결에서 서울 삼성 기준 평균 득실 마진 +8.0점으로 홈팀 상성 우위가 확인됩니다."
+        ],
+        "factors": [
+          {
+            "label": "시즌 공수 효율",
+            "home_score": 39.2,
+            "away_score": 43.9,
+            "weight": 0.3,
+            "summary": "서울 삼성 Net -6.8 vs 고양 소노 Net -2.0"
+          },
+          {
+            "label": "최근 5경기 득실점",
+            "home_score": 15.0,
+            "away_score": 41.2,
+            "weight": 0.25,
+            "summary": "서울 삼성 최근 72.2득/85.8실 vs 고양 소노 78.5득/82.0실"
+          },
+          {
+            "label": "핵심 선수단 전력",
+            "home_score": 59.2,
+            "away_score": 76.3,
+            "weight": 0.2,
+            "summary": "케렘 칸터(EFF 24.1) vs 이정현(EFF 22.1)"
+          },
+          {
+            "label": "상대 전적 상성",
+            "home_score": 90.3,
+            "away_score": 15.0,
+            "weight": 0.15,
+            "summary": "최근 맞대결 서울 삼성 1승 0패 (평균 합계 182.0점)"
+          },
+          {
+            "label": "홈/원정 경기력",
+            "home_score": 57.6,
+            "away_score": 39.1,
+            "weight": 0.1,
+            "summary": "서울 삼성 홈 6승 5패 vs 고양 소노 원정 4승 7패"
+          }
+        ]
+      },
+      "actual_winner_code": "SONO",
+      "actual_total_points": 150,
+      "ai_win_correct": false,
+      "ai_total_correct": false,
+      "total_point_error": 21.1
+    },
     {
       "game": {
         "game_id": "S49G01N102",
@@ -1290,7 +1705,7 @@
         "status": "FINISHED",
         "home_code": "LG",
         "away_code": "SAMSUNG",
-        "total_line": 164.5,
+        "total_line": 162.5,
         "actual_home_score": 83,
         "actual_away_score": 69,
         "home_back_to_back": false,
@@ -1464,19 +1879,32 @@
         "secondary_color": "#00B5E2",
         "rank": 2,
         "wins": 13,
-        "losses": 7,
-        "win_pct": 0.65,
+        "losses": 8,
+        "win_pct": 0.619,
         "home_wins": 6,
-        "home_losses": 4,
+        "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.8,
-        "avg_conceded": 85.5,
+        "avg_scored": 80.1,
+        "avg_conceded": 85.0,
         "pace": 72.4,
-        "off_rating": 111.6,
-        "def_rating": 118.1,
-        "streak": "4연패",
+        "off_rating": 110.6,
+        "def_rating": 117.4,
+        "streak": "5연패",
         "recent_games": [
+          {
+            "date": "2026-12-18",
+            "opponent_code": "SONO",
+            "opponent_name": "고양 소노",
+            "is_home": true,
+            "scored": 71,
+            "conceded": 79,
+            "result": "L",
+            "fg_pct": 42.4,
+            "three_p_pct": 33.3,
+            "turnovers": 11,
+            "fastbreak": 0
+          },
           {
             "date": "2026-12-14",
             "opponent_code": "LG",
@@ -1527,19 +1955,6 @@
             "fg_pct": 40.0,
             "three_p_pct": 15.4,
             "turnovers": 13,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-04",
-            "opponent_code": "KCC",
-            "opponent_name": "부산 KCC",
-            "is_home": false,
-            "scored": 94,
-            "conceded": 93,
-            "result": "W",
-            "fg_pct": 50.0,
-            "three_p_pct": 28.6,
-            "turnovers": 7,
             "fastbreak": 0
           }
         ],
@@ -1632,39 +2047,39 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 64.3,
-        "away_win_prob": 35.7,
+        "home_win_prob": 65.5,
+        "away_win_prob": 34.5,
         "predicted_winner_code": "LG",
         "predicted_winner_name": "창원 LG",
-        "win_confidence": "MEDIUM",
-        "predicted_home_score": 86.5,
-        "predicted_away_score": 81.3,
-        "predicted_total_points": 167.8,
-        "total_line": 164.5,
+        "win_confidence": "HIGH",
+        "predicted_home_score": 86.0,
+        "predicted_away_score": 80.2,
+        "predicted_total_points": 166.2,
+        "total_line": 162.5,
         "total_pick": "OVER",
-        "total_prob": 75.0,
+        "total_prob": 77.4,
         "total_confidence": "HIGH",
-        "summary_headline": "창원 LG 승리 유력 (64.3%) · 총득점 164.5 기준 OVER (167.8점 예상)",
+        "summary_headline": "창원 LG 승리 유력 (65.5%) · 총득점 162.5 기준 OVER (166.2점 예상)",
         "deep_insights": [
           "에이스 매치업: 창원 LG 아셈 마레이(평균 19.8점·14.6리바운드) vs 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.3(리그 평균 73.0)와 맞대결 평균 총득점 182.0점을 반영할 때 예상 총득점은 167.8점으로 기준점(164.5) 대비 +3.3점 높은 오버 흐름입니다.",
-          "최근 득실점 추세: 창원 LG은 최근 경기 평균 +6.2점 마진을 기록 중이며, 서울 삼성은 -9.8점 마진을 보이고 있습니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.3(리그 평균 73.0)와 맞대결 평균 총득점 182.0점을 반영할 때 예상 총득점은 166.2점으로 기준점(162.5) 대비 +3.7점 높은 오버 흐름입니다.",
+          "최근 득실점 추세: 창원 LG은 최근 경기 평균 +6.2점 마진을 기록 중이며, 서울 삼성은 -13.3점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 창원 LG 기준 평균 득실 마진 -6.0점으로 원정팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
             "home_score": 63.4,
-            "away_score": 41.0,
+            "away_score": 39.2,
             "weight": 0.3,
-            "summary": "창원 LG Net +5.7 vs 서울 삼성 Net -6.5"
+            "summary": "창원 LG Net +5.7 vs 서울 삼성 Net -6.8"
           },
           {
             "label": "최근 5경기 득실점",
             "home_score": 72.6,
-            "away_score": 18.6,
+            "away_score": 15.0,
             "weight": 0.25,
-            "summary": "창원 LG 최근 79.8득/73.5실 vs 서울 삼성 78.5득/88.2실"
+            "summary": "창원 LG 최근 79.8득/73.5실 vs 서울 삼성 73.3득/86.7실"
           },
           {
             "label": "핵심 선수단 전력",
@@ -1693,7 +2108,7 @@
       "actual_total_points": 152,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_point_error": 15.8
+      "total_point_error": 14.2
     },
     {
       "game": {
@@ -2952,7 +3367,7 @@
         "status": "FINISHED",
         "home_code": "SAMSUNG",
         "away_code": "DB",
-        "total_line": 161.5,
+        "total_line": 160.5,
         "actual_home_score": 73,
         "actual_away_score": 92,
         "home_back_to_back": false,
@@ -2967,19 +3382,32 @@
         "secondary_color": "#00B5E2",
         "rank": 2,
         "wins": 13,
-        "losses": 7,
-        "win_pct": 0.65,
+        "losses": 8,
+        "win_pct": 0.619,
         "home_wins": 6,
-        "home_losses": 4,
+        "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.8,
-        "avg_conceded": 85.5,
+        "avg_scored": 80.1,
+        "avg_conceded": 85.0,
         "pace": 72.4,
-        "off_rating": 111.6,
-        "def_rating": 118.1,
-        "streak": "4연패",
+        "off_rating": 110.6,
+        "def_rating": 117.4,
+        "streak": "5연패",
         "recent_games": [
+          {
+            "date": "2026-12-18",
+            "opponent_code": "SONO",
+            "opponent_name": "고양 소노",
+            "is_home": true,
+            "scored": 71,
+            "conceded": 79,
+            "result": "L",
+            "fg_pct": 42.4,
+            "three_p_pct": 33.3,
+            "turnovers": 11,
+            "fastbreak": 0
+          },
           {
             "date": "2026-12-14",
             "opponent_code": "LG",
@@ -3030,19 +3458,6 @@
             "fg_pct": 40.0,
             "three_p_pct": 15.4,
             "turnovers": 13,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-04",
-            "opponent_code": "KCC",
-            "opponent_name": "부산 KCC",
-            "is_home": false,
-            "scored": 94,
-            "conceded": 93,
-            "result": "W",
-            "fg_pct": 50.0,
-            "three_p_pct": 28.6,
-            "turnovers": 7,
             "fastbreak": 0
           }
         ],
@@ -3294,39 +3709,39 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 34.4,
-        "away_win_prob": 65.6,
+        "home_win_prob": 31.1,
+        "away_win_prob": 68.9,
         "predicted_winner_code": "DB",
         "predicted_winner_name": "원주 DB",
         "win_confidence": "HIGH",
-        "predicted_home_score": 80.4,
-        "predicted_away_score": 83.1,
-        "predicted_total_points": 163.5,
-        "total_line": 161.5,
+        "predicted_home_score": 78.9,
+        "predicted_away_score": 82.6,
+        "predicted_total_points": 161.5,
+        "total_line": 160.5,
         "total_pick": "OVER",
-        "total_prob": 66.1,
-        "total_confidence": "MEDIUM",
-        "summary_headline": "원주 DB 승리 유력 (65.6%) · 총득점 161.5 기준 OVER (163.5점 예상)",
+        "total_prob": 58.3,
+        "total_confidence": "LOW",
+        "summary_headline": "원주 DB 승리 유력 (68.9%) · 총득점 160.5 기준 OVER (161.5점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 원주 DB 레이션 해먼즈(평균 21.2점·8.9리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.2(리그 평균 73.0)와 맞대결 평균 총득점 160.0점을 반영할 때 예상 총득점은 163.5점으로 기준점(161.5) 대비 +2.0점 높은 오버 흐름입니다.",
-          "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -6.7점 마진을 기록 중이며, 원주 DB은 -5.7점 마진을 보이고 있습니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.2(리그 평균 73.0)와 맞대결 평균 총득점 160.0점을 반영할 때 예상 총득점은 161.5점으로 기준점(160.5) 대비 +1.0점 높은 오버 흐름입니다.",
+          "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -10.5점 마진을 기록 중이며, 원주 DB은 -5.7점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 서울 삼성 기준 평균 득실 마진 -8.0점으로 원정팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 41.0,
+            "home_score": 39.2,
             "away_score": 47.5,
             "weight": 0.3,
-            "summary": "서울 삼성 Net -6.5 vs 원주 DB Net -1.5"
+            "summary": "서울 삼성 Net -6.8 vs 원주 DB Net -1.5"
           },
           {
             "label": "최근 5경기 득실점",
-            "home_score": 28.7,
+            "home_score": 15.0,
             "away_score": 31.2,
             "weight": 0.25,
-            "summary": "서울 삼성 최근 80.3득/87.0실 vs 원주 DB 75.0득/80.7실"
+            "summary": "서울 삼성 최근 73.5득/84.0실 vs 원주 DB 75.0득/80.7실"
           },
           {
             "label": "핵심 선수단 전력",
@@ -3344,10 +3759,10 @@
           },
           {
             "label": "홈/원정 경기력",
-            "home_score": 59.6,
+            "home_score": 57.6,
             "away_score": 44.0,
             "weight": 0.1,
-            "summary": "서울 삼성 홈 6승 4패 vs 원주 DB 원정 6승 6패"
+            "summary": "서울 삼성 홈 6승 5패 vs 원주 DB 원정 6승 6패"
           }
         ]
       },
@@ -3355,7 +3770,7 @@
       "actual_total_points": 165,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_point_error": 1.5
+      "total_point_error": 3.5
     },
     {
       "game": {
@@ -3367,7 +3782,7 @@
         "status": "FINISHED",
         "home_code": "JKG",
         "away_code": "SONO",
-        "total_line": 163.5,
+        "total_line": 162.5,
         "actual_home_score": 81,
         "actual_away_score": 76,
         "home_back_to_back": false,
@@ -3539,21 +3954,34 @@
         "city": "고양",
         "primary_color": "#009FE3",
         "secondary_color": "#1D2951",
-        "rank": 9,
-        "wins": 8,
+        "rank": 8,
+        "wins": 9,
         "losses": 11,
-        "win_pct": 0.421,
+        "win_pct": 0.45,
         "home_wins": 5,
         "home_losses": 4,
-        "away_wins": 3,
+        "away_wins": 4,
         "away_losses": 7,
-        "avg_scored": 85.8,
-        "avg_conceded": 88.3,
+        "avg_scored": 85.2,
+        "avg_conceded": 86.7,
         "pace": 75.1,
-        "off_rating": 114.2,
-        "def_rating": 117.6,
-        "streak": "2연패",
+        "off_rating": 113.4,
+        "def_rating": 115.4,
+        "streak": "1승",
         "recent_games": [
+          {
+            "date": "2026-12-18",
+            "opponent_code": "SAMSUNG",
+            "opponent_name": "서울 삼성",
+            "is_home": false,
+            "scored": 79,
+            "conceded": 71,
+            "result": "W",
+            "fg_pct": 41.4,
+            "three_p_pct": 38.2,
+            "turnovers": 5,
+            "fastbreak": 0
+          },
           {
             "date": "2026-12-12",
             "opponent_code": "JKG",
@@ -3588,10 +4016,10 @@
             "scored": 81,
             "conceded": 73,
             "result": "W",
-            "fg_pct": 34.2,
-            "three_p_pct": 27.3,
-            "turnovers": 8,
-            "fastbreak": 0
+            "fg_pct": null,
+            "three_p_pct": null,
+            "turnovers": null,
+            "fastbreak": null
           },
           {
             "date": "2026-11-15",
@@ -3600,19 +4028,6 @@
             "is_home": true,
             "scored": 89,
             "conceded": 83,
-            "result": "W",
-            "fg_pct": null,
-            "three_p_pct": null,
-            "turnovers": null,
-            "fastbreak": null
-          },
-          {
-            "date": "2026-11-12",
-            "opponent_code": "KOGAS",
-            "opponent_name": "대구 한국가스공사",
-            "is_home": false,
-            "scored": 88,
-            "conceded": 87,
             "result": "W",
             "fg_pct": null,
             "three_p_pct": null,
@@ -3709,39 +4124,39 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 73.7,
-        "away_win_prob": 26.3,
+        "home_win_prob": 73.5,
+        "away_win_prob": 26.5,
         "predicted_winner_code": "JKG",
         "predicted_winner_name": "안양 정관장",
         "win_confidence": "HIGH",
-        "predicted_home_score": 87.3,
-        "predicted_away_score": 76.4,
-        "predicted_total_points": 163.7,
-        "total_line": 163.5,
-        "total_pick": "OVER",
+        "predicted_home_score": 86.5,
+        "predicted_away_score": 75.8,
+        "predicted_total_points": 162.3,
+        "total_line": 162.5,
+        "total_pick": "UNDER",
         "total_prob": 51.7,
         "total_confidence": "LOW",
-        "summary_headline": "안양 정관장 승리 유력 (73.7%) · 총득점 163.5 기준 OVER (163.7점 예상)",
+        "summary_headline": "안양 정관장 승리 유력 (73.5%) · 총득점 162.5 기준 UNDER (162.3점 예상)",
         "deep_insights": [
           "에이스 매치업: 안양 정관장 라숀 토마스(평균 18.7점·9.4리바운드) vs 고양 소노 이정현(평균 19.6점·3.5리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.4(리그 평균 73.0)와 맞대결 평균 총득점 159.0점을 반영할 때 예상 총득점은 163.7점으로 기준점(163.5) 대비 +0.2점 높은 오버 흐름입니다.",
-          "최근 득실점 추세: 안양 정관장은 최근 경기 평균 +19.5점 마진을 기록 중이며, 고양 소노은 -2.0점 마진을 보이고 있습니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.4(리그 평균 73.0)와 맞대결 평균 총득점 159.0점을 반영할 때 예상 총득점은 162.3점으로 기준점(162.5) 대비 -0.2점 낮은 언더 흐름입니다.",
+          "최근 득실점 추세: 안양 정관장은 최근 경기 평균 +19.5점 마진을 기록 중이며, 고양 소노은 -3.0점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 안양 정관장 기준 평균 득실 마진 +23.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
             "home_score": 69.6,
-            "away_score": 39.8,
+            "away_score": 43.9,
             "weight": 0.3,
-            "summary": "안양 정관장 Net +6.0 vs 고양 소노 Net -3.4"
+            "summary": "안양 정관장 Net +6.0 vs 고양 소노 Net -2.0"
           },
           {
             "label": "최근 5경기 득실점",
             "home_score": 95.0,
-            "away_score": 52.0,
+            "away_score": 47.2,
             "weight": 0.25,
-            "summary": "안양 정관장 최근 88.5득/69.0실 vs 고양 소노 81.5득/83.5실"
+            "summary": "안양 정관장 최근 88.5득/69.0실 vs 고양 소노 79.3득/82.3실"
           },
           {
             "label": "핵심 선수단 전력",
@@ -3760,17 +4175,17 @@
           {
             "label": "홈/원정 경기력",
             "home_score": 67.5,
-            "away_score": 36.8,
+            "away_score": 39.1,
             "weight": 0.1,
-            "summary": "안양 정관장 홈 9승 2패 vs 고양 소노 원정 3승 7패"
+            "summary": "안양 정관장 홈 9승 2패 vs 고양 소노 원정 4승 7패"
           }
         ]
       },
       "actual_winner_code": "JKG",
       "actual_total_points": 157,
       "ai_win_correct": true,
-      "ai_total_correct": false,
-      "total_point_error": 6.7
+      "ai_total_correct": true,
+      "total_point_error": 5.3
     },
     {
       "game": {
@@ -5034,7 +5449,7 @@
         "status": "FINISHED",
         "home_code": "SAMSUNG",
         "away_code": "KCC",
-        "total_line": 173.5,
+        "total_line": 171.5,
         "actual_home_score": 78,
         "actual_away_score": 86,
         "home_back_to_back": false,
@@ -5049,19 +5464,32 @@
         "secondary_color": "#00B5E2",
         "rank": 2,
         "wins": 13,
-        "losses": 7,
-        "win_pct": 0.65,
+        "losses": 8,
+        "win_pct": 0.619,
         "home_wins": 6,
-        "home_losses": 4,
+        "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.8,
-        "avg_conceded": 85.5,
+        "avg_scored": 80.1,
+        "avg_conceded": 85.0,
         "pace": 72.4,
-        "off_rating": 111.6,
-        "def_rating": 118.1,
-        "streak": "4연패",
+        "off_rating": 110.6,
+        "def_rating": 117.4,
+        "streak": "5연패",
         "recent_games": [
+          {
+            "date": "2026-12-18",
+            "opponent_code": "SONO",
+            "opponent_name": "고양 소노",
+            "is_home": true,
+            "scored": 71,
+            "conceded": 79,
+            "result": "L",
+            "fg_pct": 42.4,
+            "three_p_pct": 33.3,
+            "turnovers": 11,
+            "fastbreak": 0
+          },
           {
             "date": "2026-12-14",
             "opponent_code": "LG",
@@ -5112,19 +5540,6 @@
             "fg_pct": 40.0,
             "three_p_pct": 15.4,
             "turnovers": 13,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-04",
-            "opponent_code": "KCC",
-            "opponent_name": "부산 KCC",
-            "is_home": false,
-            "scored": 94,
-            "conceded": 93,
-            "result": "W",
-            "fg_pct": 50.0,
-            "three_p_pct": 28.6,
-            "turnovers": 7,
             "fastbreak": 0
           }
         ],
@@ -5376,39 +5791,39 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 46.2,
-        "away_win_prob": 53.8,
+        "home_win_prob": 41.2,
+        "away_win_prob": 58.8,
         "predicted_winner_code": "KCC",
         "predicted_winner_name": "부산 KCC",
-        "win_confidence": "LOW",
-        "predicted_home_score": 90.9,
-        "predicted_away_score": 91.2,
-        "predicted_total_points": 182.1,
-        "total_line": 173.5,
+        "win_confidence": "MEDIUM",
+        "predicted_home_score": 88.4,
+        "predicted_away_score": 90.2,
+        "predicted_total_points": 178.6,
+        "total_line": 171.5,
         "total_pick": "OVER",
         "total_prob": 82.0,
         "total_confidence": "HIGH",
-        "summary_headline": "부산 KCC 승리 유력 (53.8%) · 총득점 173.5 기준 OVER (182.1점 예상)",
+        "summary_headline": "부산 KCC 승리 유력 (58.8%) · 총득점 171.5 기준 OVER (178.6점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 부산 KCC 숀 롱(평균 21.8점·10.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 74.0(리그 평균 73.0)와 맞대결 평균 총득점 187.0점을 반영할 때 예상 총득점은 182.1점으로 기준점(173.5) 대비 +8.6점 높은 오버 흐름입니다.",
-          "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -6.0점 마진을 기록 중이며, 부산 KCC은 +1.0점 마진을 보이고 있습니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 74.0(리그 평균 73.0)와 맞대결 평균 총득점 187.0점을 반영할 때 예상 총득점은 178.6점으로 기준점(171.5) 대비 +7.1점 높은 오버 흐름입니다.",
+          "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -13.0점 마진을 기록 중이며, 부산 KCC은 +1.0점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 서울 삼성 기준 평균 득실 마진 +1.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 41.0,
+            "home_score": 39.2,
             "away_score": 52.2,
             "weight": 0.3,
-            "summary": "서울 삼성 Net -6.5 vs 부산 KCC Net +1.7"
+            "summary": "서울 삼성 Net -6.8 vs 부산 KCC Net +1.7"
           },
           {
             "label": "최근 5경기 득실점",
-            "home_score": 35.0,
+            "home_score": 15.0,
             "away_score": 66.5,
             "weight": 0.25,
-            "summary": "서울 삼성 최근 81.5득/87.5실 vs 부산 KCC 102.0득/101.0실"
+            "summary": "서울 삼성 최근 69.0득/82.0실 vs 부산 KCC 102.0득/101.0실"
           },
           {
             "label": "핵심 선수단 전력",
@@ -5426,10 +5841,10 @@
           },
           {
             "label": "홈/원정 경기력",
-            "home_score": 59.6,
+            "home_score": 57.6,
             "away_score": 39.1,
             "weight": 0.1,
-            "summary": "서울 삼성 홈 6승 4패 vs 부산 KCC 원정 4승 7패"
+            "summary": "서울 삼성 홈 6승 5패 vs 부산 KCC 원정 4승 7패"
           }
         ]
       },
@@ -5437,7 +5852,7 @@
       "actual_total_points": 164,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_point_error": 18.1
+      "total_point_error": 14.6
     },
     {
       "game": {
@@ -6702,7 +7117,7 @@
         "status": "FINISHED",
         "home_code": "KOGAS",
         "away_code": "SAMSUNG",
-        "total_line": 161.5,
+        "total_line": 159.5,
         "actual_home_score": 82,
         "actual_away_score": 69,
         "home_back_to_back": true,
@@ -6876,19 +7291,32 @@
         "secondary_color": "#00B5E2",
         "rank": 2,
         "wins": 13,
-        "losses": 7,
-        "win_pct": 0.65,
+        "losses": 8,
+        "win_pct": 0.619,
         "home_wins": 6,
-        "home_losses": 4,
+        "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.8,
-        "avg_conceded": 85.5,
+        "avg_scored": 80.1,
+        "avg_conceded": 85.0,
         "pace": 72.4,
-        "off_rating": 111.6,
-        "def_rating": 118.1,
-        "streak": "4연패",
+        "off_rating": 110.6,
+        "def_rating": 117.4,
+        "streak": "5연패",
         "recent_games": [
+          {
+            "date": "2026-12-18",
+            "opponent_code": "SONO",
+            "opponent_name": "고양 소노",
+            "is_home": true,
+            "scored": 71,
+            "conceded": 79,
+            "result": "L",
+            "fg_pct": 42.4,
+            "three_p_pct": 33.3,
+            "turnovers": 11,
+            "fastbreak": 0
+          },
           {
             "date": "2026-12-14",
             "opponent_code": "LG",
@@ -6939,19 +7367,6 @@
             "fg_pct": 40.0,
             "three_p_pct": 15.4,
             "turnovers": 13,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-04",
-            "opponent_code": "KCC",
-            "opponent_name": "부산 KCC",
-            "is_home": false,
-            "scored": 94,
-            "conceded": 93,
-            "result": "W",
-            "fg_pct": 50.0,
-            "three_p_pct": 28.6,
-            "turnovers": 7,
             "fastbreak": 0
           }
         ],
@@ -7031,60 +7446,60 @@
         "away_code": "SAMSUNG",
         "home_wins": 2,
         "away_wins": 0,
-        "avg_total_points": 164.0,
-        "avg_home_margin": 6.0,
+        "avg_total_points": 163.0,
+        "avg_home_margin": 7.0,
         "recent_meetings": [
           {
             "date": "2026-10-20",
             "home_code": "KOGAS",
             "away_code": "SAMSUNG",
             "home_score": 86,
-            "away_score": 78
+            "away_score": 77
           },
           {
             "date": "2026-02-12",
             "home_code": "SAMSUNG",
             "away_code": "KOGAS",
-            "home_score": 80,
+            "home_score": 79,
             "away_score": 84
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 64.8,
-        "away_win_prob": 35.2,
+        "home_win_prob": 70.3,
+        "away_win_prob": 29.7,
         "predicted_winner_code": "KOGAS",
         "predicted_winner_name": "대구 한국가스공사",
-        "win_confidence": "MEDIUM",
-        "predicted_home_score": 84.1,
-        "predicted_away_score": 78.5,
-        "predicted_total_points": 162.6,
-        "total_line": 161.5,
-        "total_pick": "OVER",
-        "total_prob": 59.1,
-        "total_confidence": "LOW",
-        "summary_headline": "대구 한국가스공사 승리 유력 (64.8%) · 총득점 161.5 기준 OVER (162.6점 예상)",
+        "win_confidence": "HIGH",
+        "predicted_home_score": 82.8,
+        "predicted_away_score": 75.4,
+        "predicted_total_points": 158.2,
+        "total_line": 159.5,
+        "total_pick": "UNDER",
+        "total_prob": 60.7,
+        "total_confidence": "MEDIUM",
+        "summary_headline": "대구 한국가스공사 승리 유력 (70.3%) · 총득점 159.5 기준 UNDER (158.2점 예상)",
         "deep_insights": [
           "에이스 매치업: 대구 한국가스공사 라건아(평균 19.4점·9.8리바운드) vs 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.2(리그 평균 73.0)와 맞대결 평균 총득점 164.0점을 반영할 때 예상 총득점은 162.6점으로 기준점(161.5) 대비 +1.1점 높은 오버 흐름입니다.",
-          "최근 득실점 추세: 대구 한국가스공사은 최근 경기 평균 +6.0점 마진을 기록 중이며, 서울 삼성은 +1.0점 마진을 보이고 있습니다.",
-          "상성 포인트: 최근 2차례 맞대결에서 대구 한국가스공사 기준 평균 득실 마진 +6.0점으로 홈팀 상성 우위가 확인됩니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.2(리그 평균 73.0)와 맞대결 평균 총득점 163.0점을 반영할 때 예상 총득점은 158.2점으로 기준점(159.5) 대비 -1.3점 낮은 언더 흐름입니다.",
+          "최근 득실점 추세: 대구 한국가스공사은 최근 경기 평균 +6.0점 마진을 기록 중이며, 서울 삼성은 -4.9점 마진을 보이고 있습니다.",
+          "상성 포인트: 최근 2차례 맞대결에서 대구 한국가스공사 기준 평균 득실 마진 +7.0점으로 홈팀 상성 우위가 확인됩니다.",
           "체력 변수(백투백): 대구 한국가스공사은 전날 경기에 이어 2일 연속 경기(백투백)로 체력 저하 리스크가 승률 예측에 반영되었습니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
             "home_score": 71.8,
-            "away_score": 41.0,
+            "away_score": 39.2,
             "weight": 0.3,
-            "summary": "대구 한국가스공사 Net +9.5 vs 서울 삼성 Net -6.5"
+            "summary": "대구 한국가스공사 Net +9.5 vs 서울 삼성 Net -6.8"
           },
           {
             "label": "최근 5경기 득실점",
             "home_score": 65.0,
-            "away_score": 66.5,
+            "away_score": 41.1,
             "weight": 0.25,
-            "summary": "대구 한국가스공사 최근 75.0득/69.0실 vs 서울 삼성 94.0득/93.0실"
+            "summary": "대구 한국가스공사 최근 75.0득/69.0실 vs 서울 삼성 80.1득/85.0실"
           },
           {
             "label": "핵심 선수단 전력",
@@ -7095,10 +7510,10 @@
           },
           {
             "label": "상대 전적 상성",
-            "home_score": 87.1,
+            "home_score": 88.7,
             "away_score": 15.0,
             "weight": 0.15,
-            "summary": "최근 맞대결 대구 한국가스공사 2승 0패 (평균 합계 164.0점)"
+            "summary": "최근 맞대결 대구 한국가스공사 2승 0패 (평균 합계 163.0점)"
           },
           {
             "label": "홈/원정 경기력",
@@ -7112,8 +7527,8 @@
       "actual_winner_code": "KOGAS",
       "actual_total_points": 151,
       "ai_win_correct": true,
-      "ai_total_correct": false,
-      "total_point_error": 11.6
+      "ai_total_correct": true,
+      "total_point_error": 7.2
     },
     {
       "game": {
@@ -7951,428 +8366,6 @@
       "ai_win_correct": true,
       "ai_total_correct": true,
       "total_point_error": 9.4
-    },
-    {
-      "game": {
-        "game_id": "S49G01N83",
-        "date": "2026-12-05",
-        "time": "14:00",
-        "arena": "창원체육관",
-        "season": "2026-2027",
-        "status": "FINISHED",
-        "home_code": "LG",
-        "away_code": "KOGAS",
-        "total_line": 158.5,
-        "actual_home_score": 58,
-        "actual_away_score": 73,
-        "home_back_to_back": false,
-        "away_back_to_back": false
-      },
-      "home_team": {
-        "code": "LG",
-        "name": "창원 LG 세이커스",
-        "short_name": "창원 LG",
-        "city": "창원",
-        "primary_color": "#A50034",
-        "secondary_color": "#F4B400",
-        "rank": 5,
-        "wins": 11,
-        "losses": 10,
-        "win_pct": 0.524,
-        "home_wins": 7,
-        "home_losses": 4,
-        "away_wins": 4,
-        "away_losses": 6,
-        "avg_scored": 84.2,
-        "avg_conceded": 80.2,
-        "pace": 70.2,
-        "off_rating": 119.9,
-        "def_rating": 114.2,
-        "streak": "3연승",
-        "recent_games": [
-          {
-            "date": "2026-12-14",
-            "opponent_code": "SAMSUNG",
-            "opponent_name": "서울 삼성",
-            "is_home": true,
-            "scored": 83,
-            "conceded": 69,
-            "result": "W",
-            "fg_pct": 41.8,
-            "three_p_pct": 29.0,
-            "turnovers": 7,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-12",
-            "opponent_code": "MOBIS",
-            "opponent_name": "울산 현대모비스",
-            "is_home": true,
-            "scored": 94,
-            "conceded": 81,
-            "result": "W",
-            "fg_pct": 55.1,
-            "three_p_pct": 46.2,
-            "turnovers": 4,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-07",
-            "opponent_code": "SK",
-            "opponent_name": "서울 SK",
-            "is_home": true,
-            "scored": 85,
-            "conceded": 61,
-            "result": "W",
-            "fg_pct": 49.2,
-            "three_p_pct": 41.4,
-            "turnovers": 14,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-05",
-            "opponent_code": "KOGAS",
-            "opponent_name": "대구 한국가스공사",
-            "is_home": true,
-            "scored": 58,
-            "conceded": 73,
-            "result": "L",
-            "fg_pct": 33.3,
-            "three_p_pct": 25.0,
-            "turnovers": 11,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-03",
-            "opponent_code": "JKG",
-            "opponent_name": "안양 정관장",
-            "is_home": true,
-            "scored": 82,
-            "conceded": 79,
-            "result": "W",
-            "fg_pct": 50.9,
-            "three_p_pct": 41.4,
-            "turnovers": 8,
-            "fastbreak": 0
-          }
-        ],
-        "key_players": [
-          {
-            "player_id": "lg-1",
-            "name": "아셈 마레이",
-            "position": "C",
-            "ppg": 19.8,
-            "rpg": 14.6,
-            "apg": 3.9,
-            "spg": 1.7,
-            "fg_pct": 58.2,
-            "three_p_pct": 0.0,
-            "eff": 31.2,
-            "is_foreign": true,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          },
-          {
-            "player_id": "lg-2",
-            "name": "양홍석",
-            "position": "PF/SF",
-            "ppg": 15.8,
-            "rpg": 6.4,
-            "apg": 2.5,
-            "spg": 0.9,
-            "fg_pct": 46.8,
-            "three_p_pct": 37.5,
-            "eff": 18.4,
-            "is_foreign": false,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          },
-          {
-            "player_id": "lg-3",
-            "name": "아치 굿윈",
-            "position": "SG/SF",
-            "ppg": 15.4,
-            "rpg": 4.1,
-            "apg": 3.2,
-            "spg": 1.2,
-            "fg_pct": 46.1,
-            "three_p_pct": 35.4,
-            "eff": 17.1,
-            "is_foreign": true,
-            "form_trend": "STEADY",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          },
-          {
-            "player_id": "lg-4",
-            "name": "양준석",
-            "position": "PG",
-            "ppg": 10.8,
-            "rpg": 2.9,
-            "apg": 5.8,
-            "spg": 1.3,
-            "fg_pct": 44.2,
-            "three_p_pct": 36.7,
-            "eff": 15.0,
-            "is_foreign": false,
-            "form_trend": "STEADY",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          }
-        ]
-      },
-      "away_team": {
-        "code": "KOGAS",
-        "name": "대구 한국가스공사 페가수스",
-        "short_name": "대구 한국가스공사",
-        "city": "대구",
-        "primary_color": "#005BAC",
-        "secondary_color": "#00A9E0",
-        "rank": 3,
-        "wins": 10,
-        "losses": 9,
-        "win_pct": 0.526,
-        "home_wins": 6,
-        "home_losses": 4,
-        "away_wins": 4,
-        "away_losses": 5,
-        "avg_scored": 83.3,
-        "avg_conceded": 76.7,
-        "pace": 69.9,
-        "off_rating": 119.2,
-        "def_rating": 109.7,
-        "streak": "4연승",
-        "recent_games": [
-          {
-            "date": "2026-12-13",
-            "opponent_code": "KCC",
-            "opponent_name": "부산 KCC",
-            "is_home": false,
-            "scored": 100,
-            "conceded": 79,
-            "result": "W",
-            "fg_pct": 58.2,
-            "three_p_pct": 40.0,
-            "turnovers": 8,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-10",
-            "opponent_code": "DB",
-            "opponent_name": "원주 DB",
-            "is_home": true,
-            "scored": 86,
-            "conceded": 81,
-            "result": "W",
-            "fg_pct": 49.2,
-            "three_p_pct": 45.5,
-            "turnovers": 17,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-06",
-            "opponent_code": "SAMSUNG",
-            "opponent_name": "서울 삼성",
-            "is_home": true,
-            "scored": 82,
-            "conceded": 69,
-            "result": "W",
-            "fg_pct": 43.8,
-            "three_p_pct": 21.4,
-            "turnovers": 8,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-12-05",
-            "opponent_code": "LG",
-            "opponent_name": "창원 LG",
-            "is_home": false,
-            "scored": 73,
-            "conceded": 58,
-            "result": "W",
-            "fg_pct": 46.7,
-            "three_p_pct": 17.4,
-            "turnovers": 8,
-            "fastbreak": 0
-          },
-          {
-            "date": "2026-11-15",
-            "opponent_code": "KCC",
-            "opponent_name": "부산 KCC",
-            "is_home": false,
-            "scored": 77,
-            "conceded": 80,
-            "result": "L",
-            "fg_pct": null,
-            "three_p_pct": null,
-            "turnovers": null,
-            "fastbreak": null
-          }
-        ],
-        "key_players": [
-          {
-            "player_id": "kg-1",
-            "name": "라건아",
-            "position": "C",
-            "ppg": 19.4,
-            "rpg": 9.8,
-            "apg": 2.3,
-            "spg": 0.8,
-            "fg_pct": 55.6,
-            "three_p_pct": 26.5,
-            "eff": 25.2,
-            "is_foreign": true,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          },
-          {
-            "player_id": "kg-2",
-            "name": "이주영",
-            "position": "SG",
-            "ppg": 14.6,
-            "rpg": 3.5,
-            "apg": 2.8,
-            "spg": 1.1,
-            "fg_pct": 45.4,
-            "three_p_pct": 40.2,
-            "eff": 16.1,
-            "is_foreign": false,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          },
-          {
-            "player_id": "kg-3",
-            "name": "샘조세프 벨란겔",
-            "position": "PG",
-            "ppg": 13.2,
-            "rpg": 2.9,
-            "apg": 4.8,
-            "spg": 1.5,
-            "fg_pct": 44.6,
-            "three_p_pct": 36.9,
-            "eff": 15.3,
-            "is_foreign": false,
-            "form_trend": "STEADY",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          },
-          {
-            "player_id": "kg-4",
-            "name": "양우혁",
-            "position": "PG",
-            "ppg": 8.8,
-            "rpg": 2.4,
-            "apg": 5.1,
-            "spg": 1.0,
-            "fg_pct": 43.2,
-            "three_p_pct": 34.8,
-            "eff": 11.9,
-            "is_foreign": false,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null,
-            "last_fg_pct": null
-          }
-        ]
-      },
-      "h2h": {
-        "home_code": "LG",
-        "away_code": "KOGAS",
-        "home_wins": 1,
-        "away_wins": 1,
-        "avg_total_points": 163.0,
-        "avg_home_margin": -1.0,
-        "recent_meetings": [
-          {
-            "date": "2026-10-20",
-            "home_code": "LG",
-            "away_code": "KOGAS",
-            "home_score": 82,
-            "away_score": 81
-          },
-          {
-            "date": "2026-02-12",
-            "home_code": "KOGAS",
-            "away_code": "LG",
-            "home_score": 83,
-            "away_score": 80
-          }
-        ]
-      },
-      "prediction": {
-        "home_win_prob": 63.4,
-        "away_win_prob": 36.6,
-        "predicted_winner_code": "LG",
-        "predicted_winner_name": "창원 LG",
-        "win_confidence": "MEDIUM",
-        "predicted_home_score": 81.3,
-        "predicted_away_score": 77.9,
-        "predicted_total_points": 159.2,
-        "total_line": 158.5,
-        "total_pick": "OVER",
-        "total_prob": 55.8,
-        "total_confidence": "LOW",
-        "summary_headline": "창원 LG 승리 유력 (63.4%) · 총득점 158.5 기준 OVER (159.2점 예상)",
-        "deep_insights": [
-          "에이스 매치업: 창원 LG 아셈 마레이(평균 19.8점·14.6리바운드) vs 대구 한국가스공사 라건아(평균 19.4점·9.8리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 70.1(리그 평균 73.0)와 맞대결 평균 총득점 163.0점을 반영할 때 예상 총득점은 159.2점으로 기준점(158.5) 대비 +0.7점 높은 오버 흐름입니다.",
-          "최근 득실점 추세: 창원 LG은 최근 경기 평균 +3.0점 마진을 기록 중이며, 대구 한국가스공사은 -3.0점 마진을 보이고 있습니다.",
-          "상성 포인트: 최근 2차례 맞대결에서 창원 LG 기준 평균 득실 마진 -1.0점으로 원정팀 상성 우위가 확인됩니다."
-        ],
-        "factors": [
-          {
-            "label": "시즌 공수 효율",
-            "home_score": 63.4,
-            "away_score": 71.8,
-            "weight": 0.3,
-            "summary": "창원 LG Net +5.7 vs 대구 한국가스공사 Net +9.5"
-          },
-          {
-            "label": "최근 5경기 득실점",
-            "home_score": 71.5,
-            "away_score": 28.5,
-            "weight": 0.25,
-            "summary": "창원 LG 최근 82.0득/79.0실 vs 대구 한국가스공사 77.0득/80.0실"
-          },
-          {
-            "label": "핵심 선수단 전력",
-            "home_score": 88.2,
-            "away_score": 59.3,
-            "weight": 0.2,
-            "summary": "아셈 마레이(EFF 31.2) vs 라건아(EFF 25.2)"
-          },
-          {
-            "label": "상대 전적 상성",
-            "home_score": 48.4,
-            "away_score": 51.6,
-            "weight": 0.15,
-            "summary": "최근 맞대결 창원 LG 1승 1패 (평균 합계 163.0점)"
-          },
-          {
-            "label": "홈/원정 경기력",
-            "home_score": 60.9,
-            "away_score": 42.0,
-            "weight": 0.1,
-            "summary": "창원 LG 홈 7승 4패 vs 대구 한국가스공사 원정 4승 5패"
-          }
-        ]
-      },
-      "actual_winner_code": "KOGAS",
-      "actual_total_points": 131,
-      "ai_win_correct": false,
-      "ai_total_correct": false,
-      "total_point_error": 28.2
     }
   ]
 }
