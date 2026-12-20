@@ -1,37 +1,37 @@
 {
   "total_evaluated_games": 20,
-  "win_hits": 13,
-  "win_misses": 7,
-  "win_accuracy_pct": 65.0,
-  "total_ou_hits": 6,
-  "total_ou_misses": 14,
-  "total_ou_accuracy_pct": 30.0,
-  "avg_total_error": 12.7,
+  "win_hits": 14,
+  "win_misses": 6,
+  "win_accuracy_pct": 70.0,
+  "total_ou_hits": 5,
+  "total_ou_misses": 15,
+  "total_ou_accuracy_pct": 25.0,
+  "avg_total_error": 12.5,
   "recent_streak_text": "최근 승패 예측 2연속 적중 중",
   "by_confidence": [
     {
       "tier": "HIGH",
-      "games": 12,
-      "win_hits": 7,
-      "win_accuracy": 58.3,
+      "games": 13,
+      "win_hits": 8,
+      "win_accuracy": 61.5,
       "total_hits": 1,
-      "total_accuracy": 16.7
+      "total_accuracy": 20.0
     },
     {
       "tier": "MEDIUM",
       "games": 4,
       "win_hits": 4,
       "win_accuracy": 100.0,
-      "total_hits": 2,
-      "total_accuracy": 22.2
+      "total_hits": 3,
+      "total_accuracy": 27.3
     },
     {
       "tier": "LOW",
-      "games": 4,
+      "games": 3,
       "win_hits": 2,
-      "win_accuracy": 50.0,
-      "total_hits": 3,
-      "total_accuracy": 60.0
+      "win_accuracy": 66.7,
+      "total_hits": 1,
+      "total_accuracy": 25.0
     }
   ],
   "evaluated_games": [
@@ -1304,7 +1304,7 @@
         "status": "FINISHED",
         "home_code": "SAMSUNG",
         "away_code": "SONO",
-        "total_line": 167.5,
+        "total_line": 164.5,
         "actual_home_score": 71,
         "actual_away_score": 79,
         "home_back_to_back": false,
@@ -1325,11 +1325,11 @@
         "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.1,
-        "avg_conceded": 85.0,
+        "avg_scored": 78.8,
+        "avg_conceded": 84.8,
         "pace": 72.4,
-        "off_rating": 110.6,
-        "def_rating": 117.4,
+        "off_rating": 108.8,
+        "def_rating": 117.1,
         "streak": "5연패",
         "recent_games": [
           {
@@ -1484,11 +1484,11 @@
         "home_losses": 4,
         "away_wins": 4,
         "away_losses": 7,
-        "avg_scored": 85.2,
-        "avg_conceded": 86.7,
+        "avg_scored": 85.0,
+        "avg_conceded": 85.9,
         "pace": 75.1,
-        "off_rating": 113.4,
-        "def_rating": 115.4,
+        "off_rating": 113.2,
+        "def_rating": 114.4,
         "streak": "1승",
         "recent_games": [
           {
@@ -1631,47 +1631,54 @@
       "h2h": {
         "home_code": "SAMSUNG",
         "away_code": "SONO",
-        "home_wins": 1,
-        "away_wins": 0,
-        "avg_total_points": 182.0,
-        "avg_home_margin": 8.0,
+        "home_wins": 0,
+        "away_wins": 2,
+        "avg_total_points": 168.0,
+        "avg_home_margin": -2.0,
         "recent_meetings": [
           {
-            "date": "2026-10-30",
+            "date": "2026-10-20",
+            "home_code": "SAMSUNG",
+            "away_code": "SONO",
+            "home_score": 84,
+            "away_score": 84
+          },
+          {
+            "date": "2026-02-12",
             "home_code": "SONO",
             "away_code": "SAMSUNG",
-            "home_score": 87,
-            "away_score": 95
+            "home_score": 86,
+            "away_score": 82
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 51.6,
-        "away_win_prob": 48.4,
-        "predicted_winner_code": "SAMSUNG",
-        "predicted_winner_name": "서울 삼성",
-        "win_confidence": "LOW",
-        "predicted_home_score": 86.2,
-        "predicted_away_score": 84.9,
-        "predicted_total_points": 171.1,
-        "total_line": 167.5,
+        "home_win_prob": 32.7,
+        "away_win_prob": 67.3,
+        "predicted_winner_code": "SONO",
+        "predicted_winner_name": "고양 소노",
+        "win_confidence": "HIGH",
+        "predicted_home_score": 81.8,
+        "predicted_away_score": 85.0,
+        "predicted_total_points": 166.8,
+        "total_line": 164.5,
         "total_pick": "OVER",
-        "total_prob": 76.9,
-        "total_confidence": "HIGH",
-        "summary_headline": "서울 삼성 승리 유력 (51.6%) · 총득점 167.5 기준 OVER (171.1점 예상)",
+        "total_prob": 68.3,
+        "total_confidence": "MEDIUM",
+        "summary_headline": "고양 소노 승리 유력 (67.3%) · 총득점 164.5 기준 OVER (166.8점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 고양 소노 이정현(평균 19.6점·3.5리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.8(리그 평균 73.0)와 맞대결 평균 총득점 182.0점을 반영할 때 예상 총득점은 171.1점으로 기준점(167.5) 대비 +3.6점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.8(리그 평균 73.0)와 맞대결 평균 총득점 168.0점을 반영할 때 예상 총득점은 166.8점으로 기준점(164.5) 대비 +2.3점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -13.5점 마진을 기록 중이며, 고양 소노은 -3.5점 마진을 보이고 있습니다.",
-          "상성 포인트: 최근 1차례 맞대결에서 서울 삼성 기준 평균 득실 마진 +8.0점으로 홈팀 상성 우위가 확인됩니다."
+          "상성 포인트: 최근 2차례 맞대결에서 서울 삼성 기준 평균 득실 마진 -2.0점으로 원정팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 39.2,
-            "away_score": 43.9,
+            "home_score": 35.9,
+            "away_score": 45.6,
             "weight": 0.3,
-            "summary": "서울 삼성 Net -6.8 vs 고양 소노 Net -2.0"
+            "summary": "서울 삼성 Net -8.3 vs 고양 소노 Net -1.2"
           },
           {
             "label": "최근 5경기 득실점",
@@ -1689,10 +1696,10 @@
           },
           {
             "label": "상대 전적 상성",
-            "home_score": 90.3,
-            "away_score": 15.0,
+            "home_score": 19.3,
+            "away_score": 80.7,
             "weight": 0.15,
-            "summary": "최근 맞대결 서울 삼성 1승 0패 (평균 합계 182.0점)"
+            "summary": "최근 맞대결 서울 삼성 0승 2패 (평균 합계 168.0점)"
           },
           {
             "label": "홈/원정 경기력",
@@ -1705,9 +1712,9 @@
       },
       "actual_winner_code": "SONO",
       "actual_total_points": 150,
-      "ai_win_correct": false,
+      "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_point_error": 21.1
+      "total_point_error": 16.8
     },
     {
       "game": {
@@ -3144,11 +3151,11 @@
         "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.1,
-        "avg_conceded": 85.0,
+        "avg_scored": 78.8,
+        "avg_conceded": 84.8,
         "pace": 72.4,
-        "off_rating": 110.6,
-        "def_rating": 117.4,
+        "off_rating": 108.8,
+        "def_rating": 117.1,
         "streak": "5연패",
         "recent_games": [
           {
@@ -3306,22 +3313,22 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 66.2,
-        "away_win_prob": 33.8,
+        "home_win_prob": 67.0,
+        "away_win_prob": 33.0,
         "predicted_winner_code": "LG",
         "predicted_winner_name": "창원 LG",
         "win_confidence": "HIGH",
         "predicted_home_score": 86.2,
-        "predicted_away_score": 80.2,
-        "predicted_total_points": 166.4,
+        "predicted_away_score": 79.9,
+        "predicted_total_points": 166.1,
         "total_line": 164.5,
         "total_pick": "OVER",
-        "total_prob": 65.3,
+        "total_prob": 63.0,
         "total_confidence": "MEDIUM",
-        "summary_headline": "창원 LG 승리 유력 (66.2%) · 총득점 164.5 기준 OVER (166.4점 예상)",
+        "summary_headline": "창원 LG 승리 유력 (67.0%) · 총득점 164.5 기준 OVER (166.1점 예상)",
         "deep_insights": [
           "에이스 매치업: 창원 LG 아셈 마레이(평균 19.8점·14.6리바운드) vs 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.3(리그 평균 73.0)와 맞대결 평균 총득점 182.0점을 반영할 때 예상 총득점은 166.4점으로 기준점(164.5) 대비 +1.9점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.3(리그 평균 73.0)와 맞대결 평균 총득점 182.0점을 반영할 때 예상 총득점은 166.1점으로 기준점(164.5) 대비 +1.6점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 창원 LG은 최근 경기 평균 +7.3점 마진을 기록 중이며, 서울 삼성은 -13.3점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 창원 LG 기준 평균 득실 마진 -6.0점으로 원정팀 상성 우위가 확인됩니다."
         ],
@@ -3329,9 +3336,9 @@
           {
             "label": "시즌 공수 효율",
             "home_score": 66.1,
-            "away_score": 39.2,
+            "away_score": 35.9,
             "weight": 0.3,
-            "summary": "창원 LG Net +6.6 vs 서울 삼성 Net -6.8"
+            "summary": "창원 LG Net +6.6 vs 서울 삼성 Net -8.3"
           },
           {
             "label": "최근 5경기 득실점",
@@ -3367,7 +3374,7 @@
       "actual_total_points": 152,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_point_error": 14.4
+      "total_point_error": 14.1
     },
     {
       "game": {
@@ -4626,7 +4633,7 @@
         "status": "FINISHED",
         "home_code": "SAMSUNG",
         "away_code": "DB",
-        "total_line": 161.5,
+        "total_line": 160.5,
         "actual_home_score": 73,
         "actual_away_score": 92,
         "home_back_to_back": false,
@@ -4647,11 +4654,11 @@
         "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.1,
-        "avg_conceded": 85.0,
+        "avg_scored": 78.8,
+        "avg_conceded": 84.8,
         "pace": 72.4,
-        "off_rating": 110.6,
-        "def_rating": 117.4,
+        "off_rating": 108.8,
+        "def_rating": 117.1,
         "streak": "5연패",
         "recent_games": [
           {
@@ -4968,32 +4975,32 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 28.0,
-        "away_win_prob": 72.0,
+        "home_win_prob": 27.3,
+        "away_win_prob": 72.7,
         "predicted_winner_code": "DB",
         "predicted_winner_name": "원주 DB",
         "win_confidence": "HIGH",
-        "predicted_home_score": 78.8,
+        "predicted_home_score": 78.5,
         "predicted_away_score": 83.5,
-        "predicted_total_points": 162.3,
-        "total_line": 161.5,
+        "predicted_total_points": 162.0,
+        "total_line": 160.5,
         "total_pick": "OVER",
-        "total_prob": 56.6,
-        "total_confidence": "LOW",
-        "summary_headline": "원주 DB 승리 유력 (72.0%) · 총득점 161.5 기준 OVER (162.3점 예상)",
+        "total_prob": 62.2,
+        "total_confidence": "MEDIUM",
+        "summary_headline": "원주 DB 승리 유력 (72.7%) · 총득점 160.5 기준 OVER (162.0점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 원주 DB 레이션 해먼즈(평균 21.2점·8.9리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.2(리그 평균 73.0)와 맞대결 평균 총득점 160.0점을 반영할 때 예상 총득점은 162.3점으로 기준점(161.5) 대비 +0.8점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.2(리그 평균 73.0)와 맞대결 평균 총득점 160.0점을 반영할 때 예상 총득점은 162.0점으로 기준점(160.5) 대비 +1.5점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -10.5점 마진을 기록 중이며, 원주 DB은 +0.0점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 서울 삼성 기준 평균 득실 마진 -8.0점으로 원정팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 39.2,
+            "home_score": 35.9,
             "away_score": 46.3,
             "weight": 0.3,
-            "summary": "서울 삼성 Net -6.8 vs 원주 DB Net -1.7"
+            "summary": "서울 삼성 Net -8.3 vs 원주 DB Net -1.7"
           },
           {
             "label": "최근 5경기 득실점",
@@ -5029,7 +5036,7 @@
       "actual_total_points": 165,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_point_error": 2.7
+      "total_point_error": 3.0
     },
     {
       "game": {
@@ -5041,7 +5048,7 @@
         "status": "FINISHED",
         "home_code": "JKG",
         "away_code": "SONO",
-        "total_line": 162.5,
+        "total_line": 161.5,
         "actual_home_score": 81,
         "actual_away_score": 76,
         "home_back_to_back": false,
@@ -5221,11 +5228,11 @@
         "home_losses": 4,
         "away_wins": 4,
         "away_losses": 7,
-        "avg_scored": 85.2,
-        "avg_conceded": 86.7,
+        "avg_scored": 85.0,
+        "avg_conceded": 85.9,
         "pace": 75.1,
-        "off_rating": 113.4,
-        "def_rating": 115.4,
+        "off_rating": 113.2,
+        "def_rating": 114.4,
         "streak": "1승",
         "recent_games": [
           {
@@ -5383,22 +5390,22 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 73.5,
-        "away_win_prob": 26.5,
+        "home_win_prob": 73.2,
+        "away_win_prob": 26.8,
         "predicted_winner_code": "JKG",
         "predicted_winner_name": "안양 정관장",
         "win_confidence": "HIGH",
-        "predicted_home_score": 86.5,
-        "predicted_away_score": 75.8,
-        "predicted_total_points": 162.3,
-        "total_line": 162.5,
-        "total_pick": "UNDER",
-        "total_prob": 51.7,
+        "predicted_home_score": 86.3,
+        "predicted_away_score": 75.6,
+        "predicted_total_points": 161.9,
+        "total_line": 161.5,
+        "total_pick": "OVER",
+        "total_prob": 53.3,
         "total_confidence": "LOW",
-        "summary_headline": "안양 정관장 승리 유력 (73.5%) · 총득점 162.5 기준 UNDER (162.3점 예상)",
+        "summary_headline": "안양 정관장 승리 유력 (73.2%) · 총득점 161.5 기준 OVER (161.9점 예상)",
         "deep_insights": [
           "에이스 매치업: 안양 정관장 라숀 토마스(평균 18.7점·9.4리바운드) vs 고양 소노 이정현(평균 19.6점·3.5리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.4(리그 평균 73.0)와 맞대결 평균 총득점 159.0점을 반영할 때 예상 총득점은 162.3점으로 기준점(162.5) 대비 -0.2점 낮은 언더 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.4(리그 평균 73.0)와 맞대결 평균 총득점 159.0점을 반영할 때 예상 총득점은 161.9점으로 기준점(161.5) 대비 +0.4점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 안양 정관장은 최근 경기 평균 +19.5점 마진을 기록 중이며, 고양 소노은 -3.0점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 안양 정관장 기준 평균 득실 마진 +23.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
@@ -5406,9 +5413,9 @@
           {
             "label": "시즌 공수 효율",
             "home_score": 69.6,
-            "away_score": 43.9,
+            "away_score": 45.6,
             "weight": 0.3,
-            "summary": "안양 정관장 Net +6.0 vs 고양 소노 Net -2.0"
+            "summary": "안양 정관장 Net +6.0 vs 고양 소노 Net -1.2"
           },
           {
             "label": "최근 5경기 득실점",
@@ -5443,8 +5450,8 @@
       "actual_winner_code": "JKG",
       "actual_total_points": 157,
       "ai_win_correct": true,
-      "ai_total_correct": true,
-      "total_point_error": 5.3
+      "ai_total_correct": false,
+      "total_point_error": 4.9
     },
     {
       "game": {
@@ -6729,11 +6736,11 @@
         "home_losses": 5,
         "away_wins": 7,
         "away_losses": 3,
-        "avg_scored": 80.1,
-        "avg_conceded": 85.0,
+        "avg_scored": 78.8,
+        "avg_conceded": 84.8,
         "pace": 72.4,
-        "off_rating": 110.6,
-        "def_rating": 117.4,
+        "off_rating": 108.8,
+        "def_rating": 117.1,
         "streak": "5연패",
         "recent_games": [
           {
@@ -7050,32 +7057,32 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 45.6,
-        "away_win_prob": 54.4,
+        "home_win_prob": 44.7,
+        "away_win_prob": 55.3,
         "predicted_winner_code": "KCC",
         "predicted_winner_name": "부산 KCC",
         "win_confidence": "LOW",
-        "predicted_home_score": 86.1,
+        "predicted_home_score": 85.8,
         "predicted_away_score": 87.0,
-        "predicted_total_points": 173.1,
+        "predicted_total_points": 172.8,
         "total_line": 170.5,
         "total_pick": "OVER",
-        "total_prob": 70.4,
+        "total_prob": 68.3,
         "total_confidence": "MEDIUM",
-        "summary_headline": "부산 KCC 승리 유력 (54.4%) · 총득점 170.5 기준 OVER (173.1점 예상)",
+        "summary_headline": "부산 KCC 승리 유력 (55.3%) · 총득점 170.5 기준 OVER (172.8점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 부산 KCC 숀 롱(평균 21.8점·10.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 74.0(리그 평균 73.0)와 맞대결 평균 총득점 187.0점을 반영할 때 예상 총득점은 173.1점으로 기준점(170.5) 대비 +2.6점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 74.0(리그 평균 73.0)와 맞대결 평균 총득점 187.0점을 반영할 때 예상 총득점은 172.8점으로 기준점(170.5) 대비 +2.3점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -13.0점 마진을 기록 중이며, 부산 KCC은 +0.6점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 서울 삼성 기준 평균 득실 마진 +1.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 39.2,
+            "home_score": 35.9,
             "away_score": 49.5,
             "weight": 0.3,
-            "summary": "서울 삼성 Net -6.8 vs 부산 KCC Net +0.8"
+            "summary": "서울 삼성 Net -8.3 vs 부산 KCC Net +0.8"
           },
           {
             "label": "최근 5경기 득실점",
@@ -7111,7 +7118,7 @@
       "actual_total_points": 164,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_point_error": 9.1
+      "total_point_error": 8.8
     },
     {
       "game": {
