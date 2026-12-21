@@ -3,11 +3,11 @@
   "win_hits": 13,
   "win_misses": 7,
   "win_accuracy_pct": 65.0,
-  "total_ou_hits": 9,
-  "total_ou_misses": 11,
-  "total_ou_accuracy_pct": 45.0,
-  "avg_total_error": 1.26,
-  "recent_streak_text": "최근 승무패 예측 5연속 적중 중",
+  "total_ou_hits": 8,
+  "total_ou_misses": 12,
+  "total_ou_accuracy_pct": 40.0,
+  "avg_total_error": 1.34,
+  "recent_streak_text": "최근 승무패 예측 1연속 미적중",
   "by_confidence": [
     {
       "tier": "HIGH",
@@ -30,11 +30,311 @@
       "games": 10,
       "win_hits": 5,
       "win_accuracy": 50.0,
-      "total_hits": 5,
-      "total_accuracy": 50.0
+      "total_hits": 4,
+      "total_accuracy": 40.0
     }
   ],
   "evaluated_games": [
+    {
+      "game": {
+        "game_id": "ENG1-401879202",
+        "date": "2026-12-22",
+        "time": "05:00",
+        "arena": "Stamford Bridge",
+        "season": "2026-2027",
+        "status": "FINISHED",
+        "home_code": "CHE",
+        "away_code": "AVL",
+        "total_line": 2.5,
+        "actual_home_score": 0,
+        "actual_away_score": 2
+      },
+      "home_team": {
+        "code": "CHE",
+        "name": "첼시 FC",
+        "short_name": "첼시",
+        "city": "런던",
+        "primary_color": "#034694",
+        "secondary_color": "#DBA111",
+        "rank": 10,
+        "played": 16,
+        "wins": 7,
+        "draws": 2,
+        "losses": 7,
+        "points": 23,
+        "win_pct": 0.438,
+        "home_wins": 6,
+        "home_draws": 2,
+        "home_losses": 0,
+        "away_wins": 4,
+        "away_draws": 1,
+        "away_losses": 3,
+        "avg_scored": 1.88,
+        "avg_conceded": 1.81,
+        "xg_for": 1.8,
+        "xg_against": 1.74,
+        "streak": "4연승",
+        "recent_games": [
+          {
+            "date": "2026-12-22",
+            "opponent_code": "AVL",
+            "opponent_name": "빌라",
+            "is_home": true,
+            "scored": 0,
+            "conceded": 2,
+            "result": "L"
+          },
+          {
+            "date": "2026-12-13",
+            "opponent_code": "MCI",
+            "opponent_name": "맨시티",
+            "is_home": false,
+            "scored": 3,
+            "conceded": 3,
+            "result": "D"
+          },
+          {
+            "date": "2026-12-05",
+            "opponent_code": "LIV",
+            "opponent_name": "리버풀",
+            "is_home": true,
+            "scored": 3,
+            "conceded": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-12-03",
+            "opponent_code": "CRY",
+            "opponent_name": "팰리스",
+            "is_home": true,
+            "scored": 2,
+            "conceded": 1,
+            "result": "W"
+          }
+        ],
+        "key_players": [
+          {
+            "player_id": "CHE-ESPN-1",
+            "name": "모건 로저스",
+            "position": "MF",
+            "goals": 6,
+            "assists": 2,
+            "xg_per90": 0.34,
+            "rating": 7.4,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null
+          },
+          {
+            "player_id": "CHE-ESPN-2",
+            "name": "주앙 페드루",
+            "position": "FW",
+            "goals": 5,
+            "assists": 3,
+            "xg_per90": 0.72,
+            "rating": 7.3,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null
+          },
+          {
+            "player_id": "CHE-ESPN-3",
+            "name": "페드루 네투",
+            "position": "FW",
+            "goals": 3,
+            "assists": 5,
+            "xg_per90": 0.17,
+            "rating": 7.2,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null
+          }
+        ]
+      },
+      "away_team": {
+        "code": "AVL",
+        "name": "아스톤 빌라",
+        "short_name": "빌라",
+        "city": "버밍엄",
+        "primary_color": "#670E36",
+        "secondary_color": "#95BFE5",
+        "rank": 7,
+        "played": 16,
+        "wins": 6,
+        "draws": 7,
+        "losses": 3,
+        "points": 25,
+        "win_pct": 0.375,
+        "home_wins": 5,
+        "home_draws": 2,
+        "home_losses": 1,
+        "away_wins": 3,
+        "away_draws": 1,
+        "away_losses": 4,
+        "avg_scored": 1.81,
+        "avg_conceded": 1.44,
+        "xg_for": 1.74,
+        "xg_against": 1.38,
+        "streak": "1패",
+        "recent_games": [
+          {
+            "date": "2026-12-22",
+            "opponent_code": "CHE",
+            "opponent_name": "첼시",
+            "is_home": false,
+            "scored": 2,
+            "conceded": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-12-14",
+            "opponent_code": "COV",
+            "opponent_name": "코벤트리",
+            "is_home": false,
+            "scored": 6,
+            "conceded": 0,
+            "result": "W"
+          },
+          {
+            "date": "2026-12-06",
+            "opponent_code": "CRY",
+            "opponent_name": "팰리스",
+            "is_home": true,
+            "scored": 3,
+            "conceded": 3,
+            "result": "D"
+          },
+          {
+            "date": "2026-12-03",
+            "opponent_code": "EVE",
+            "opponent_name": "에버튼",
+            "is_home": true,
+            "scored": 2,
+            "conceded": 1,
+            "result": "W"
+          }
+        ],
+        "key_players": [
+          {
+            "player_id": "AVL-ESPN-1",
+            "name": "니콜라 잭슨",
+            "position": "FW",
+            "goals": 9,
+            "assists": 1,
+            "xg_per90": 0.55,
+            "rating": 7.7,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null
+          },
+          {
+            "player_id": "AVL-ESPN-2",
+            "name": "알리송",
+            "position": "FW",
+            "goals": 6,
+            "assists": 0,
+            "xg_per90": 0.37,
+            "rating": 7.2,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null
+          },
+          {
+            "player_id": "AVL-ESPN-3",
+            "name": "요한 만잠비",
+            "position": "MF",
+            "goals": 3,
+            "assists": 5,
+            "xg_per90": 0.22,
+            "rating": 7.2,
+            "form_trend": "HOT",
+            "status": "ACTIVE",
+            "status_reason": null
+          }
+        ]
+      },
+      "h2h": {
+        "home_code": "CHE",
+        "away_code": "AVL",
+        "home_wins": 0,
+        "draws": 1,
+        "away_wins": 0,
+        "avg_total_goals": 4.0,
+        "recent_meetings": [
+          {
+            "date": "2026-03-10",
+            "home_code": "CHE",
+            "away_code": "AVL",
+            "home_score": 2,
+            "away_score": 2
+          }
+        ]
+      },
+      "prediction": {
+        "home_win_prob": 40.0,
+        "draw_prob": 22.6,
+        "away_win_prob": 37.4,
+        "predicted_outcome": "HOME",
+        "predicted_outcome_label": "첼시 승",
+        "win_confidence": "LOW",
+        "predicted_home_goals": 1.85,
+        "predicted_away_goals": 1.78,
+        "predicted_score_text": "2 : 1",
+        "predicted_total_goals": 3.63,
+        "total_line": 2.5,
+        "total_pick": "OVER",
+        "total_prob": 69.5,
+        "btts_prob": 70.1,
+        "summary_headline": "첼시 승 (40.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "deep_insights": [
+          "포아송 기대득점(xG) 시뮬레이션: 첼시 1.85골 vs 빌라 1.78골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.63골로 OVER 확률 69.5%, 양팀 모두 득점할 확률은 70.1%입니다.",
+          "핵심 선수 매치업: 첼시 모건 로저스(6골 2도움) vs 빌라 니콜라 잭슨(9골 1도움)."
+        ],
+        "factors": [
+          {
+            "label": "시즌 xG 공수 효율",
+            "home_score": 51.7,
+            "away_score": 60.1,
+            "weight": 0.35,
+            "summary": "첼시 xG 1.80/1.74 vs 빌라 1.74/1.38"
+          },
+          {
+            "label": "최근 5경기 폼",
+            "home_score": 79.4,
+            "away_score": 79.4,
+            "weight": 0.25,
+            "summary": "첼시 최근 2.7득/1.3실 vs 빌라 3.7득/1.3실"
+          },
+          {
+            "label": "핵심 공격수/미드필더",
+            "home_score": 70.9,
+            "away_score": 75.8,
+            "weight": 0.2,
+            "summary": "모건 로저스(6골) vs 니콜라 잭슨(9골)"
+          },
+          {
+            "label": "상대 전적 상성",
+            "home_score": 50.0,
+            "away_score": 50.0,
+            "weight": 0.1,
+            "summary": "맞대결 첼시 0승 1무 0패 (평균 4.0골)"
+          },
+          {
+            "label": "홈/원정 경기력",
+            "home_score": 82.5,
+            "away_score": 53.8,
+            "weight": 0.1,
+            "summary": "첼시 홈 6승2무0패 vs 빌라 원정 3승1무4패"
+          }
+        ]
+      },
+      "actual_outcome": "AWAY",
+      "actual_total_goals": 2,
+      "ai_win_correct": false,
+      "ai_total_correct": false,
+      "total_goal_error": 1.63
+    },
     {
       "game": {
         "game_id": "ENG1-401879204",
@@ -1058,7 +1358,7 @@
         "city": "헐",
         "primary_color": "#F5A12D",
         "secondary_color": "#111111",
-        "rank": 8,
+        "rank": 9,
         "played": 16,
         "wins": 6,
         "draws": 6,
@@ -1556,7 +1856,7 @@
         "city": "본머스",
         "primary_color": "#DA291C",
         "secondary_color": "#111111",
-        "rank": 10,
+        "rank": 11,
         "played": 16,
         "wins": 6,
         "draws": 5,
@@ -2558,7 +2858,7 @@
         "city": "뉴캐슬",
         "primary_color": "#241F20",
         "secondary_color": "#41B6E6",
-        "rank": 7,
+        "rank": 8,
         "played": 16,
         "wins": 7,
         "draws": 4,
@@ -2756,7 +3056,7 @@
         "city": "헐",
         "primary_color": "#F5A12D",
         "secondary_color": "#111111",
-        "rank": 8,
+        "rank": 9,
         "played": 16,
         "wins": 6,
         "draws": 6,
@@ -3158,25 +3458,34 @@
         "city": "버밍엄",
         "primary_color": "#670E36",
         "secondary_color": "#95BFE5",
-        "rank": 11,
-        "played": 15,
-        "wins": 5,
+        "rank": 7,
+        "played": 16,
+        "wins": 6,
         "draws": 7,
         "losses": 3,
-        "points": 22,
-        "win_pct": 0.333,
+        "points": 25,
+        "win_pct": 0.375,
         "home_wins": 5,
         "home_draws": 2,
         "home_losses": 1,
         "away_wins": 3,
         "away_draws": 1,
         "away_losses": 4,
-        "avg_scored": 1.8,
-        "avg_conceded": 1.53,
-        "xg_for": 1.73,
-        "xg_against": 1.47,
+        "avg_scored": 1.81,
+        "avg_conceded": 1.44,
+        "xg_for": 1.74,
+        "xg_against": 1.38,
         "streak": "1패",
         "recent_games": [
+          {
+            "date": "2026-12-22",
+            "opponent_code": "CHE",
+            "opponent_name": "첼시",
+            "is_home": false,
+            "scored": 2,
+            "conceded": 0,
+            "result": "W"
+          },
           {
             "date": "2026-12-14",
             "opponent_code": "COV",
@@ -3262,33 +3571,33 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 30.3,
+        "home_win_prob": 29.5,
         "draw_prob": 24.1,
-        "away_win_prob": 45.6,
+        "away_win_prob": 46.4,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "빌라 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.4,
+        "predicted_home_goals": 1.37,
         "predicted_away_goals": 1.77,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 3.17,
+        "predicted_total_goals": 3.14,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 60.6,
-        "btts_prob": 62.6,
-        "summary_headline": "빌라 승 (45.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
+        "total_prob": 60.0,
+        "btts_prob": 62.0,
+        "summary_headline": "빌라 승 (46.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.40골 vs 빌라 1.77골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.17골로 OVER 확률 60.6%, 양팀 모두 득점할 확률은 62.6%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.37골 vs 빌라 1.77골로 가장 유력한 스코어는 1 : 2입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.14골로 OVER 확률 60.0%, 양팀 모두 득점할 확률은 62.0%입니다.",
           "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 빌라 니콜라 잭슨(9골 1도움)."
         ],
         "factors": [
           {
             "label": "시즌 xG 공수 효율",
             "home_score": 21.4,
-            "away_score": 57.3,
+            "away_score": 60.1,
             "weight": 0.35,
-            "summary": "코벤트리 xG 1.02/2.04 vs 빌라 1.73/1.47"
+            "summary": "코벤트리 xG 1.02/2.04 vs 빌라 1.74/1.38"
           },
           {
             "label": "최근 5경기 폼",
@@ -3324,7 +3633,7 @@
       "actual_total_goals": 6,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 2.83
+      "total_goal_error": 2.86
     },
     {
       "game": {
@@ -4049,7 +4358,7 @@
         "city": "본머스",
         "primary_color": "#DA291C",
         "secondary_color": "#111111",
-        "rank": 10,
+        "rank": 11,
         "played": 16,
         "wins": 6,
         "draws": 5,
@@ -4649,7 +4958,7 @@
         "city": "뉴캐슬",
         "primary_color": "#241F20",
         "secondary_color": "#41B6E6",
-        "rank": 7,
+        "rank": 8,
         "played": 16,
         "wins": 7,
         "draws": 4,
@@ -5249,25 +5558,34 @@
         "city": "런던",
         "primary_color": "#034694",
         "secondary_color": "#DBA111",
-        "rank": 9,
-        "played": 15,
+        "rank": 10,
+        "played": 16,
         "wins": 7,
         "draws": 2,
-        "losses": 6,
+        "losses": 7,
         "points": 23,
-        "win_pct": 0.467,
+        "win_pct": 0.438,
         "home_wins": 6,
         "home_draws": 2,
         "home_losses": 0,
         "away_wins": 4,
         "away_draws": 1,
         "away_losses": 3,
-        "avg_scored": 2.0,
-        "avg_conceded": 1.8,
-        "xg_for": 1.92,
-        "xg_against": 1.73,
+        "avg_scored": 1.88,
+        "avg_conceded": 1.81,
+        "xg_for": 1.8,
+        "xg_against": 1.74,
         "streak": "4연승",
         "recent_games": [
+          {
+            "date": "2026-12-22",
+            "opponent_code": "AVL",
+            "opponent_name": "빌라",
+            "is_home": true,
+            "scored": 0,
+            "conceded": 2,
+            "result": "L"
+          },
           {
             "date": "2026-12-13",
             "opponent_code": "MCI",
@@ -5353,33 +5671,33 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 44.3,
+        "home_win_prob": 45.3,
         "draw_prob": 24.0,
-        "away_win_prob": 31.7,
+        "away_win_prob": 30.7,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "맨시티 승",
         "win_confidence": "MEDIUM",
         "predicted_home_goals": 1.77,
-        "predicted_away_goals": 1.46,
+        "predicted_away_goals": 1.42,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 3.23,
+        "predicted_total_goals": 3.19,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 61.8,
-        "btts_prob": 63.7,
-        "summary_headline": "맨시티 승 (44.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 61.0,
+        "btts_prob": 63.0,
+        "summary_headline": "맨시티 승 (45.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.77골 vs 첼시 1.46골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.23골로 OVER 확률 61.8%, 양팀 모두 득점할 확률은 63.7%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.77골 vs 첼시 1.42골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.19골로 OVER 확률 61.0%, 양팀 모두 득점할 확률은 63.0%입니다.",
           "핵심 선수 매치업: 맨시티 엘링 홀란드(15골 0도움) vs 첼시 모건 로저스(6골 2도움)."
         ],
         "factors": [
           {
             "label": "시즌 xG 공수 효율",
             "home_score": 68.5,
-            "away_score": 55.3,
+            "away_score": 51.7,
             "weight": 0.35,
-            "summary": "맨시티 xG 1.92/1.26 vs 첼시 1.92/1.73"
+            "summary": "맨시티 xG 1.92/1.26 vs 첼시 1.80/1.74"
           },
           {
             "label": "최근 5경기 폼",
@@ -5415,7 +5733,7 @@
       "actual_total_goals": 6,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 2.77
+      "total_goal_error": 2.81
     },
     {
       "game": {
@@ -5716,306 +6034,6 @@
       "ai_win_correct": false,
       "ai_total_correct": false,
       "total_goal_error": 2.0
-    },
-    {
-      "game": {
-        "game_id": "ENG1-401879209",
-        "date": "2026-12-07",
-        "time": "01:30",
-        "arena": "Tottenham Hotspur Stadium",
-        "season": "2026-2027",
-        "status": "FINISHED",
-        "home_code": "TOT",
-        "away_code": "ARS",
-        "total_line": 2.5,
-        "actual_home_score": 1,
-        "actual_away_score": 1
-      },
-      "home_team": {
-        "code": "TOT",
-        "name": "토트넘 홋스퍼",
-        "short_name": "토트넘",
-        "city": "런던",
-        "primary_color": "#132257",
-        "secondary_color": "#00AEEF",
-        "rank": 12,
-        "played": 16,
-        "wins": 5,
-        "draws": 5,
-        "losses": 6,
-        "points": 20,
-        "win_pct": 0.312,
-        "home_wins": 4,
-        "home_draws": 1,
-        "home_losses": 3,
-        "away_wins": 3,
-        "away_draws": 1,
-        "away_losses": 4,
-        "avg_scored": 1.06,
-        "avg_conceded": 1.06,
-        "xg_for": 1.02,
-        "xg_against": 1.02,
-        "streak": "1승",
-        "recent_games": [
-          {
-            "date": "2026-12-20",
-            "opponent_code": "LIV",
-            "opponent_name": "리버풀",
-            "is_home": false,
-            "scored": 1,
-            "conceded": 2,
-            "result": "L"
-          },
-          {
-            "date": "2026-12-15",
-            "opponent_code": "HUL",
-            "opponent_name": "헐 시티",
-            "is_home": false,
-            "scored": 0,
-            "conceded": 2,
-            "result": "L"
-          },
-          {
-            "date": "2026-12-07",
-            "opponent_code": "ARS",
-            "opponent_name": "아스널",
-            "is_home": true,
-            "scored": 1,
-            "conceded": 1,
-            "result": "D"
-          },
-          {
-            "date": "2026-12-04",
-            "opponent_code": "FUL",
-            "opponent_name": "풀럼",
-            "is_home": true,
-            "scored": 1,
-            "conceded": 1,
-            "result": "D"
-          }
-        ],
-        "key_players": [
-          {
-            "player_id": "TOT-ESPN-1",
-            "name": "제임스 매디슨",
-            "position": "MF",
-            "goals": 4,
-            "assists": 0,
-            "xg_per90": 0.31,
-            "rating": 7.0,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null
-          },
-          {
-            "player_id": "TOT-ESPN-2",
-            "name": "모하메드 쿠두스",
-            "position": "MF",
-            "goals": 1,
-            "assists": 4,
-            "xg_per90": 0.06,
-            "rating": 6.9,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null
-          },
-          {
-            "player_id": "TOT-ESPN-3",
-            "name": "도미닉 솔란케",
-            "position": "FW",
-            "goals": 2,
-            "assists": 1,
-            "xg_per90": 0.12,
-            "rating": 6.8,
-            "form_trend": "STEADY",
-            "status": "ACTIVE",
-            "status_reason": null
-          }
-        ]
-      },
-      "away_team": {
-        "code": "ARS",
-        "name": "아스널 FC",
-        "short_name": "아스널",
-        "city": "런던",
-        "primary_color": "#EF0107",
-        "secondary_color": "#063672",
-        "rank": 1,
-        "played": 16,
-        "wins": 11,
-        "draws": 4,
-        "losses": 1,
-        "points": 37,
-        "win_pct": 0.688,
-        "home_wins": 6,
-        "home_draws": 2,
-        "home_losses": 0,
-        "away_wins": 5,
-        "away_draws": 1,
-        "away_losses": 2,
-        "avg_scored": 1.75,
-        "avg_conceded": 0.88,
-        "xg_for": 1.68,
-        "xg_against": 0.84,
-        "streak": "3연승",
-        "recent_games": [
-          {
-            "date": "2026-12-21",
-            "opponent_code": "MUN",
-            "opponent_name": "맨유",
-            "is_home": true,
-            "scored": 3,
-            "conceded": 2,
-            "result": "W"
-          },
-          {
-            "date": "2026-12-13",
-            "opponent_code": "BOU",
-            "opponent_name": "본머스",
-            "is_home": true,
-            "scored": 4,
-            "conceded": 1,
-            "result": "W"
-          },
-          {
-            "date": "2026-12-07",
-            "opponent_code": "TOT",
-            "opponent_name": "토트넘",
-            "is_home": false,
-            "scored": 1,
-            "conceded": 1,
-            "result": "D"
-          },
-          {
-            "date": "2026-12-03",
-            "opponent_code": "BRE",
-            "opponent_name": "브렌트포드",
-            "is_home": false,
-            "scored": 1,
-            "conceded": 1,
-            "result": "D"
-          }
-        ],
-        "key_players": [
-          {
-            "player_id": "ARS-ESPN-1",
-            "name": "카이 하베르츠",
-            "position": "FW",
-            "goals": 6,
-            "assists": 1,
-            "xg_per90": 0.32,
-            "rating": 7.3,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null
-          },
-          {
-            "player_id": "ARS-ESPN-2",
-            "name": "마르틴 외데고르",
-            "position": "MF",
-            "goals": 5,
-            "assists": 1,
-            "xg_per90": 0.27,
-            "rating": 7.2,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null
-          },
-          {
-            "player_id": "ARS-ESPN-3",
-            "name": "데클란 라이스",
-            "position": "MF",
-            "goals": 0,
-            "assists": 6,
-            "xg_per90": 0.0,
-            "rating": 6.9,
-            "form_trend": "HOT",
-            "status": "ACTIVE",
-            "status_reason": null
-          }
-        ]
-      },
-      "h2h": {
-        "home_code": "TOT",
-        "away_code": "ARS",
-        "home_wins": 0,
-        "draws": 1,
-        "away_wins": 0,
-        "avg_total_goals": 2.0,
-        "recent_meetings": [
-          {
-            "date": "2026-03-10",
-            "home_code": "TOT",
-            "away_code": "ARS",
-            "home_score": 1,
-            "away_score": 1
-          }
-        ]
-      },
-      "prediction": {
-        "home_win_prob": 30.6,
-        "draw_prob": 31.5,
-        "away_win_prob": 37.9,
-        "predicted_outcome": "AWAY",
-        "predicted_outcome_label": "아스널 승",
-        "win_confidence": "LOW",
-        "predicted_home_goals": 0.97,
-        "predicted_away_goals": 1.11,
-        "predicted_score_text": "0 : 1",
-        "predicted_total_goals": 2.08,
-        "total_line": 2.5,
-        "total_pick": "UNDER",
-        "total_prob": 66.3,
-        "btts_prob": 41.8,
-        "summary_headline": "아스널 승 (37.9%) · 예상 스코어 0 : 1 · 2.5 UNDER",
-        "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 토트넘 0.97골 vs 아스널 1.11골로 가장 유력한 스코어는 0 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.08골로 UNDER 확률 66.3%, 양팀 모두 득점할 확률은 41.8%입니다.",
-          "핵심 선수 매치업: 토트넘 제임스 매디슨(4골 0도움) vs 아스널 카이 하베르츠(6골 1도움)."
-        ],
-        "factors": [
-          {
-            "label": "시즌 xG 공수 효율",
-            "home_score": 50.0,
-            "away_score": 73.5,
-            "weight": 0.35,
-            "summary": "토트넘 xG 1.02/1.02 vs 아스널 1.68/0.84"
-          },
-          {
-            "label": "최근 5경기 폼",
-            "home_score": 48.3,
-            "away_score": 48.3,
-            "weight": 0.25,
-            "summary": "토트넘 최근 1.0득/1.0실 vs 아스널 1.0득/1.0실"
-          },
-          {
-            "label": "핵심 공격수/미드필더",
-            "home_score": 34.7,
-            "away_score": 58.5,
-            "weight": 0.2,
-            "summary": "제임스 매디슨(4골) vs 카이 하베르츠(6골)"
-          },
-          {
-            "label": "상대 전적 상성",
-            "home_score": 50.0,
-            "away_score": 50.0,
-            "weight": 0.1,
-            "summary": "맞대결 토트넘 0승 1무 0패 (평균 2.0골)"
-          },
-          {
-            "label": "홈/원정 경기력",
-            "home_score": 70.0,
-            "away_score": 66.2,
-            "weight": 0.1,
-            "summary": "토트넘 홈 4승1무3패 vs 아스널 원정 5승1무2패"
-          }
-        ]
-      },
-      "actual_outcome": "DRAW",
-      "actual_total_goals": 2,
-      "ai_win_correct": false,
-      "ai_total_correct": true,
-      "total_goal_error": 0.08
     }
   ]
 }
