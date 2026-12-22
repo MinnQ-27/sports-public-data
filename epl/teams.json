@@ -1479,15 +1479,6 @@
         "scored": 1,
         "conceded": 3,
         "result": "L"
-      },
-      {
-        "date": "2026-12-02",
-        "opponent_code": "IPS",
-        "opponent_name": "입스위치",
-        "is_home": true,
-        "scored": 2,
-        "conceded": 0,
-        "result": "W"
       }
     ],
     "key_players": [
@@ -1885,15 +1876,6 @@
         "opponent_name": "리즈",
         "is_home": false,
         "scored": 1,
-        "conceded": 2,
-        "result": "L"
-      },
-      {
-        "date": "2026-12-02",
-        "opponent_code": "COV",
-        "opponent_name": "코벤트리",
-        "is_home": false,
-        "scored": 0,
         "conceded": 2,
         "result": "L"
       }

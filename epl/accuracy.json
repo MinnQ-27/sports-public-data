@@ -11,19 +11,19 @@
   "by_confidence": [
     {
       "tier": "HIGH",
-      "games": 3,
+      "games": 4,
       "win_hits": 3,
-      "win_accuracy": 100.0,
+      "win_accuracy": 75.0,
       "total_hits": 1,
-      "total_accuracy": 33.3
+      "total_accuracy": 25.0
     },
     {
       "tier": "MEDIUM",
-      "games": 7,
+      "games": 6,
       "win_hits": 5,
-      "win_accuracy": 71.4,
+      "win_accuracy": 83.3,
       "total_hits": 3,
-      "total_accuracy": 42.9
+      "total_accuracy": 50.0
     },
     {
       "tier": "LOW",
@@ -2003,15 +2003,6 @@
             "scored": 1,
             "conceded": 3,
             "result": "L"
-          },
-          {
-            "date": "2026-12-02",
-            "opponent_code": "IPS",
-            "opponent_name": "입스위치",
-            "is_home": true,
-            "scored": 2,
-            "conceded": 0,
-            "result": "W"
           }
         ],
         "key_players": [
@@ -2071,24 +2062,24 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 52.3,
-        "draw_prob": 24.5,
-        "away_win_prob": 23.2,
+        "home_win_prob": 58.0,
+        "draw_prob": 22.6,
+        "away_win_prob": 19.4,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "본머스 승",
-        "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.77,
-        "predicted_away_goals": 1.1,
-        "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.86,
+        "win_confidence": "HIGH",
+        "predicted_home_goals": 1.96,
+        "predicted_away_goals": 1.04,
+        "predicted_score_text": "2 : 1",
+        "predicted_total_goals": 3.01,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 53.7,
-        "btts_prob": 55.3,
-        "summary_headline": "본머스 승 (52.3%) · 예상 스코어 1 : 0 · 2.5 OVER",
+        "total_prob": 56.9,
+        "btts_prob": 55.7,
+        "summary_headline": "본머스 승 (58.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 본머스 1.77골 vs 코벤트리 1.10골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.86골로 OVER 확률 53.7%, 양팀 모두 득점할 확률은 55.3%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 본머스 1.96골 vs 코벤트리 1.04골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.01골로 OVER 확률 56.9%, 양팀 모두 득점할 확률은 55.7%입니다.",
           "핵심 선수 매치업: 본머스 에바니우송(6골 5도움) vs 코벤트리 잭 루도니(4골 3도움)."
         ],
         "factors": [
@@ -2102,9 +2093,9 @@
           {
             "label": "최근 5경기 폼",
             "home_score": 32.8,
-            "away_score": 48.3,
+            "away_score": 25.0,
             "weight": 0.25,
-            "summary": "본머스 최근 0.3득/2.0실 vs 코벤트리 1.0득/3.0실"
+            "summary": "본머스 최근 0.3득/2.0실 vs 코벤트리 0.5득/4.5실"
           },
           {
             "label": "핵심 공격수/미드필더",
@@ -2133,7 +2124,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 0.86
+      "total_goal_error": 1.01
     },
     {
       "game": {
@@ -2303,15 +2294,6 @@
             "scored": 1,
             "conceded": 2,
             "result": "L"
-          },
-          {
-            "date": "2026-12-02",
-            "opponent_code": "COV",
-            "opponent_name": "코벤트리",
-            "is_home": false,
-            "scored": 0,
-            "conceded": 2,
-            "result": "L"
           }
         ],
         "key_players": [
@@ -2371,24 +2353,24 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 68.0,
-        "draw_prob": 21.1,
-        "away_win_prob": 10.9,
+        "home_win_prob": 67.9,
+        "draw_prob": 20.9,
+        "away_win_prob": 11.2,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "브라이튼 승",
         "win_confidence": "HIGH",
-        "predicted_home_goals": 1.97,
-        "predicted_away_goals": 0.64,
+        "predicted_home_goals": 2.0,
+        "predicted_away_goals": 0.66,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.61,
+        "predicted_total_goals": 2.65,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 52.4,
-        "btts_prob": 40.8,
-        "summary_headline": "브라이튼 승 (68.0%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 51.4,
+        "btts_prob": 41.7,
+        "summary_headline": "브라이튼 승 (67.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.97골 vs 입스위치 0.64골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.61골로 UNDER 확률 52.4%, 양팀 모두 득점할 확률은 40.8%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 브라이튼 2.00골 vs 입스위치 0.66골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.65골로 UNDER 확률 51.4%, 양팀 모두 득점할 확률은 41.7%입니다.",
           "핵심 선수 매치업: 브라이튼 파스칼 그로스(6골 4도움) vs 입스위치 훌리오 엔시소(2골 3도움)."
         ],
         "factors": [
@@ -2404,7 +2386,7 @@
             "home_score": 63.9,
             "away_score": 25.0,
             "weight": 0.25,
-            "summary": "브라이튼 최근 0.7득/0.3실 vs 입스위치 0.3득/2.3실"
+            "summary": "브라이튼 최근 0.7득/0.3실 vs 입스위치 0.5득/2.5실"
           },
           {
             "label": "핵심 공격수/미드필더",
@@ -2433,7 +2415,7 @@
       "actual_total_goals": 4,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 1.39
+      "total_goal_error": 1.35
     },
     {
       "game": {
@@ -3401,15 +3383,6 @@
             "scored": 1,
             "conceded": 3,
             "result": "L"
-          },
-          {
-            "date": "2026-12-02",
-            "opponent_code": "IPS",
-            "opponent_name": "입스위치",
-            "is_home": true,
-            "scored": 2,
-            "conceded": 0,
-            "result": "W"
           }
         ],
         "key_players": [
@@ -3571,24 +3544,24 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 29.4,
-        "draw_prob": 24.1,
-        "away_win_prob": 46.5,
+        "home_win_prob": 25.4,
+        "draw_prob": 23.0,
+        "away_win_prob": 51.6,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "빌라 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.37,
-        "predicted_away_goals": 1.78,
+        "predicted_home_goals": 1.31,
+        "predicted_away_goals": 1.95,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 3.15,
+        "predicted_total_goals": 3.26,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 60.1,
-        "btts_prob": 62.0,
-        "summary_headline": "빌라 승 (46.5%) · 예상 스코어 1 : 2 · 2.5 OVER",
+        "total_prob": 62.3,
+        "btts_prob": 62.6,
+        "summary_headline": "빌라 승 (51.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.37골 vs 빌라 1.78골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.15골로 OVER 확률 60.1%, 양팀 모두 득점할 확률은 62.0%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.31골 vs 빌라 1.95골로 가장 유력한 스코어는 1 : 2입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.26골로 OVER 확률 62.3%, 양팀 모두 득점할 확률은 62.6%입니다.",
           "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 빌라 니콜라 잭슨(9골 1도움)."
         ],
         "factors": [
@@ -3601,10 +3574,10 @@
           },
           {
             "label": "최근 5경기 폼",
-            "home_score": 60.0,
+            "home_score": 25.0,
             "away_score": 71.7,
             "weight": 0.25,
-            "summary": "코벤트리 최근 1.5득/1.5실 vs 빌라 2.5득/2.0실"
+            "summary": "코벤트리 최근 1.0득/3.0실 vs 빌라 2.5득/2.0실"
           },
           {
             "label": "핵심 공격수/미드필더",
@@ -3633,7 +3606,7 @@
       "actual_total_goals": 6,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 2.85
+      "total_goal_error": 2.74
     },
     {
       "game": {
@@ -4901,15 +4874,6 @@
             "scored": 1,
             "conceded": 2,
             "result": "L"
-          },
-          {
-            "date": "2026-12-02",
-            "opponent_code": "COV",
-            "opponent_name": "코벤트리",
-            "is_home": false,
-            "scored": 0,
-            "conceded": 2,
-            "result": "L"
           }
         ],
         "key_players": [
@@ -5071,24 +5035,24 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 26.2,
-        "draw_prob": 26.6,
-        "away_win_prob": 47.2,
+        "home_win_prob": 27.8,
+        "draw_prob": 26.4,
+        "away_win_prob": 45.8,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "뉴캐슬 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.08,
+        "predicted_home_goals": 1.14,
         "predicted_away_goals": 1.54,
         "predicted_score_text": "0 : 1",
-        "predicted_total_goals": 2.62,
+        "predicted_total_goals": 2.69,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 52.0,
-        "btts_prob": 52.1,
-        "summary_headline": "뉴캐슬 승 (47.2%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+        "total_prob": 50.5,
+        "btts_prob": 53.7,
+        "summary_headline": "뉴캐슬 승 (45.8%) · 예상 스코어 0 : 1 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.08골 vs 뉴캐슬 1.54골로 가장 유력한 스코어는 0 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.62골로 UNDER 확률 52.0%, 양팀 모두 득점할 확률은 52.1%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.14골 vs 뉴캐슬 1.54골로 가장 유력한 스코어는 0 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.69골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 53.7%입니다.",
           "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 뉴캐슬 하비 반스(8골 3도움)."
         ],
         "factors": [
@@ -5104,7 +5068,7 @@
             "home_score": 25.0,
             "away_score": 60.0,
             "weight": 0.25,
-            "summary": "입스위치 최근 0.5득/2.0실 vs 뉴캐슬 1.0득/1.0실"
+            "summary": "입스위치 최근 1.0득/2.0실 vs 뉴캐슬 1.0득/1.0실"
           },
           {
             "label": "핵심 공격수/미드필더",
@@ -5133,7 +5097,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 0.38
+      "total_goal_error": 0.31
     },
     {
       "game": {
