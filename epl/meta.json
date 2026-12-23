@@ -3,7 +3,7 @@
   "source": "ESPN_ENG1_LIVE",
   "sync_message": "잉글랜드 1부 리그 실제 경기 데이터 동기화 완료 (32경기)",
   "batch_label": "매일 20:00 사전 명단/부상 반영 & AI xG 스코어 예측 공개",
-  "updated_at_kst": "2026-12-23 16:47 KST",
+  "updated_at_kst": "2026-12-23 20:32 KST",
   "schedule_policy": "매일 20:00(KST) 사전 명단·예측 공개 | 매일 08:00(KST) 결과 일괄 정산",
   "teams_count": 20,
   "games_count": 32
