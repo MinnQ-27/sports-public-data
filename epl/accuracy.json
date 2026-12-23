@@ -1,37 +1,37 @@
 {
   "total_evaluated_games": 20,
-  "win_hits": 13,
-  "win_misses": 7,
-  "win_accuracy_pct": 65.0,
-  "total_ou_hits": 8,
-  "total_ou_misses": 12,
-  "total_ou_accuracy_pct": 40.0,
-  "avg_total_error": 1.34,
-  "recent_streak_text": "최근 승무패 예측 1연속 미적중",
+  "win_hits": 14,
+  "win_misses": 6,
+  "win_accuracy_pct": 70.0,
+  "total_ou_hits": 9,
+  "total_ou_misses": 11,
+  "total_ou_accuracy_pct": 45.0,
+  "avg_total_error": 1.32,
+  "recent_streak_text": "최근 승무패 예측 6연속 적중 중",
   "by_confidence": [
     {
       "tier": "HIGH",
-      "games": 4,
-      "win_hits": 3,
-      "win_accuracy": 75.0,
-      "total_hits": 1,
-      "total_accuracy": 25.0
+      "games": 1,
+      "win_hits": 1,
+      "win_accuracy": 100.0,
+      "total_hits": 0,
+      "total_accuracy": 0.0
     },
     {
       "tier": "MEDIUM",
       "games": 6,
       "win_hits": 5,
       "win_accuracy": 83.3,
-      "total_hits": 3,
-      "total_accuracy": 50.0
+      "total_hits": 2,
+      "total_accuracy": 33.3
     },
     {
       "tier": "LOW",
-      "games": 10,
-      "win_hits": 5,
-      "win_accuracy": 50.0,
-      "total_hits": 4,
-      "total_accuracy": 40.0
+      "games": 13,
+      "win_hits": 8,
+      "win_accuracy": 61.5,
+      "total_hits": 7,
+      "total_accuracy": 53.8
     }
   ],
   "evaluated_games": [
@@ -42,6 +42,8 @@
         "time": "05:00",
         "arena": "Stamford Bridge",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "CHE",
         "away_code": "AVL",
@@ -82,7 +84,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 19,
+            "possession_pct": 68.1
           },
           {
             "date": "2026-12-13",
@@ -91,7 +98,12 @@
             "is_home": false,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 7,
+            "possession_pct": 32.1
           },
           {
             "date": "2026-12-05",
@@ -100,7 +112,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 23,
+            "possession_pct": 53.9
           },
           {
             "date": "2026-12-03",
@@ -109,7 +126,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 24,
+            "possession_pct": 73.2
           }
         ],
         "key_players": [
@@ -184,7 +206,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 8,
+            "possession_pct": 31.9
           },
           {
             "date": "2026-12-14",
@@ -193,7 +220,12 @@
             "is_home": false,
             "scored": 6,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 17,
+            "possession_pct": 46.2
           },
           {
             "date": "2026-12-06",
@@ -202,7 +234,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 22,
+            "possession_pct": 67.7
           },
           {
             "date": "2026-12-03",
@@ -211,7 +248,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 14,
+            "possession_pct": 56.4
           }
         ],
         "key_players": [
@@ -266,29 +308,31 @@
             "home_code": "CHE",
             "away_code": "AVL",
             "home_score": 2,
-            "away_score": 2
+            "away_score": 2,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 39.4,
-        "draw_prob": 22.7,
-        "away_win_prob": 37.9,
-        "predicted_outcome": "HOME",
-        "predicted_outcome_label": "첼시 승",
+        "home_win_prob": 38.4,
+        "draw_prob": 23.0,
+        "away_win_prob": 38.6,
+        "predicted_outcome": "AWAY",
+        "predicted_outcome_label": "빌라 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.83,
-        "predicted_away_goals": 1.79,
-        "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 3.61,
+        "predicted_home_goals": 1.77,
+        "predicted_away_goals": 1.78,
+        "predicted_score_text": "1 : 2",
+        "predicted_total_goals": 3.55,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 69.2,
-        "btts_prob": 69.9,
-        "summary_headline": "첼시 승 (39.4%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 68.0,
+        "btts_prob": 69.0,
+        "summary_headline": "빌라 승 (38.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 첼시 1.83골 vs 빌라 1.79골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.61골로 OVER 확률 69.2%, 양팀 모두 득점할 확률은 69.9%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 첼시 1.77골 vs 빌라 1.78골로 가장 유력한 스코어는 1 : 2입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.55골로 OVER 확률 68.0%, 양팀 모두 득점할 확률은 69.0%입니다.",
           "핵심 선수 매치업: 첼시 모건 로저스(6골 2도움) vs 빌라 니콜라 잭슨(9골 1도움)."
         ],
         "factors": [
@@ -331,9 +375,9 @@
       },
       "actual_outcome": "AWAY",
       "actual_total_goals": 2,
-      "ai_win_correct": false,
+      "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 1.61
+      "total_goal_error": 1.55
     },
     {
       "game": {
@@ -342,6 +386,8 @@
         "time": "01:30",
         "arena": "Emirates Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "ARS",
         "away_code": "MUN",
@@ -382,7 +428,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 2,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 11,
+            "possession_pct": 49.1
           },
           {
             "date": "2026-12-13",
@@ -391,7 +442,12 @@
             "is_home": true,
             "scored": 4,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 13,
+            "possession_pct": 53.9
           },
           {
             "date": "2026-12-07",
@@ -400,7 +456,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 10,
+            "possession_pct": 61.1
           },
           {
             "date": "2026-12-03",
@@ -409,7 +470,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 17,
+            "possession_pct": 50.0
           }
         ],
         "key_players": [
@@ -484,7 +550,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 16,
+            "possession_pct": 50.9
           },
           {
             "date": "2026-12-14",
@@ -493,7 +564,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 25,
+            "possession_pct": 64.0
           },
           {
             "date": "2026-12-06",
@@ -502,7 +578,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 24,
+            "possession_pct": 56.5
           },
           {
             "date": "2026-12-03",
@@ -511,7 +592,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 13,
+            "possession_pct": 59.9
           }
         ],
         "key_players": [
@@ -566,29 +652,31 @@
             "home_code": "ARS",
             "away_code": "MUN",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 58.1,
-        "draw_prob": 22.9,
-        "away_win_prob": 19.0,
+        "home_win_prob": 51.0,
+        "draw_prob": 24.4,
+        "away_win_prob": 24.6,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "아스널 승",
-        "win_confidence": "HIGH",
-        "predicted_home_goals": 1.93,
-        "predicted_away_goals": 1.01,
-        "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.94,
+        "win_confidence": "MEDIUM",
+        "predicted_home_goals": 1.78,
+        "predicted_away_goals": 1.17,
+        "predicted_score_text": "2 : 1",
+        "predicted_total_goals": 2.95,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 55.5,
-        "btts_prob": 54.5,
-        "summary_headline": "아스널 승 (58.1%) · 예상 스코어 1 : 0 · 2.5 OVER",
+        "total_prob": 55.6,
+        "btts_prob": 57.3,
+        "summary_headline": "아스널 승 (51.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 아스널 1.93골 vs 맨유 1.01골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.94골로 OVER 확률 55.5%, 양팀 모두 득점할 확률은 54.5%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 아스널 1.78골 vs 맨유 1.17골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.95골로 OVER 확률 55.6%, 양팀 모두 득점할 확률은 57.3%입니다.",
           "핵심 선수 매치업: 아스널 카이 하베르츠(6골 1도움) vs 맨유 브루노 페르난데스(7골 4도움)."
         ],
         "factors": [
@@ -633,7 +721,7 @@
       "actual_total_goals": 5,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 2.06
+      "total_goal_error": 2.05
     },
     {
       "game": {
@@ -642,6 +730,8 @@
         "time": "00:00",
         "arena": "Elland Road",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "LEE",
         "away_code": "FUL",
@@ -682,7 +772,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 15,
+            "possession_pct": 54.2
           },
           {
             "date": "2026-12-13",
@@ -691,7 +786,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 12,
+            "possession_pct": 48.6
           },
           {
             "date": "2026-12-06",
@@ -700,7 +800,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 10,
+            "possession_pct": 57.8
           },
           {
             "date": "2026-12-03",
@@ -709,7 +814,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 9,
+            "possession_pct": 48.7
           }
         ],
         "key_players": [
@@ -784,7 +894,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 5,
+            "possession_pct": 45.8
           },
           {
             "date": "2026-12-13",
@@ -793,7 +908,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 23,
+            "possession_pct": 52.5
           },
           {
             "date": "2026-12-06",
@@ -802,7 +922,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 15,
+            "possession_pct": 51.2
           },
           {
             "date": "2026-12-04",
@@ -811,7 +936,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 9,
+            "possession_pct": 43.4
           }
         ],
         "key_players": [
@@ -866,29 +996,31 @@
             "home_code": "LEE",
             "away_code": "FUL",
             "home_score": 1,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 51.2,
-        "draw_prob": 29.1,
-        "away_win_prob": 19.7,
+        "home_win_prob": 44.5,
+        "draw_prob": 28.8,
+        "away_win_prob": 26.7,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "리즈 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.39,
-        "predicted_away_goals": 0.74,
+        "predicted_home_goals": 1.35,
+        "predicted_away_goals": 0.98,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.13,
+        "predicted_total_goals": 2.33,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 64.9,
-        "btts_prob": 39.5,
-        "summary_headline": "리즈 승 (51.2%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 59.6,
+        "btts_prob": 46.4,
+        "summary_headline": "리즈 승 (44.5%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 리즈 1.39골 vs 풀럼 0.74골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.13골로 UNDER 확률 64.9%, 양팀 모두 득점할 확률은 39.5%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 리즈 1.35골 vs 풀럼 0.98골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.33골로 UNDER 확률 59.6%, 양팀 모두 득점할 확률은 46.4%입니다.",
           "핵심 선수 매치업: 리즈 도미닉 칼버트-르윈(9골 2도움) vs 풀럼 호드리구 무니스(4골 1도움)."
         ],
         "factors": [
@@ -933,7 +1065,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 0.87
+      "total_goal_error": 0.67
     },
     {
       "game": {
@@ -942,6 +1074,8 @@
         "time": "02:30",
         "arena": "Anfield",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "LIV",
         "away_code": "TOT",
@@ -982,7 +1116,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 21,
+            "possession_pct": 47.0
           },
           {
             "date": "2026-12-13",
@@ -991,7 +1130,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 18,
+            "possession_pct": 51.4
           },
           {
             "date": "2026-12-05",
@@ -1000,7 +1144,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 9,
+            "possession_pct": 46.1
           },
           {
             "date": "2026-12-03",
@@ -1009,7 +1158,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 27,
+            "possession_pct": 69.3
           }
         ],
         "key_players": [
@@ -1084,7 +1238,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 18,
+            "possession_pct": 53.0
           },
           {
             "date": "2026-12-15",
@@ -1093,7 +1252,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 21,
+            "possession_pct": 79.6
           },
           {
             "date": "2026-12-07",
@@ -1102,7 +1266,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 38.9
           },
           {
             "date": "2026-12-04",
@@ -1111,7 +1280,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 12,
+            "possession_pct": 56.6
           }
         ],
         "key_players": [
@@ -1166,29 +1340,31 @@
             "home_code": "LIV",
             "away_code": "TOT",
             "home_score": 1,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 43.3,
-        "draw_prob": 31.0,
-        "away_win_prob": 25.7,
+        "home_win_prob": 39.8,
+        "draw_prob": 29.7,
+        "away_win_prob": 30.5,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "리버풀 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.21,
-        "predicted_away_goals": 0.86,
+        "predicted_home_goals": 1.23,
+        "predicted_away_goals": 1.04,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.08,
+        "predicted_total_goals": 2.28,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 66.3,
-        "btts_prob": 40.8,
-        "summary_headline": "리버풀 승 (43.3%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 61.0,
+        "btts_prob": 46.1,
+        "summary_headline": "리버풀 승 (39.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.21골 vs 토트넘 0.86골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.08골로 UNDER 확률 66.3%, 양팀 모두 득점할 확률은 40.8%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.23골 vs 토트넘 1.04골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.28골로 UNDER 확률 61.0%, 양팀 모두 득점할 확률은 46.1%입니다.",
           "핵심 선수 매치업: 리버풀 알렉산데르 이사크(7골 0도움) vs 토트넘 제임스 매디슨(4골 0도움)."
         ],
         "factors": [
@@ -1233,7 +1409,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 0.92
+      "total_goal_error": 0.72
     },
     {
       "game": {
@@ -1242,6 +1418,8 @@
         "time": "00:00",
         "arena": "Etihad Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "MCI",
         "away_code": "HUL",
@@ -1282,7 +1460,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 25,
+            "possession_pct": 78.3
           },
           {
             "date": "2026-12-13",
@@ -1291,7 +1474,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 15,
+            "possession_pct": 67.9
           },
           {
             "date": "2026-12-06",
@@ -1300,7 +1488,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 17,
+            "possession_pct": 45.9
           },
           {
             "date": "2026-12-03",
@@ -1309,7 +1502,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 11,
+            "possession_pct": 51.3
           }
         ],
         "key_players": [
@@ -1384,7 +1582,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 6,
+            "possession_pct": 21.7
           },
           {
             "date": "2026-12-15",
@@ -1393,7 +1596,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 11,
+            "possession_pct": 20.4
           },
           {
             "date": "2026-12-06",
@@ -1402,7 +1610,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 6,
+            "possession_pct": 27.2
           },
           {
             "date": "2026-12-03",
@@ -1411,7 +1624,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 17,
+            "possession_pct": 37.2
           }
         ],
         "key_players": [
@@ -1466,29 +1684,31 @@
             "home_code": "MCI",
             "away_code": "HUL",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 43.4,
+        "home_win_prob": 40.5,
         "draw_prob": 26.7,
-        "away_win_prob": 29.9,
+        "away_win_prob": 32.8,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "맨시티 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.5,
-        "predicted_away_goals": 1.19,
-        "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.69,
+        "predicted_home_goals": 1.45,
+        "predicted_away_goals": 1.28,
+        "predicted_score_text": "2 : 1",
+        "predicted_total_goals": 2.73,
         "total_line": 2.5,
-        "total_pick": "UNDER",
-        "total_prob": 50.5,
-        "btts_prob": 54.2,
-        "summary_headline": "맨시티 승 (43.4%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_pick": "OVER",
+        "total_prob": 50.6,
+        "btts_prob": 55.4,
+        "summary_headline": "맨시티 승 (40.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.50골 vs 헐 시티 1.19골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.69골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 54.2%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.45골 vs 헐 시티 1.28골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.73골로 OVER 확률 50.6%, 양팀 모두 득점할 확률은 55.4%입니다.",
           "핵심 선수 매치업: 맨시티 엘링 홀란드(15골 0도움) vs 헐 시티 올리버 맥버니(7골 3도움)."
         ],
         "factors": [
@@ -1532,8 +1752,8 @@
       "actual_outcome": "HOME",
       "actual_total_goals": 3,
       "ai_win_correct": true,
-      "ai_total_correct": false,
-      "total_goal_error": 0.31
+      "ai_total_correct": true,
+      "total_goal_error": 0.27
     },
     {
       "game": {
@@ -1542,6 +1762,8 @@
         "time": "23:00",
         "arena": "The City Ground",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "NFO",
         "away_code": "EVE",
@@ -1582,7 +1804,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 18,
+            "possession_pct": 47.0
           },
           {
             "date": "2026-12-13",
@@ -1591,7 +1818,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 13,
+            "possession_pct": 56.7
           },
           {
             "date": "2026-12-06",
@@ -1600,7 +1832,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 14,
+            "possession_pct": 36.3
           },
           {
             "date": "2026-12-03",
@@ -1609,7 +1846,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 12,
+            "possession_pct": 62.8
           }
         ],
         "key_players": [
@@ -1684,7 +1926,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 8,
+            "possession_pct": 53.0
           },
           {
             "date": "2026-12-13",
@@ -1693,7 +1940,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 13,
+            "possession_pct": 54.3
           },
           {
             "date": "2026-12-06",
@@ -1702,7 +1954,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 20,
+            "possession_pct": 48.8
           },
           {
             "date": "2026-12-03",
@@ -1711,7 +1968,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 14,
+            "possession_pct": 43.6
           }
         ],
         "key_players": [
@@ -1766,29 +2028,31 @@
             "home_code": "NFO",
             "away_code": "EVE",
             "home_score": 1,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 42.6,
-        "draw_prob": 28.8,
-        "away_win_prob": 28.6,
+        "home_win_prob": 40.5,
+        "draw_prob": 27.9,
+        "away_win_prob": 31.6,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "노팅엄 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.33,
-        "predicted_away_goals": 1.03,
+        "predicted_home_goals": 1.36,
+        "predicted_away_goals": 1.17,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.36,
+        "predicted_total_goals": 2.53,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 58.7,
-        "btts_prob": 47.5,
-        "summary_headline": "노팅엄 승 (42.6%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 54.5,
+        "btts_prob": 51.4,
+        "summary_headline": "노팅엄 승 (40.5%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 노팅엄 1.33골 vs 에버튼 1.03골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.36골로 UNDER 확률 58.7%, 양팀 모두 득점할 확률은 47.5%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 노팅엄 1.36골 vs 에버튼 1.17골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.53골로 UNDER 확률 54.5%, 양팀 모두 득점할 확률은 51.4%입니다.",
           "핵심 선수 매치업: 노팅엄 모건 깁스-화이트(3골 4도움) vs 에버튼 티에르노 바리(7골 2도움)."
         ],
         "factors": [
@@ -1833,7 +2097,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 0.64
+      "total_goal_error": 0.47
     },
     {
       "game": {
@@ -1842,6 +2106,8 @@
         "time": "00:00",
         "arena": "Vitality Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "BOU",
         "away_code": "COV",
@@ -1882,7 +2148,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 22,
+            "possession_pct": 71.2
           },
           {
             "date": "2026-12-13",
@@ -1891,7 +2162,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 4,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 18,
+            "possession_pct": 46.1
           },
           {
             "date": "2026-12-06",
@@ -1900,7 +2176,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 24,
+            "possession_pct": 72.8
           },
           {
             "date": "2026-12-03",
@@ -1909,7 +2190,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 46.1
           }
         ],
         "key_players": [
@@ -1984,7 +2270,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 7,
+            "possession_pct": 28.8
           },
           {
             "date": "2026-12-14",
@@ -1993,7 +2284,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 6,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 0,
+            "total_shots": 14,
+            "possession_pct": 53.8
           },
           {
             "date": "2026-12-06",
@@ -2002,7 +2298,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 10,
+            "possession_pct": 43.5
           }
         ],
         "key_players": [
@@ -2057,29 +2358,31 @@
             "home_code": "BOU",
             "away_code": "COV",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 58.0,
-        "draw_prob": 22.6,
-        "away_win_prob": 19.4,
+        "home_win_prob": 50.7,
+        "draw_prob": 24.4,
+        "away_win_prob": 24.9,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "본머스 승",
-        "win_confidence": "HIGH",
-        "predicted_home_goals": 1.96,
-        "predicted_away_goals": 1.04,
+        "win_confidence": "MEDIUM",
+        "predicted_home_goals": 1.77,
+        "predicted_away_goals": 1.17,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 3.01,
+        "predicted_total_goals": 2.95,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 56.9,
-        "btts_prob": 55.7,
-        "summary_headline": "본머스 승 (58.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 55.6,
+        "btts_prob": 57.4,
+        "summary_headline": "본머스 승 (50.7%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 본머스 1.96골 vs 코벤트리 1.04골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.01골로 OVER 확률 56.9%, 양팀 모두 득점할 확률은 55.7%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 본머스 1.77골 vs 코벤트리 1.17골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.95골로 OVER 확률 55.6%, 양팀 모두 득점할 확률은 57.4%입니다.",
           "핵심 선수 매치업: 본머스 에바니우송(6골 5도움) vs 코벤트리 잭 루도니(4골 3도움)."
         ],
         "factors": [
@@ -2124,7 +2427,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 1.01
+      "total_goal_error": 0.95
     },
     {
       "game": {
@@ -2133,6 +2436,8 @@
         "time": "23:00",
         "arena": "American Express Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "BHA",
         "away_code": "IPS",
@@ -2173,7 +2478,12 @@
             "is_home": true,
             "scored": 4,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 9,
+            "total_shots": 26,
+            "possession_pct": 66.2
           },
           {
             "date": "2026-12-13",
@@ -2182,7 +2492,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 18,
+            "possession_pct": 45.7
           },
           {
             "date": "2026-12-06",
@@ -2191,7 +2506,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 16,
+            "possession_pct": 63.7
           },
           {
             "date": "2026-12-03",
@@ -2200,7 +2520,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 15,
+            "possession_pct": 53.9
           }
         ],
         "key_players": [
@@ -2275,7 +2600,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 4,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 6,
+            "possession_pct": 33.8
           },
           {
             "date": "2026-12-13",
@@ -2284,7 +2614,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 13,
+            "possession_pct": 49.0
           },
           {
             "date": "2026-12-06",
@@ -2293,7 +2628,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 6,
+            "possession_pct": 42.2
           }
         ],
         "key_players": [
@@ -2348,29 +2688,31 @@
             "home_code": "BHA",
             "away_code": "IPS",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 67.9,
-        "draw_prob": 20.9,
-        "away_win_prob": 11.2,
+        "home_win_prob": 56.8,
+        "draw_prob": 24.8,
+        "away_win_prob": 18.4,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "브라이튼 승",
         "win_confidence": "HIGH",
-        "predicted_home_goals": 2.0,
-        "predicted_away_goals": 0.66,
+        "predicted_home_goals": 1.72,
+        "predicted_away_goals": 0.86,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.65,
+        "predicted_total_goals": 2.58,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 51.4,
-        "btts_prob": 41.7,
-        "summary_headline": "브라이튼 승 (67.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 53.0,
+        "btts_prob": 47.6,
+        "summary_headline": "브라이튼 승 (56.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 브라이튼 2.00골 vs 입스위치 0.66골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.65골로 UNDER 확률 51.4%, 양팀 모두 득점할 확률은 41.7%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.72골 vs 입스위치 0.86골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.58골로 UNDER 확률 53.0%, 양팀 모두 득점할 확률은 47.6%입니다.",
           "핵심 선수 매치업: 브라이튼 파스칼 그로스(6골 4도움) vs 입스위치 훌리오 엔시소(2골 3도움)."
         ],
         "factors": [
@@ -2415,7 +2757,7 @@
       "actual_total_goals": 4,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 1.35
+      "total_goal_error": 1.42
     },
     {
       "game": {
@@ -2424,6 +2766,8 @@
         "time": "23:00",
         "arena": "Stadium of Light",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "SUN",
         "away_code": "CRY",
@@ -2464,7 +2808,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 16,
+            "possession_pct": 52.9
           },
           {
             "date": "2026-12-13",
@@ -2473,7 +2822,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 13,
+            "possession_pct": 43.3
           },
           {
             "date": "2026-12-06",
@@ -2482,7 +2836,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 5,
+            "possession_pct": 31.0
           },
           {
             "date": "2026-12-03",
@@ -2491,7 +2850,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 10,
+            "possession_pct": 30.7
           }
         ],
         "key_players": [
@@ -2566,7 +2930,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 7,
+            "possession_pct": 47.1
           },
           {
             "date": "2026-12-14",
@@ -2575,7 +2944,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 9,
+            "possession_pct": 36.0
           },
           {
             "date": "2026-12-06",
@@ -2584,7 +2958,12 @@
             "is_home": false,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 5,
+            "possession_pct": 32.3
           },
           {
             "date": "2026-12-03",
@@ -2593,7 +2972,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 9,
+            "possession_pct": 26.8
           }
         ],
         "key_players": [
@@ -2648,29 +3032,31 @@
             "home_code": "SUN",
             "away_code": "CRY",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 43.5,
-        "draw_prob": 25.3,
-        "away_win_prob": 31.2,
+        "home_win_prob": 40.3,
+        "draw_prob": 25.6,
+        "away_win_prob": 34.1,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "선덜랜드 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.62,
-        "predicted_away_goals": 1.33,
+        "predicted_home_goals": 1.53,
+        "predicted_away_goals": 1.39,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 2.95,
+        "predicted_total_goals": 2.92,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 55.8,
-        "btts_prob": 59.1,
-        "summary_headline": "선덜랜드 승 (43.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 55.1,
+        "btts_prob": 59.0,
+        "summary_headline": "선덜랜드 승 (40.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.62골 vs 팰리스 1.33골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.95골로 OVER 확률 55.8%, 양팀 모두 득점할 확률은 59.1%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.53골 vs 팰리스 1.39골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.92골로 OVER 확률 55.1%, 양팀 모두 득점할 확률은 59.0%입니다.",
           "핵심 선수 매치업: 선덜랜드 엔조 르 페(3골 1도움) vs 팰리스 장-필리프 마테타(5골 0도움)."
         ],
         "factors": [
@@ -2715,7 +3101,7 @@
       "actual_total_goals": 4,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 1.05
+      "total_goal_error": 1.08
     },
     {
       "game": {
@@ -2724,6 +3110,8 @@
         "time": "21:30",
         "arena": "Gtech Community Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "BRE",
         "away_code": "NEW",
@@ -2764,7 +3152,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 4,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 16,
+            "possession_pct": 42.9
           },
           {
             "date": "2026-12-13",
@@ -2773,7 +3166,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 47.5
           },
           {
             "date": "2026-12-06",
@@ -2782,7 +3180,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 14,
+            "possession_pct": 54.1
           },
           {
             "date": "2026-12-03",
@@ -2791,7 +3194,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 50.0
           }
         ],
         "key_players": [
@@ -2866,7 +3274,12 @@
             "is_home": false,
             "scored": 4,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 19,
+            "possession_pct": 57.1
           },
           {
             "date": "2026-12-13",
@@ -2875,7 +3288,12 @@
             "is_home": false,
             "scored": 3,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 12,
+            "possession_pct": 51.0
           },
           {
             "date": "2026-12-06",
@@ -2884,7 +3302,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 1,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 20,
+            "possession_pct": 69.0
           },
           {
             "date": "2026-12-03",
@@ -2893,7 +3316,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 12,
+            "possession_pct": 40.1
           }
         ],
         "key_players": [
@@ -2948,29 +3376,31 @@
             "home_code": "BRE",
             "away_code": "NEW",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 43.6,
-        "draw_prob": 27.6,
-        "away_win_prob": 28.8,
+        "home_win_prob": 40.3,
+        "draw_prob": 27.8,
+        "away_win_prob": 31.9,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "브렌트포드 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.42,
-        "predicted_away_goals": 1.11,
+        "predicted_home_goals": 1.36,
+        "predicted_away_goals": 1.18,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.53,
+        "predicted_total_goals": 2.54,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 54.4,
-        "btts_prob": 50.9,
-        "summary_headline": "브렌트포드 승 (43.6%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 54.2,
+        "btts_prob": 51.6,
+        "summary_headline": "브렌트포드 승 (40.3%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 브렌트포드 1.42골 vs 뉴캐슬 1.11골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.53골로 UNDER 확률 54.4%, 양팀 모두 득점할 확률은 50.9%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 브렌트포드 1.36골 vs 뉴캐슬 1.18골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.54골로 UNDER 확률 54.2%, 양팀 모두 득점할 확률은 51.6%입니다.",
           "핵심 선수 매치업: 브렌트포드 킨 루이스-포터(5골 1도움) vs 뉴캐슬 하비 반스(8골 3도움)."
         ],
         "factors": [
@@ -3015,7 +3445,7 @@
       "actual_total_goals": 5,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 2.47
+      "total_goal_error": 2.46
     },
     {
       "game": {
@@ -3024,6 +3454,8 @@
         "time": "05:00",
         "arena": "The MKM Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "HUL",
         "away_code": "TOT",
@@ -3064,7 +3496,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 6,
+            "possession_pct": 21.7
           },
           {
             "date": "2026-12-15",
@@ -3073,7 +3510,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 11,
+            "possession_pct": 20.4
           },
           {
             "date": "2026-12-06",
@@ -3082,7 +3524,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 6,
+            "possession_pct": 27.2
           },
           {
             "date": "2026-12-03",
@@ -3091,7 +3538,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 17,
+            "possession_pct": 37.2
           }
         ],
         "key_players": [
@@ -3166,7 +3618,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 18,
+            "possession_pct": 53.0
           },
           {
             "date": "2026-12-15",
@@ -3175,7 +3632,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 21,
+            "possession_pct": 79.6
           },
           {
             "date": "2026-12-07",
@@ -3184,7 +3646,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 38.9
           },
           {
             "date": "2026-12-04",
@@ -3193,7 +3660,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 12,
+            "possession_pct": 56.6
           }
         ],
         "key_players": [
@@ -3248,29 +3720,31 @@
             "home_code": "HUL",
             "away_code": "TOT",
             "home_score": 1,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 45.4,
-        "draw_prob": 30.9,
-        "away_win_prob": 23.7,
+        "home_win_prob": 41.9,
+        "draw_prob": 29.2,
+        "away_win_prob": 28.9,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "헐 시티 승",
-        "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.24,
-        "predicted_away_goals": 0.81,
+        "win_confidence": "LOW",
+        "predicted_home_goals": 1.29,
+        "predicted_away_goals": 1.02,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.05,
+        "predicted_total_goals": 2.32,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 67.0,
-        "btts_prob": 39.7,
-        "summary_headline": "헐 시티 승 (45.4%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 59.9,
+        "btts_prob": 46.7,
+        "summary_headline": "헐 시티 승 (41.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.24골 vs 토트넘 0.81골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.05골로 UNDER 확률 67.0%, 양팀 모두 득점할 확률은 39.7%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.29골 vs 토트넘 1.02골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.32골로 UNDER 확률 59.9%, 양팀 모두 득점할 확률은 46.7%입니다.",
           "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 토트넘 제임스 매디슨(4골 0도움)."
         ],
         "factors": [
@@ -3315,7 +3789,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 0.05
+      "total_goal_error": 0.32
     },
     {
       "game": {
@@ -3324,6 +3798,8 @@
         "time": "01:30",
         "arena": "Coventry Building Society Arena",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "COV",
         "away_code": "AVL",
@@ -3364,7 +3840,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 7,
+            "possession_pct": 28.8
           },
           {
             "date": "2026-12-14",
@@ -3373,7 +3854,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 6,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 0,
+            "total_shots": 14,
+            "possession_pct": 53.8
           },
           {
             "date": "2026-12-06",
@@ -3382,7 +3868,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 10,
+            "possession_pct": 43.5
           }
         ],
         "key_players": [
@@ -3457,7 +3948,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 8,
+            "possession_pct": 31.9
           },
           {
             "date": "2026-12-14",
@@ -3466,7 +3962,12 @@
             "is_home": false,
             "scored": 6,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 17,
+            "possession_pct": 46.2
           },
           {
             "date": "2026-12-06",
@@ -3475,7 +3976,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 22,
+            "possession_pct": 67.7
           },
           {
             "date": "2026-12-03",
@@ -3484,7 +3990,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 14,
+            "possession_pct": 56.4
           }
         ],
         "key_players": [
@@ -3539,29 +4050,31 @@
             "home_code": "COV",
             "away_code": "AVL",
             "home_score": 1,
-            "away_score": 2
+            "away_score": 2,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 25.4,
-        "draw_prob": 23.0,
-        "away_win_prob": 51.6,
+        "home_win_prob": 28.6,
+        "draw_prob": 24.0,
+        "away_win_prob": 47.4,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "빌라 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.31,
-        "predicted_away_goals": 1.95,
+        "predicted_home_goals": 1.35,
+        "predicted_away_goals": 1.8,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 3.26,
+        "predicted_total_goals": 3.15,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 62.3,
-        "btts_prob": 62.6,
-        "summary_headline": "빌라 승 (51.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
+        "total_prob": 60.0,
+        "btts_prob": 61.8,
+        "summary_headline": "빌라 승 (47.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.31골 vs 빌라 1.95골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.26골로 OVER 확률 62.3%, 양팀 모두 득점할 확률은 62.6%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.35골 vs 빌라 1.80골로 가장 유력한 스코어는 1 : 2입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.15골로 OVER 확률 60.0%, 양팀 모두 득점할 확률은 61.8%입니다.",
           "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 빌라 니콜라 잭슨(9골 1도움)."
         ],
         "factors": [
@@ -3606,7 +4119,7 @@
       "actual_total_goals": 6,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 2.74
+      "total_goal_error": 2.85
     },
     {
       "game": {
@@ -3615,6 +4128,8 @@
         "time": "04:00",
         "arena": "Selhurst Park",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "CRY",
         "away_code": "MUN",
@@ -3655,7 +4170,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 7,
+            "possession_pct": 47.1
           },
           {
             "date": "2026-12-14",
@@ -3664,7 +4184,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 9,
+            "possession_pct": 36.0
           },
           {
             "date": "2026-12-06",
@@ -3673,7 +4198,12 @@
             "is_home": false,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 5,
+            "possession_pct": 32.3
           },
           {
             "date": "2026-12-03",
@@ -3682,7 +4212,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 9,
+            "possession_pct": 26.8
           }
         ],
         "key_players": [
@@ -3757,7 +4292,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 16,
+            "possession_pct": 50.9
           },
           {
             "date": "2026-12-14",
@@ -3766,7 +4306,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 25,
+            "possession_pct": 64.0
           },
           {
             "date": "2026-12-06",
@@ -3775,7 +4320,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 24,
+            "possession_pct": 56.5
           },
           {
             "date": "2026-12-03",
@@ -3784,7 +4334,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 13,
+            "possession_pct": 59.9
           }
         ],
         "key_players": [
@@ -3839,29 +4394,31 @@
             "home_code": "CRY",
             "away_code": "MUN",
             "home_score": 2,
-            "away_score": 2
+            "away_score": 2,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 41.0,
-        "draw_prob": 23.0,
-        "away_win_prob": 36.0,
+        "home_win_prob": 38.9,
+        "draw_prob": 23.9,
+        "away_win_prob": 37.2,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "팰리스 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.83,
-        "predicted_away_goals": 1.7,
+        "predicted_home_goals": 1.68,
+        "predicted_away_goals": 1.64,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 3.53,
+        "predicted_total_goals": 3.32,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 67.6,
-        "btts_prob": 68.6,
-        "summary_headline": "팰리스 승 (41.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 63.6,
+        "btts_prob": 65.5,
+        "summary_headline": "팰리스 승 (38.9%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.83골 vs 맨유 1.70골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.53골로 OVER 확률 67.6%, 양팀 모두 득점할 확률은 68.6%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.68골 vs 맨유 1.64골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.32골로 OVER 확률 63.6%, 양팀 모두 득점할 확률은 65.5%입니다.",
           "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 맨유 브루노 페르난데스(7골 4도움)."
         ],
         "factors": [
@@ -3906,7 +4463,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 0.53
+      "total_goal_error": 0.32
     },
     {
       "game": {
@@ -3915,6 +4472,8 @@
         "time": "00:00",
         "arena": "Craven Cottage",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "FUL",
         "away_code": "BRE",
@@ -3955,7 +4514,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 5,
+            "possession_pct": 45.8
           },
           {
             "date": "2026-12-13",
@@ -3964,7 +4528,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 23,
+            "possession_pct": 52.5
           },
           {
             "date": "2026-12-06",
@@ -3973,7 +4542,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 15,
+            "possession_pct": 51.2
           },
           {
             "date": "2026-12-04",
@@ -3982,7 +4556,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 9,
+            "possession_pct": 43.4
           }
         ],
         "key_players": [
@@ -4057,7 +4636,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 4,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 16,
+            "possession_pct": 42.9
           },
           {
             "date": "2026-12-13",
@@ -4066,7 +4650,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 47.5
           },
           {
             "date": "2026-12-06",
@@ -4075,7 +4664,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 14,
+            "possession_pct": 54.1
           },
           {
             "date": "2026-12-03",
@@ -4084,7 +4678,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 50.0
           }
         ],
         "key_players": [
@@ -4139,29 +4738,31 @@
             "home_code": "FUL",
             "away_code": "BRE",
             "home_score": 1,
-            "away_score": 2
+            "away_score": 2,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 29.3,
-        "draw_prob": 28.9,
-        "away_win_prob": 41.8,
+        "home_win_prob": 31.7,
+        "draw_prob": 28.1,
+        "away_win_prob": 40.2,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "브렌트포드 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.05,
-        "predicted_away_goals": 1.31,
+        "predicted_home_goals": 1.16,
+        "predicted_away_goals": 1.34,
         "predicted_score_text": "0 : 1",
-        "predicted_total_goals": 2.36,
+        "predicted_total_goals": 2.5,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 58.8,
-        "btts_prob": 47.6,
-        "summary_headline": "브렌트포드 승 (41.8%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+        "total_prob": 55.1,
+        "btts_prob": 50.9,
+        "summary_headline": "브렌트포드 승 (40.2%) · 예상 스코어 0 : 1 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 풀럼 1.05골 vs 브렌트포드 1.31골로 가장 유력한 스코어는 0 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.36골로 UNDER 확률 58.8%, 양팀 모두 득점할 확률은 47.6%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 풀럼 1.16골 vs 브렌트포드 1.34골로 가장 유력한 스코어는 0 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.50골로 UNDER 확률 55.1%, 양팀 모두 득점할 확률은 50.9%입니다.",
           "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
         ],
         "factors": [
@@ -4206,7 +4807,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 0.36
+      "total_goal_error": 0.5
     },
     {
       "game": {
@@ -4215,6 +4816,8 @@
         "time": "23:00",
         "arena": "Emirates Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "ARS",
         "away_code": "BOU",
@@ -4255,7 +4858,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 2,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 11,
+            "possession_pct": 49.1
           },
           {
             "date": "2026-12-13",
@@ -4264,7 +4872,12 @@
             "is_home": true,
             "scored": 4,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 13,
+            "possession_pct": 53.9
           },
           {
             "date": "2026-12-07",
@@ -4273,7 +4886,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 10,
+            "possession_pct": 61.1
           },
           {
             "date": "2026-12-03",
@@ -4282,7 +4900,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 17,
+            "possession_pct": 50.0
           }
         ],
         "key_players": [
@@ -4357,7 +4980,12 @@
             "is_home": true,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 22,
+            "possession_pct": 71.2
           },
           {
             "date": "2026-12-13",
@@ -4366,7 +4994,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 4,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 18,
+            "possession_pct": 46.1
           },
           {
             "date": "2026-12-06",
@@ -4375,7 +5008,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 8,
+            "total_shots": 24,
+            "possession_pct": 72.8
           },
           {
             "date": "2026-12-03",
@@ -4384,7 +5022,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 13,
+            "possession_pct": 46.1
           }
         ],
         "key_players": [
@@ -4439,29 +5082,31 @@
             "home_code": "ARS",
             "away_code": "BOU",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 49.6,
-        "draw_prob": 28.4,
-        "away_win_prob": 22.0,
+        "home_win_prob": 45.7,
+        "draw_prob": 28.3,
+        "away_win_prob": 26.0,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "아스널 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.42,
-        "predicted_away_goals": 0.85,
+        "predicted_home_goals": 1.4,
+        "predicted_away_goals": 0.98,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.27,
+        "predicted_total_goals": 2.38,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 61.3,
-        "btts_prob": 43.5,
-        "summary_headline": "아스널 승 (49.6%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 58.3,
+        "btts_prob": 47.2,
+        "summary_headline": "아스널 승 (45.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 아스널 1.42골 vs 본머스 0.85골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.27골로 UNDER 확률 61.3%, 양팀 모두 득점할 확률은 43.5%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 아스널 1.40골 vs 본머스 0.98골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.38골로 UNDER 확률 58.3%, 양팀 모두 득점할 확률은 47.2%입니다.",
           "핵심 선수 매치업: 아스널 카이 하베르츠(6골 1도움) vs 본머스 에바니우송(6골 5도움)."
         ],
         "factors": [
@@ -4506,7 +5151,7 @@
       "actual_total_goals": 5,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 2.73
+      "total_goal_error": 2.62
     },
     {
       "game": {
@@ -4515,6 +5160,8 @@
         "time": "23:00",
         "arena": "American Express Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "BHA",
         "away_code": "EVE",
@@ -4555,7 +5202,12 @@
             "is_home": true,
             "scored": 4,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 9,
+            "total_shots": 26,
+            "possession_pct": 66.2
           },
           {
             "date": "2026-12-13",
@@ -4564,7 +5216,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 18,
+            "possession_pct": 45.7
           },
           {
             "date": "2026-12-06",
@@ -4573,7 +5230,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 16,
+            "possession_pct": 63.7
           },
           {
             "date": "2026-12-03",
@@ -4582,7 +5244,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 15,
+            "possession_pct": 53.9
           }
         ],
         "key_players": [
@@ -4657,7 +5324,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 8,
+            "possession_pct": 53.0
           },
           {
             "date": "2026-12-13",
@@ -4666,7 +5338,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 13,
+            "possession_pct": 54.3
           },
           {
             "date": "2026-12-06",
@@ -4675,7 +5352,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 20,
+            "possession_pct": 48.8
           },
           {
             "date": "2026-12-03",
@@ -4684,7 +5366,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 14,
+            "possession_pct": 43.6
           }
         ],
         "key_players": [
@@ -4739,29 +5426,31 @@
             "home_code": "BHA",
             "away_code": "EVE",
             "home_score": 2,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 55.9,
-        "draw_prob": 26.7,
-        "away_win_prob": 17.4,
+        "home_win_prob": 48.7,
+        "draw_prob": 27.6,
+        "away_win_prob": 23.7,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "브라이튼 승",
-        "win_confidence": "HIGH",
-        "predicted_home_goals": 1.56,
-        "predicted_away_goals": 0.74,
+        "win_confidence": "MEDIUM",
+        "predicted_home_goals": 1.47,
+        "predicted_away_goals": 0.94,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.3,
+        "predicted_total_goals": 2.41,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 60.2,
-        "btts_prob": 41.6,
-        "summary_headline": "브라이튼 승 (55.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 57.4,
+        "btts_prob": 47.1,
+        "summary_headline": "브라이튼 승 (48.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.56골 vs 에버튼 0.74골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.30골로 UNDER 확률 60.2%, 양팀 모두 득점할 확률은 41.6%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.47골 vs 에버튼 0.94골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.41골로 UNDER 확률 57.4%, 양팀 모두 득점할 확률은 47.1%입니다.",
           "핵심 선수 매치업: 브라이튼 파스칼 그로스(6골 4도움) vs 에버튼 티에르노 바리(7골 2도움)."
         ],
         "factors": [
@@ -4806,7 +5495,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 0.7
+      "total_goal_error": 0.59
     },
     {
       "game": {
@@ -4815,6 +5504,8 @@
         "time": "00:00",
         "arena": "Portman Road",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "IPS",
         "away_code": "NEW",
@@ -4855,7 +5546,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 4,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 6,
+            "possession_pct": 33.8
           },
           {
             "date": "2026-12-13",
@@ -4864,7 +5560,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 13,
+            "possession_pct": 49.0
           },
           {
             "date": "2026-12-06",
@@ -4873,7 +5574,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 6,
+            "possession_pct": 42.2
           }
         ],
         "key_players": [
@@ -4948,7 +5654,12 @@
             "is_home": false,
             "scored": 4,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 19,
+            "possession_pct": 57.1
           },
           {
             "date": "2026-12-13",
@@ -4957,7 +5668,12 @@
             "is_home": false,
             "scored": 3,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 12,
+            "possession_pct": 51.0
           },
           {
             "date": "2026-12-06",
@@ -4966,7 +5682,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 1,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 20,
+            "possession_pct": 69.0
           },
           {
             "date": "2026-12-03",
@@ -4975,7 +5696,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 12,
+            "possession_pct": 40.1
           }
         ],
         "key_players": [
@@ -5030,29 +5756,31 @@
             "home_code": "IPS",
             "away_code": "NEW",
             "home_score": 1,
-            "away_score": 2
+            "away_score": 2,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 27.8,
-        "draw_prob": 26.4,
-        "away_win_prob": 45.8,
+        "home_win_prob": 30.3,
+        "draw_prob": 26.7,
+        "away_win_prob": 43.0,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "뉴캐슬 승",
-        "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.14,
-        "predicted_away_goals": 1.54,
+        "win_confidence": "LOW",
+        "predicted_home_goals": 1.21,
+        "predicted_away_goals": 1.49,
         "predicted_score_text": "0 : 1",
-        "predicted_total_goals": 2.69,
+        "predicted_total_goals": 2.7,
         "total_line": 2.5,
         "total_pick": "UNDER",
         "total_prob": 50.5,
-        "btts_prob": 53.7,
-        "summary_headline": "뉴캐슬 승 (45.8%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+        "btts_prob": 54.5,
+        "summary_headline": "뉴캐슬 승 (43.0%) · 예상 스코어 0 : 1 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.14골 vs 뉴캐슬 1.54골로 가장 유력한 스코어는 0 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.69골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 53.7%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.21골 vs 뉴캐슬 1.49골로 가장 유력한 스코어는 0 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.70골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 54.5%입니다.",
           "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 뉴캐슬 하비 반스(8골 3도움)."
         ],
         "factors": [
@@ -5097,7 +5825,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 0.31
+      "total_goal_error": 0.3
     },
     {
       "game": {
@@ -5106,6 +5834,8 @@
         "time": "00:00",
         "arena": "Anfield",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "LIV",
         "away_code": "LEE",
@@ -5146,7 +5876,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 21,
+            "possession_pct": 47.0
           },
           {
             "date": "2026-12-13",
@@ -5155,7 +5890,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 18,
+            "possession_pct": 51.4
           },
           {
             "date": "2026-12-05",
@@ -5164,7 +5904,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 3,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 9,
+            "possession_pct": 46.1
           },
           {
             "date": "2026-12-03",
@@ -5173,7 +5918,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 27,
+            "possession_pct": 69.3
           }
         ],
         "key_players": [
@@ -5248,7 +5998,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 15,
+            "possession_pct": 54.2
           },
           {
             "date": "2026-12-13",
@@ -5257,7 +6012,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 12,
+            "possession_pct": 48.6
           },
           {
             "date": "2026-12-06",
@@ -5266,7 +6026,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 10,
+            "possession_pct": 57.8
           },
           {
             "date": "2026-12-03",
@@ -5275,7 +6040,12 @@
             "is_home": false,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 1,
+            "total_shots": 9,
+            "possession_pct": 48.7
           }
         ],
         "key_players": [
@@ -5330,29 +6100,31 @@
             "home_code": "LIV",
             "away_code": "LEE",
             "home_score": 1,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 36.2,
-        "draw_prob": 29.9,
-        "away_win_prob": 33.9,
-        "predicted_outcome": "HOME",
-        "predicted_outcome_label": "리버풀 승",
+        "home_win_prob": 35.9,
+        "draw_prob": 28.1,
+        "away_win_prob": 36.0,
+        "predicted_outcome": "AWAY",
+        "predicted_outcome_label": "리즈 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.16,
-        "predicted_away_goals": 1.11,
-        "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.27,
+        "predicted_home_goals": 1.26,
+        "predicted_away_goals": 1.26,
+        "predicted_score_text": "0 : 1",
+        "predicted_total_goals": 2.52,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 61.1,
-        "btts_prob": 46.2,
-        "summary_headline": "리버풀 승 (36.2%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 54.6,
+        "btts_prob": 51.5,
+        "summary_headline": "리즈 승 (36.0%) · 예상 스코어 0 : 1 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.16골 vs 리즈 1.11골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.27골로 UNDER 확률 61.1%, 양팀 모두 득점할 확률은 46.2%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.26골 vs 리즈 1.26골로 가장 유력한 스코어는 0 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.52골로 UNDER 확률 54.6%, 양팀 모두 득점할 확률은 51.5%입니다.",
           "핵심 선수 매치업: 리버풀 알렉산데르 이사크(7골 0도움) vs 리즈 도미닉 칼버트-르윈(9골 2도움)."
         ],
         "factors": [
@@ -5397,7 +6169,7 @@
       "actual_total_goals": 0,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 2.27
+      "total_goal_error": 2.52
     },
     {
       "game": {
@@ -5406,6 +6178,8 @@
         "time": "02:30",
         "arena": "Etihad Stadium",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "MCI",
         "away_code": "CHE",
@@ -5446,7 +6220,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 25,
+            "possession_pct": 78.3
           },
           {
             "date": "2026-12-13",
@@ -5455,7 +6234,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 6,
+            "total_shots": 15,
+            "possession_pct": 67.9
           },
           {
             "date": "2026-12-06",
@@ -5464,7 +6248,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 7,
+            "total_shots": 17,
+            "possession_pct": 45.9
           },
           {
             "date": "2026-12-03",
@@ -5473,7 +6262,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 11,
+            "possession_pct": 51.3
           }
         ],
         "key_players": [
@@ -5548,7 +6342,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 19,
+            "possession_pct": 68.1
           },
           {
             "date": "2026-12-13",
@@ -5557,7 +6356,12 @@
             "is_home": false,
             "scored": 3,
             "conceded": 3,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 7,
+            "possession_pct": 32.1
           },
           {
             "date": "2026-12-05",
@@ -5566,7 +6370,12 @@
             "is_home": true,
             "scored": 3,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 23,
+            "possession_pct": 53.9
           },
           {
             "date": "2026-12-03",
@@ -5575,7 +6384,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 10,
+            "total_shots": 24,
+            "possession_pct": 73.2
           }
         ],
         "key_players": [
@@ -5630,29 +6444,31 @@
             "home_code": "MCI",
             "away_code": "CHE",
             "home_score": 2,
-            "away_score": 2
+            "away_score": 2,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 45.6,
-        "draw_prob": 24.1,
-        "away_win_prob": 30.3,
+        "home_win_prob": 40.9,
+        "draw_prob": 25.2,
+        "away_win_prob": 33.9,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "맨시티 승",
-        "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.77,
-        "predicted_away_goals": 1.4,
+        "win_confidence": "LOW",
+        "predicted_home_goals": 1.59,
+        "predicted_away_goals": 1.42,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 3.17,
+        "predicted_total_goals": 3.01,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 60.6,
-        "btts_prob": 62.6,
-        "summary_headline": "맨시티 승 (45.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 57.1,
+        "btts_prob": 60.5,
+        "summary_headline": "맨시티 승 (40.9%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.77골 vs 첼시 1.40골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.17골로 OVER 확률 60.6%, 양팀 모두 득점할 확률은 62.6%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.59골 vs 첼시 1.42골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.01골로 OVER 확률 57.1%, 양팀 모두 득점할 확률은 60.5%입니다.",
           "핵심 선수 매치업: 맨시티 엘링 홀란드(15골 0도움) vs 첼시 모건 로저스(6골 2도움)."
         ],
         "factors": [
@@ -5697,7 +6513,7 @@
       "actual_total_goals": 6,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 2.83
+      "total_goal_error": 2.99
     },
     {
       "game": {
@@ -5706,6 +6522,8 @@
         "time": "23:00",
         "arena": "Stadium of Light",
         "season": "2026-2027",
+        "season_id": "2026-27",
+        "stage": "REGULAR",
         "status": "FINISHED",
         "home_code": "SUN",
         "away_code": "NFO",
@@ -5746,7 +6564,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 16,
+            "possession_pct": 52.9
           },
           {
             "date": "2026-12-13",
@@ -5755,7 +6578,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 13,
+            "possession_pct": 43.3
           },
           {
             "date": "2026-12-06",
@@ -5764,7 +6592,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 0,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 3,
+            "total_shots": 5,
+            "possession_pct": 31.0
           },
           {
             "date": "2026-12-03",
@@ -5773,7 +6606,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 2,
-            "result": "L"
+            "result": "L",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 10,
+            "possession_pct": 30.7
           }
         ],
         "key_players": [
@@ -5848,7 +6686,12 @@
             "is_home": true,
             "scored": 2,
             "conceded": 1,
-            "result": "W"
+            "result": "W",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 18,
+            "possession_pct": 47.0
           },
           {
             "date": "2026-12-13",
@@ -5857,7 +6700,12 @@
             "is_home": false,
             "scored": 2,
             "conceded": 2,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 5,
+            "total_shots": 13,
+            "possession_pct": 56.7
           },
           {
             "date": "2026-12-06",
@@ -5866,7 +6714,12 @@
             "is_home": true,
             "scored": 0,
             "conceded": 0,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 2,
+            "total_shots": 14,
+            "possession_pct": 36.3
           },
           {
             "date": "2026-12-03",
@@ -5875,7 +6728,12 @@
             "is_home": false,
             "scored": 1,
             "conceded": 1,
-            "result": "D"
+            "result": "D",
+            "season_id": "2026-27",
+            "stage": "REGULAR",
+            "shots_on_target": 4,
+            "total_shots": 12,
+            "possession_pct": 62.8
           }
         ],
         "key_players": [
@@ -5930,29 +6788,31 @@
             "home_code": "SUN",
             "away_code": "NFO",
             "home_score": 1,
-            "away_score": 1
+            "away_score": 1,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 33.5,
-        "draw_prob": 32.3,
-        "away_win_prob": 34.2,
+        "home_win_prob": 34.7,
+        "draw_prob": 30.3,
+        "away_win_prob": 35.0,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "노팅엄 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 0.99,
-        "predicted_away_goals": 1.01,
+        "predicted_home_goals": 1.11,
+        "predicted_away_goals": 1.11,
         "predicted_score_text": "0 : 1",
-        "predicted_total_goals": 2.0,
+        "predicted_total_goals": 2.22,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 68.3,
-        "btts_prob": 40.2,
-        "summary_headline": "노팅엄 승 (34.2%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+        "total_prob": 62.5,
+        "btts_prob": 45.1,
+        "summary_headline": "노팅엄 승 (35.0%) · 예상 스코어 0 : 1 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 0.99골 vs 노팅엄 1.01골로 가장 유력한 스코어는 0 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.00골로 UNDER 확률 68.3%, 양팀 모두 득점할 확률은 40.2%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.11골 vs 노팅엄 1.11골로 가장 유력한 스코어는 0 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.22골로 UNDER 확률 62.5%, 양팀 모두 득점할 확률은 45.1%입니다.",
           "핵심 선수 매치업: 선덜랜드 엔조 르 페(3골 1도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
         ],
         "factors": [
@@ -5997,7 +6857,7 @@
       "actual_total_goals": 4,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 2.0
+      "total_goal_error": 1.78
     }
   ]
 }
