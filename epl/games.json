@@ -82,20 +82,6 @@
           "shots_on_target": 7,
           "total_shots": 22,
           "possession_pct": 67.7
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "EVE",
-          "opponent_name": "에버튼",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 14,
-          "possession_pct": 56.4
         }
       ],
       "key_players": [
@@ -204,20 +190,6 @@
           "shots_on_target": 3,
           "total_shots": 10,
           "possession_pct": 57.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "MCI",
-          "opponent_name": "맨시티",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 1,
-          "total_shots": 9,
-          "possession_pct": 48.7
         }
       ],
       "key_players": [
@@ -279,24 +251,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 46.6,
+      "home_win_prob": 45.0,
       "draw_prob": 25.3,
-      "away_win_prob": 28.1,
+      "away_win_prob": 29.7,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "빌라 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.65,
-      "predicted_away_goals": 1.22,
+      "predicted_home_goals": 1.64,
+      "predicted_away_goals": 1.28,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.88,
+      "predicted_total_goals": 2.92,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 54.0,
-      "btts_prob": 57.2,
-      "summary_headline": "빌라 승 (46.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 55.1,
+      "btts_prob": 58.4,
+      "summary_headline": "빌라 승 (45.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 빌라 1.65골 vs 리즈 1.22골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.88골로 OVER 확률 54.0%, 양팀 모두 득점할 확률은 57.2%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 빌라 1.64골 vs 리즈 1.28골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.92골로 OVER 확률 55.1%, 양팀 모두 득점할 확률은 58.4%입니다.",
         "핵심 선수 매치업: 빌라 니콜라 잭슨(9골 1도움) vs 리즈 도미닉 칼버트-르윈(9골 2도움)."
       ],
       "factors": [
@@ -309,10 +281,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 83.3,
-          "away_score": 65.8,
+          "home_score": 79.4,
+          "away_score": 79.4,
           "weight": 0.25,
-          "summary": "빌라 최근 3.2득/1.0실 vs 리즈 1.2득/0.8실"
+          "summary": "빌라 최근 3.7득/1.0실 vs 리즈 1.7득/0.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -548,20 +520,6 @@
           "shots_on_target": 8,
           "total_shots": 24,
           "possession_pct": 72.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BHA",
-          "opponent_name": "브라이튼",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 0,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 46.1
         }
       ],
       "key_players": [
@@ -623,24 +581,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 39.6,
-      "draw_prob": 28.7,
-      "away_win_prob": 31.7,
+      "home_win_prob": 41.0,
+      "draw_prob": 27.9,
+      "away_win_prob": 31.1,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "토트넘 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.29,
-      "predicted_away_goals": 1.12,
+      "predicted_home_goals": 1.37,
+      "predicted_away_goals": 1.15,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.41,
+      "predicted_total_goals": 2.52,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 57.4,
-      "btts_prob": 49.1,
-      "summary_headline": "토트넘 승 (39.6%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 54.7,
+      "btts_prob": 51.1,
+      "summary_headline": "토트넘 승 (41.0%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 토트넘 1.29골 vs 본머스 1.12골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.41골로 UNDER 확률 57.4%, 양팀 모두 득점할 확률은 49.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 토트넘 1.37골 vs 본머스 1.15골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.52골로 UNDER 확률 54.7%, 양팀 모두 득점할 확률은 51.1%입니다.",
         "핵심 선수 매치업: 토트넘 제임스 매디슨(4골 0도움) vs 본머스 에바니우송(6골 5도움)."
       ],
       "factors": [
@@ -654,9 +612,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 36.7,
-          "away_score": 36.7,
+          "away_score": 32.8,
           "weight": 0.25,
-          "summary": "토트넘 최근 0.8득/1.5실 vs 본머스 0.5득/1.8실"
+          "summary": "토트넘 최근 0.8득/1.5실 vs 본머스 0.7득/2.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -892,20 +850,6 @@
           "shots_on_target": 1,
           "total_shots": 16,
           "possession_pct": 63.7
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 0,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 15,
-          "possession_pct": 53.9
         }
       ],
       "key_players": [
@@ -967,24 +911,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 21.5,
-      "draw_prob": 27.1,
-      "away_win_prob": 51.4,
+      "home_win_prob": 21.1,
+      "draw_prob": 26.2,
+      "away_win_prob": 52.7,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브라이튼 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 0.89,
-      "predicted_away_goals": 1.53,
+      "predicted_home_goals": 0.91,
+      "predicted_away_goals": 1.6,
       "predicted_score_text": "0 : 1",
-      "predicted_total_goals": 2.42,
+      "predicted_total_goals": 2.51,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 57.3,
-      "btts_prob": 46.3,
-      "summary_headline": "브라이튼 승 (51.4%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+      "total_prob": 54.8,
+      "btts_prob": 47.9,
+      "summary_headline": "브라이튼 승 (52.7%) · 예상 스코어 0 : 1 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.89골 vs 브라이튼 1.53골로 가장 유력한 스코어는 0 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.42골로 UNDER 확률 57.3%, 양팀 모두 득점할 확률은 46.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.91골 vs 브라이튼 1.60골로 가장 유력한 스코어는 0 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.51골로 UNDER 확률 54.8%, 양팀 모두 득점할 확률은 47.9%입니다.",
         "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 브라이튼 파스칼 그로스(6골 4도움)."
       ],
       "factors": [
@@ -998,9 +942,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 36.7,
-          "away_score": 71.7,
+          "away_score": 79.4,
           "weight": 0.25,
-          "summary": "풀럼 최근 0.8득/2.0실 vs 브라이튼 1.5득/0.2실"
+          "summary": "풀럼 최근 0.8득/2.0실 vs 브라이튼 2.0득/0.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -1222,20 +1166,6 @@
           "shots_on_target": 4,
           "total_shots": 14,
           "possession_pct": 54.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 50.0
         }
       ],
       "key_players": [
@@ -1297,24 +1227,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 25.5,
-      "draw_prob": 25.2,
+      "home_win_prob": 25.7,
+      "draw_prob": 25.0,
       "away_win_prob": 49.3,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브렌트포드 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.14,
-      "predicted_away_goals": 1.68,
+      "predicted_home_goals": 1.16,
+      "predicted_away_goals": 1.7,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.82,
+      "predicted_total_goals": 2.86,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 52.8,
-      "btts_prob": 55.5,
+      "total_prob": 53.7,
+      "btts_prob": 56.3,
       "summary_headline": "브렌트포드 승 (49.3%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.14골 vs 브렌트포드 1.68골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.82골로 OVER 확률 52.8%, 양팀 모두 득점할 확률은 55.5%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.16골 vs 브렌트포드 1.70골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.86골로 OVER 확률 53.7%, 양팀 모두 득점할 확률은 56.3%입니다.",
         "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
       ],
       "factors": [
@@ -1328,9 +1258,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 25.0,
-          "away_score": 54.2,
+          "away_score": 56.1,
           "weight": 0.25,
-          "summary": "입스위치 최근 0.3득/3.0실 vs 브렌트포드 1.2득/1.5실"
+          "summary": "입스위치 최근 0.3득/3.0실 vs 브렌트포드 1.3득/1.7실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -1444,20 +1374,6 @@
           "shots_on_target": 6,
           "total_shots": 20,
           "possession_pct": 48.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "AVL",
-          "opponent_name": "빌라",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 14,
-          "possession_pct": 43.6
         }
       ],
       "key_players": [
@@ -1566,20 +1482,6 @@
           "shots_on_target": 3,
           "total_shots": 5,
           "possession_pct": 31.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "LIV",
-          "opponent_name": "리버풀",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 2,
-          "total_shots": 10,
-          "possession_pct": 30.7
         }
       ],
       "key_players": [
@@ -1641,13 +1543,13 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 38.9,
+      "home_win_prob": 38.8,
       "draw_prob": 27.0,
-      "away_win_prob": 34.1,
+      "away_win_prob": 34.2,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "에버튼 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.4,
+      "predicted_home_goals": 1.39,
       "predicted_away_goals": 1.29,
       "predicted_score_text": "1 : 0",
       "predicted_total_goals": 2.69,
@@ -1655,9 +1557,9 @@
       "total_pick": "UNDER",
       "total_prob": 50.5,
       "btts_prob": 54.7,
-      "summary_headline": "에버튼 승 (38.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "summary_headline": "에버튼 승 (38.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.40골 vs 선덜랜드 1.29골로 가장 유력한 스코어는 1 : 0입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.39골 vs 선덜랜드 1.29골로 가장 유력한 스코어는 1 : 0입니다.",
         "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.69골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 54.7%입니다.",
         "핵심 선수 매치업: 에버튼 티에르노 바리(7골 2도움) vs 선덜랜드 엔조 르 페(3골 1도움)."
       ],
@@ -1671,10 +1573,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 30.8,
-          "away_score": 54.2,
+          "home_score": 32.8,
+          "away_score": 63.9,
           "weight": 0.25,
-          "summary": "에버튼 최근 1.2득/2.0실 vs 선덜랜드 1.5득/1.5실"
+          "summary": "에버튼 최근 1.3득/2.0실 vs 선덜랜드 1.7득/1.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -1788,20 +1690,6 @@
           "shots_on_target": 4,
           "total_shots": 6,
           "possession_pct": 27.2
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "NFO",
-          "opponent_name": "노팅엄",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 17,
-          "possession_pct": 37.2
         }
       ],
       "key_players": [
@@ -1910,20 +1798,6 @@
           "shots_on_target": 2,
           "total_shots": 9,
           "possession_pct": 46.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 7,
-          "total_shots": 27,
-          "possession_pct": 69.3
         }
       ],
       "key_players": [
@@ -1985,24 +1859,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 42.0,
-      "draw_prob": 28.4,
-      "away_win_prob": 29.6,
+      "home_win_prob": 43.9,
+      "draw_prob": 28.2,
+      "away_win_prob": 27.9,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "헐 시티 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.35,
-      "predicted_away_goals": 1.08,
+      "predicted_home_goals": 1.39,
+      "predicted_away_goals": 1.05,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.43,
+      "predicted_total_goals": 2.44,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 57.0,
-      "btts_prob": 49.1,
-      "summary_headline": "헐 시티 승 (42.0%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 56.7,
+      "btts_prob": 49.0,
+      "summary_headline": "헐 시티 승 (43.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.35골 vs 리버풀 1.08골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.43골로 UNDER 확률 57.0%, 양팀 모두 득점할 확률은 49.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.39골 vs 리버풀 1.05골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.44골로 UNDER 확률 56.7%, 양팀 모두 득점할 확률은 49.0%입니다.",
         "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 리버풀 알렉산데르 이사크(7골 0도움)."
       ],
       "factors": [
@@ -2015,10 +1889,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 65.8,
-          "away_score": 65.8,
+          "home_score": 71.7,
+          "away_score": 56.1,
           "weight": 0.25,
-          "summary": "헐 시티 최근 1.5득/0.8실 vs 리버풀 1.0득/1.2실"
+          "summary": "헐 시티 최근 1.7득/0.7실 vs 리버풀 0.7득/1.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -2132,20 +2006,6 @@
           "shots_on_target": 4,
           "total_shots": 20,
           "possession_pct": 69.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "MUN",
-          "opponent_name": "맨유",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 5,
-          "total_shots": 12,
-          "possession_pct": 40.1
         }
       ],
       "key_players": [
@@ -2254,20 +2114,6 @@
           "shots_on_target": 7,
           "total_shots": 17,
           "possession_pct": 45.9
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "LEE",
-          "opponent_name": "리즈",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 11,
-          "possession_pct": 51.3
         }
       ],
       "key_players": [
@@ -2329,24 +2175,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 39.5,
-      "draw_prob": 25.3,
-      "away_win_prob": 35.2,
+      "home_win_prob": 41.3,
+      "draw_prob": 25.0,
+      "away_win_prob": 33.7,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "뉴캐슬 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.54,
-      "predicted_away_goals": 1.45,
+      "predicted_home_goals": 1.62,
+      "predicted_away_goals": 1.44,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.99,
+      "predicted_total_goals": 3.05,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 56.6,
-      "btts_prob": 60.2,
-      "summary_headline": "뉴캐슬 승 (39.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 58.0,
+      "btts_prob": 61.2,
+      "summary_headline": "뉴캐슬 승 (41.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.54골 vs 맨시티 1.45골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.99골로 OVER 확률 56.6%, 양팀 모두 득점할 확률은 60.2%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.62골 vs 맨시티 1.44골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.05골로 OVER 확률 58.0%, 양팀 모두 득점할 확률은 61.2%입니다.",
         "핵심 선수 매치업: 뉴캐슬 하비 반스(8골 3도움) vs 맨시티 엘링 홀란드(15골 0도움)."
       ],
       "factors": [
@@ -2359,10 +2205,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 77.5,
-          "away_score": 71.7,
+          "home_score": 71.7,
+          "away_score": 63.9,
           "weight": 0.25,
-          "summary": "뉴캐슬 최근 2.2득/0.8실 vs 맨시티 2.0득/1.2실"
+          "summary": "뉴캐슬 최근 2.3득/0.7실 vs 맨시티 2.0득/1.7실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -2584,20 +2430,6 @@
           "shots_on_target": 10,
           "total_shots": 23,
           "possession_pct": 53.9
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "CRY",
-          "opponent_name": "팰리스",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 10,
-          "total_shots": 24,
-          "possession_pct": 73.2
         }
       ],
       "key_players": [
@@ -2659,24 +2491,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 26.0,
+      "home_win_prob": 26.5,
       "draw_prob": 23.1,
-      "away_win_prob": 50.9,
+      "away_win_prob": 50.4,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "첼시 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.32,
+      "predicted_home_goals": 1.34,
       "predicted_away_goals": 1.92,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 3.24,
+      "predicted_total_goals": 3.26,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 62.0,
-      "btts_prob": 62.6,
-      "summary_headline": "첼시 승 (50.9%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 62.5,
+      "btts_prob": 63.1,
+      "summary_headline": "첼시 승 (50.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.32골 vs 첼시 1.92골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.24골로 OVER 확률 62.0%, 양팀 모두 득점할 확률은 62.6%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.34골 vs 첼시 1.92골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.26골로 OVER 확률 62.5%, 양팀 모두 득점할 확률은 63.1%입니다.",
         "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 첼시 모건 로저스(6골 2도움)."
       ],
       "factors": [
@@ -2690,9 +2522,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 32.8,
-          "away_score": 65.8,
+          "away_score": 56.1,
           "weight": 0.25,
-          "summary": "코벤트리 최근 0.7득/3.3실 vs 첼시 2.0득/1.5실"
+          "summary": "코벤트리 최근 0.7득/3.3실 vs 첼시 2.0득/1.7실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -2806,20 +2638,6 @@
           "shots_on_target": 10,
           "total_shots": 24,
           "possession_pct": 56.5
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "NEW",
-          "opponent_name": "뉴캐슬",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 13,
-          "possession_pct": 59.9
         }
       ],
       "key_players": [
@@ -2928,20 +2746,6 @@
           "shots_on_target": 2,
           "total_shots": 14,
           "possession_pct": 36.3
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "HUL",
-          "opponent_name": "헐 시티",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 12,
-          "possession_pct": 62.8
         }
       ],
       "key_players": [
@@ -3003,24 +2807,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 35.4,
-      "draw_prob": 26.2,
-      "away_win_prob": 38.4,
+      "home_win_prob": 36.4,
+      "draw_prob": 25.9,
+      "away_win_prob": 37.7,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "노팅엄 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.38,
+      "predicted_home_goals": 1.43,
       "predicted_away_goals": 1.45,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.83,
+      "predicted_total_goals": 2.88,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 53.1,
-      "btts_prob": 57.5,
-      "summary_headline": "노팅엄 승 (38.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 54.1,
+      "btts_prob": 58.3,
+      "summary_headline": "노팅엄 승 (37.7%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 맨유 1.38골 vs 노팅엄 1.45골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.83골로 OVER 확률 53.1%, 양팀 모두 득점할 확률은 57.5%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 맨유 1.43골 vs 노팅엄 1.45골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.88골로 OVER 확률 54.1%, 양팀 모두 득점할 확률은 58.3%입니다.",
         "핵심 선수 매치업: 맨유 브루노 페르난데스(7골 4도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
       ],
       "factors": [
@@ -3033,10 +2837,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 42.5,
-          "away_score": 60.0,
+          "home_score": 48.3,
+          "away_score": 63.9,
           "weight": 0.25,
-          "summary": "맨유 최근 1.8득/2.0실 vs 노팅엄 1.2득/1.0실"
+          "summary": "맨유 최근 2.0득/2.0실 vs 노팅엄 1.3득/1.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -3150,20 +2954,6 @@
           "shots_on_target": 4,
           "total_shots": 5,
           "possession_pct": 32.3
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "CHE",
-          "opponent_name": "첼시",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 2,
-          "total_shots": 9,
-          "possession_pct": 26.8
         }
       ],
       "key_players": [
@@ -3272,20 +3062,6 @@
           "shots_on_target": 4,
           "total_shots": 10,
           "possession_pct": 61.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BRE",
-          "opponent_name": "브렌트포드",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 17,
-          "possession_pct": 50.0
         }
       ],
       "key_players": [
@@ -3347,24 +3123,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 31.2,
-      "draw_prob": 24.4,
-      "away_win_prob": 44.4,
+      "home_win_prob": 32.0,
+      "draw_prob": 24.0,
+      "away_win_prob": 44.0,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "아스널 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.41,
-      "predicted_away_goals": 1.73,
+      "predicted_home_goals": 1.47,
+      "predicted_away_goals": 1.76,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 3.14,
+      "predicted_total_goals": 3.23,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 59.8,
-      "btts_prob": 62.2,
-      "summary_headline": "아스널 승 (44.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 61.7,
+      "btts_prob": 63.7,
+      "summary_headline": "아스널 승 (44.0%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.41골 vs 아스널 1.73골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.14골로 OVER 확률 59.8%, 양팀 모두 득점할 확률은 62.2%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.47골 vs 아스널 1.76골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.23골로 OVER 확률 61.7%, 양팀 모두 득점할 확률은 63.7%입니다.",
         "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 아스널 카이 하베르츠(6골 1도움)."
       ],
       "factors": [
@@ -3377,10 +3153,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 54.2,
-          "away_score": 71.7,
+          "home_score": 63.9,
+          "away_score": 79.4,
           "weight": 0.25,
-          "summary": "팰리스 최근 2.0득/2.0실 vs 아스널 2.2득/1.2실"
+          "summary": "팰리스 최근 2.3득/2.0실 vs 아스널 2.7득/1.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -3616,20 +3392,6 @@
           "shots_on_target": 1,
           "total_shots": 16,
           "possession_pct": 63.7
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 0,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 15,
-          "possession_pct": 53.9
         }
       ],
       "key_players": [
@@ -3691,24 +3453,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 24.2,
-      "draw_prob": 28.6,
-      "away_win_prob": 47.2,
+      "home_win_prob": 23.8,
+      "draw_prob": 27.8,
+      "away_win_prob": 48.4,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브라이튼 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 0.91,
-      "predicted_away_goals": 1.39,
+      "predicted_home_goals": 0.94,
+      "predicted_away_goals": 1.46,
       "predicted_score_text": "0 : 1",
-      "predicted_total_goals": 2.31,
+      "predicted_total_goals": 2.4,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 60.2,
-      "btts_prob": 45.2,
-      "summary_headline": "브라이튼 승 (47.2%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+      "total_prob": 57.9,
+      "btts_prob": 46.8,
+      "summary_headline": "브라이튼 승 (48.4%) · 예상 스코어 0 : 1 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 토트넘 0.91골 vs 브라이튼 1.39골로 가장 유력한 스코어는 0 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.31골로 UNDER 확률 60.2%, 양팀 모두 득점할 확률은 45.2%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 토트넘 0.94골 vs 브라이튼 1.46골로 가장 유력한 스코어는 0 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.40골로 UNDER 확률 57.9%, 양팀 모두 득점할 확률은 46.8%입니다.",
         "핵심 선수 매치업: 토트넘 제임스 매디슨(4골 0도움) vs 브라이튼 파스칼 그로스(6골 4도움)."
       ],
       "factors": [
@@ -3722,9 +3484,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 36.7,
-          "away_score": 71.7,
+          "away_score": 79.4,
           "weight": 0.25,
-          "summary": "토트넘 최근 0.8득/1.5실 vs 브라이튼 1.5득/0.2실"
+          "summary": "토트넘 최근 0.8득/1.5실 vs 브라이튼 2.0득/0.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -3838,20 +3600,6 @@
           "shots_on_target": 4,
           "total_shots": 6,
           "possession_pct": 27.2
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "NFO",
-          "opponent_name": "노팅엄",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 17,
-          "possession_pct": 37.2
         }
       ],
       "key_players": [
@@ -3960,20 +3708,6 @@
           "shots_on_target": 3,
           "total_shots": 10,
           "possession_pct": 57.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "MCI",
-          "opponent_name": "맨시티",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 1,
-          "total_shots": 9,
-          "possession_pct": 48.7
         }
       ],
       "key_players": [
@@ -4035,24 +3769,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 37.7,
-      "draw_prob": 29.3,
-      "away_win_prob": 33.0,
+      "home_win_prob": 36.2,
+      "draw_prob": 29.1,
+      "away_win_prob": 34.7,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "헐 시티 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.22,
-      "predicted_away_goals": 1.12,
+      "predicted_home_goals": 1.2,
+      "predicted_away_goals": 1.17,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.34,
+      "predicted_total_goals": 2.38,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 59.3,
-      "btts_prob": 47.6,
-      "summary_headline": "헐 시티 승 (37.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 58.3,
+      "btts_prob": 48.5,
+      "summary_headline": "헐 시티 승 (36.2%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.22골 vs 리즈 1.12골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.34골로 UNDER 확률 59.3%, 양팀 모두 득점할 확률은 47.6%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.20골 vs 리즈 1.17골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.38골로 UNDER 확률 58.3%, 양팀 모두 득점할 확률은 48.5%입니다.",
         "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 리즈 도미닉 칼버트-르윈(9골 2도움)."
       ],
       "factors": [
@@ -4065,10 +3799,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 65.8,
-          "away_score": 65.8,
+          "home_score": 71.7,
+          "away_score": 79.4,
           "weight": 0.25,
-          "summary": "헐 시티 최근 1.5득/0.8실 vs 리즈 1.2득/0.8실"
+          "summary": "헐 시티 최근 1.7득/0.7실 vs 리즈 1.7득/0.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -4182,20 +3916,6 @@
           "shots_on_target": 10,
           "total_shots": 23,
           "possession_pct": 53.9
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "CRY",
-          "opponent_name": "팰리스",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 10,
-          "total_shots": 24,
-          "possession_pct": 73.2
         }
       ],
       "key_players": [
@@ -4304,20 +4024,6 @@
           "shots_on_target": 7,
           "total_shots": 22,
           "possession_pct": 67.7
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "EVE",
-          "opponent_name": "에버튼",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 14,
-          "possession_pct": 56.4
         }
       ],
       "key_players": [
@@ -4379,24 +4085,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 38.4,
-      "draw_prob": 23.0,
-      "away_win_prob": 38.6,
+      "home_win_prob": 38.5,
+      "draw_prob": 22.6,
+      "away_win_prob": 38.9,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "빌라 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.77,
-      "predicted_away_goals": 1.78,
+      "predicted_home_goals": 1.82,
+      "predicted_away_goals": 1.83,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 3.55,
+      "predicted_total_goals": 3.64,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 68.0,
-      "btts_prob": 69.0,
-      "summary_headline": "빌라 승 (38.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 69.7,
+      "btts_prob": 70.2,
+      "summary_headline": "빌라 승 (38.9%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 첼시 1.77골 vs 빌라 1.78골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.55골로 OVER 확률 68.0%, 양팀 모두 득점할 확률은 69.0%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 첼시 1.82골 vs 빌라 1.83골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.64골로 OVER 확률 69.7%, 양팀 모두 득점할 확률은 70.2%입니다.",
         "핵심 선수 매치업: 첼시 모건 로저스(6골 2도움) vs 빌라 니콜라 잭슨(9골 1도움)."
       ],
       "factors": [
@@ -4409,10 +4115,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 79.4,
-          "away_score": 79.4,
+          "home_score": 71.7,
+          "away_score": 71.7,
           "weight": 0.25,
-          "summary": "첼시 최근 2.7득/1.3실 vs 빌라 3.7득/1.3실"
+          "summary": "첼시 최근 3.0득/1.5실 vs 빌라 4.5득/1.5실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -4441,7 +4147,7 @@
     "actual_total_goals": 2,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 1.55
+    "total_goal_error": 1.64
   },
   {
     "game": {
@@ -4526,20 +4232,6 @@
           "shots_on_target": 4,
           "total_shots": 10,
           "possession_pct": 61.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BRE",
-          "opponent_name": "브렌트포드",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 17,
-          "possession_pct": 50.0
         }
       ],
       "key_players": [
@@ -4648,20 +4340,6 @@
           "shots_on_target": 10,
           "total_shots": 24,
           "possession_pct": 56.5
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "NEW",
-          "opponent_name": "뉴캐슬",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 13,
-          "possession_pct": 59.9
         }
       ],
       "key_players": [
@@ -4723,24 +4401,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 51.0,
-      "draw_prob": 24.4,
-      "away_win_prob": 24.6,
+      "home_win_prob": 51.2,
+      "draw_prob": 24.0,
+      "away_win_prob": 24.8,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "아스널 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.78,
-      "predicted_away_goals": 1.17,
+      "predicted_home_goals": 1.82,
+      "predicted_away_goals": 1.19,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.95,
+      "predicted_total_goals": 3.01,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 55.6,
-      "btts_prob": 57.3,
-      "summary_headline": "아스널 승 (51.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 57.1,
+      "btts_prob": 58.5,
+      "summary_headline": "아스널 승 (51.2%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 아스널 1.78골 vs 맨유 1.17골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.95골로 OVER 확률 55.6%, 양팀 모두 득점할 확률은 57.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 아스널 1.82골 vs 맨유 1.19골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.01골로 OVER 확률 57.1%, 양팀 모두 득점할 확률은 58.5%입니다.",
         "핵심 선수 매치업: 아스널 카이 하베르츠(6골 1도움) vs 맨유 브루노 페르난데스(7골 4도움)."
       ],
       "factors": [
@@ -4753,10 +4431,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 63.9,
-          "away_score": 48.3,
+          "home_score": 71.7,
+          "away_score": 60.0,
           "weight": 0.25,
-          "summary": "아스널 최근 2.0득/1.0실 vs 맨유 1.7득/1.7실"
+          "summary": "아스널 최근 2.5득/1.0실 vs 맨유 2.0득/1.5실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -4785,7 +4463,7 @@
     "actual_total_goals": 5,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 2.05
+    "total_goal_error": 1.99
   },
   {
     "game": {
@@ -4870,20 +4548,6 @@
           "shots_on_target": 3,
           "total_shots": 10,
           "possession_pct": 57.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "MCI",
-          "opponent_name": "맨시티",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 1,
-          "total_shots": 9,
-          "possession_pct": 48.7
         }
       ],
       "key_players": [
@@ -5067,24 +4731,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 44.5,
-      "draw_prob": 28.8,
-      "away_win_prob": 26.7,
+      "home_win_prob": 47.1,
+      "draw_prob": 28.5,
+      "away_win_prob": 24.4,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "리즈 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.35,
-      "predicted_away_goals": 0.98,
+      "predicted_home_goals": 1.4,
+      "predicted_away_goals": 0.92,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.33,
+      "predicted_total_goals": 2.32,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 59.6,
-      "btts_prob": 46.4,
-      "summary_headline": "리즈 승 (44.5%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 59.9,
+      "btts_prob": 45.5,
+      "summary_headline": "리즈 승 (47.1%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 리즈 1.35골 vs 풀럼 0.98골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.33골로 UNDER 확률 59.6%, 양팀 모두 득점할 확률은 46.4%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 리즈 1.40골 vs 풀럼 0.92골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.32골로 UNDER 확률 59.9%, 양팀 모두 득점할 확률은 45.5%입니다.",
         "핵심 선수 매치업: 리즈 도미닉 칼버트-르윈(9골 2도움) vs 풀럼 호드리구 무니스(4골 1도움)."
       ],
       "factors": [
@@ -5097,10 +4761,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 56.1,
+          "home_score": 71.7,
           "away_score": 40.6,
           "weight": 0.25,
-          "summary": "리즈 최근 0.7득/1.0실 vs 풀럼 1.0득/1.7실"
+          "summary": "리즈 최근 1.0득/0.5실 vs 풀럼 1.0득/1.7실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -5129,7 +4793,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.67
+    "total_goal_error": 0.68
   },
   {
     "game": {
@@ -5214,20 +4878,6 @@
           "shots_on_target": 2,
           "total_shots": 9,
           "possession_pct": 46.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 7,
-          "total_shots": 27,
-          "possession_pct": 69.3
         }
       ],
       "key_players": [
@@ -5411,24 +5061,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 39.8,
-      "draw_prob": 29.7,
-      "away_win_prob": 30.5,
+      "home_win_prob": 37.6,
+      "draw_prob": 30.4,
+      "away_win_prob": 32.0,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "리버풀 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.23,
-      "predicted_away_goals": 1.04,
+      "predicted_home_goals": 1.16,
+      "predicted_away_goals": 1.05,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.28,
+      "predicted_total_goals": 2.21,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 61.0,
-      "btts_prob": 46.1,
-      "summary_headline": "리버풀 승 (39.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 62.8,
+      "btts_prob": 44.7,
+      "summary_headline": "리버풀 승 (37.6%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.23골 vs 토트넘 1.04골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.28골로 UNDER 확률 61.0%, 양팀 모두 득점할 확률은 46.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.16골 vs 토트넘 1.05골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.21골로 UNDER 확률 62.8%, 양팀 모두 득점할 확률은 44.7%입니다.",
         "핵심 선수 매치업: 리버풀 알렉산데르 이사크(7골 0도움) vs 토트넘 제임스 매디슨(4골 0도움)."
       ],
       "factors": [
@@ -5441,10 +5091,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 56.1,
+          "home_score": 36.7,
           "away_score": 40.6,
           "weight": 0.25,
-          "summary": "리버풀 최근 0.7득/1.3실 vs 토트넘 0.7득/1.3실"
+          "summary": "리버풀 최근 0.0득/1.5실 vs 토트넘 0.7득/1.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -5473,7 +5123,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.72
+    "total_goal_error": 0.79
   },
   {
     "game": {
@@ -5558,20 +5208,6 @@
           "shots_on_target": 7,
           "total_shots": 17,
           "possession_pct": 45.9
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "LEE",
-          "opponent_name": "리즈",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 11,
-          "possession_pct": 51.3
         }
       ],
       "key_players": [
@@ -5680,20 +5316,6 @@
           "shots_on_target": 4,
           "total_shots": 6,
           "possession_pct": 27.2
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "NFO",
-          "opponent_name": "노팅엄",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 17,
-          "possession_pct": 37.2
         }
       ],
       "key_players": [
@@ -5755,24 +5377,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 40.5,
-      "draw_prob": 26.7,
-      "away_win_prob": 32.8,
+      "home_win_prob": 37.8,
+      "draw_prob": 26.3,
+      "away_win_prob": 35.9,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "맨시티 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.45,
-      "predicted_away_goals": 1.28,
+      "predicted_home_goals": 1.43,
+      "predicted_away_goals": 1.38,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.73,
+      "predicted_total_goals": 2.81,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 50.6,
-      "btts_prob": 55.4,
-      "summary_headline": "맨시티 승 (40.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 52.4,
+      "btts_prob": 57.0,
+      "summary_headline": "맨시티 승 (37.8%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.45골 vs 헐 시티 1.28골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.73골로 OVER 확률 50.6%, 양팀 모두 득점할 확률은 55.4%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.43골 vs 헐 시티 1.38골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.81골로 OVER 확률 52.4%, 양팀 모두 득점할 확률은 57.0%입니다.",
         "핵심 선수 매치업: 맨시티 엘링 홀란드(15골 0도움) vs 헐 시티 올리버 맥버니(7골 3도움)."
       ],
       "factors": [
@@ -5785,10 +5407,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 63.9,
-          "away_score": 79.4,
+          "home_score": 48.3,
+          "away_score": 95.0,
           "weight": 0.25,
-          "summary": "맨시티 최근 2.0득/1.3실 vs 헐 시티 1.7득/0.3실"
+          "summary": "맨시티 최근 2.0득/2.0실 vs 헐 시티 2.0득/0.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -5817,7 +5439,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 0.27
+    "total_goal_error": 0.19
   },
   {
     "game": {
@@ -5902,20 +5524,6 @@
           "shots_on_target": 2,
           "total_shots": 14,
           "possession_pct": 36.3
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "HUL",
-          "opponent_name": "헐 시티",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 12,
-          "possession_pct": 62.8
         }
       ],
       "key_players": [
@@ -6024,20 +5632,6 @@
           "shots_on_target": 6,
           "total_shots": 20,
           "possession_pct": 48.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "AVL",
-          "opponent_name": "빌라",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 14,
-          "possession_pct": 43.6
         }
       ],
       "key_players": [
@@ -6099,24 +5693,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 40.5,
-      "draw_prob": 27.9,
-      "away_win_prob": 31.6,
+      "home_win_prob": 39.8,
+      "draw_prob": 27.8,
+      "away_win_prob": 32.4,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "노팅엄 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.36,
-      "predicted_away_goals": 1.17,
+      "predicted_home_goals": 1.35,
+      "predicted_away_goals": 1.19,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.53,
+      "predicted_total_goals": 2.55,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 54.5,
-      "btts_prob": 51.4,
-      "summary_headline": "노팅엄 승 (40.5%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 54.0,
+      "btts_prob": 51.8,
+      "summary_headline": "노팅엄 승 (39.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 노팅엄 1.36골 vs 에버튼 1.17골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.53골로 UNDER 확률 54.5%, 양팀 모두 득점할 확률은 51.4%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 노팅엄 1.35골 vs 에버튼 1.19골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.55골로 UNDER 확률 54.0%, 양팀 모두 득점할 확률은 51.8%입니다.",
         "핵심 선수 매치업: 노팅엄 모건 깁스-화이트(3골 4도움) vs 에버튼 티에르노 바리(7골 2도움)."
       ],
       "factors": [
@@ -6130,9 +5724,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 48.3,
-          "away_score": 32.8,
+          "away_score": 36.7,
           "weight": 0.25,
-          "summary": "노팅엄 최근 1.0득/1.0실 vs 에버튼 1.3득/2.0실"
+          "summary": "노팅엄 최근 1.0득/1.0실 vs 에버튼 1.5득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -6161,7 +5755,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.47
+    "total_goal_error": 0.45
   },
   {
     "game": {
@@ -6246,20 +5840,6 @@
           "shots_on_target": 8,
           "total_shots": 24,
           "possession_pct": 72.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BHA",
-          "opponent_name": "브라이튼",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 0,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 46.1
         }
       ],
       "key_players": [
@@ -6429,24 +6009,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 50.7,
-      "draw_prob": 24.4,
-      "away_win_prob": 24.9,
+      "home_win_prob": 50.0,
+      "draw_prob": 23.9,
+      "away_win_prob": 26.1,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "본머스 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.77,
-      "predicted_away_goals": 1.17,
+      "predicted_home_goals": 1.83,
+      "predicted_away_goals": 1.26,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.95,
+      "predicted_total_goals": 3.09,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 55.6,
-      "btts_prob": 57.4,
-      "summary_headline": "본머스 승 (50.7%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 58.8,
+      "btts_prob": 60.2,
+      "summary_headline": "본머스 승 (50.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 본머스 1.77골 vs 코벤트리 1.17골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.95골로 OVER 확률 55.6%, 양팀 모두 득점할 확률은 57.4%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 본머스 1.83골 vs 코벤트리 1.26골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.09골로 OVER 확률 58.8%, 양팀 모두 득점할 확률은 60.2%입니다.",
         "핵심 선수 매치업: 본머스 에바니우송(6골 5도움) vs 코벤트리 잭 루도니(4골 3도움)."
       ],
       "factors": [
@@ -6459,10 +6039,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 32.8,
+          "home_score": 25.0,
           "away_score": 25.0,
           "weight": 0.25,
-          "summary": "본머스 최근 0.3득/2.0실 vs 코벤트리 0.5득/4.5실"
+          "summary": "본머스 최근 0.5득/3.0실 vs 코벤트리 0.5득/4.5실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -6491,7 +6071,7 @@
     "actual_total_goals": 2,
     "ai_win_correct": false,
     "ai_total_correct": false,
-    "total_goal_error": 0.95
+    "total_goal_error": 1.09
   },
   {
     "game": {
@@ -6576,20 +6156,6 @@
           "shots_on_target": 1,
           "total_shots": 16,
           "possession_pct": 63.7
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 0,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 15,
-          "possession_pct": 53.9
         }
       ],
       "key_players": [
@@ -6759,24 +6325,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 56.8,
-      "draw_prob": 24.8,
-      "away_win_prob": 18.4,
+      "home_win_prob": 57.5,
+      "draw_prob": 24.3,
+      "away_win_prob": 18.2,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "브라이튼 승",
       "win_confidence": "HIGH",
-      "predicted_home_goals": 1.72,
-      "predicted_away_goals": 0.86,
+      "predicted_home_goals": 1.78,
+      "predicted_away_goals": 0.89,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.58,
+      "predicted_total_goals": 2.66,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 53.0,
-      "btts_prob": 47.6,
-      "summary_headline": "브라이튼 승 (56.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 51.1,
+      "btts_prob": 49.0,
+      "summary_headline": "브라이튼 승 (57.5%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.72골 vs 입스위치 0.86골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.58골로 UNDER 확률 53.0%, 양팀 모두 득점할 확률은 47.6%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.78골 vs 입스위치 0.89골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.66골로 UNDER 확률 51.1%, 양팀 모두 득점할 확률은 49.0%입니다.",
         "핵심 선수 매치업: 브라이튼 파스칼 그로스(6골 4도움) vs 입스위치 훌리오 엔시소(2골 3도움)."
       ],
       "factors": [
@@ -6789,10 +6355,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 63.9,
+          "home_score": 71.7,
           "away_score": 25.0,
           "weight": 0.25,
-          "summary": "브라이튼 최근 0.7득/0.3실 vs 입스위치 0.5득/2.5실"
+          "summary": "브라이튼 최근 1.0득/0.5실 vs 입스위치 0.5득/2.5실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -6821,7 +6387,7 @@
     "actual_total_goals": 4,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 1.42
+    "total_goal_error": 1.34
   },
   {
     "game": {
@@ -6906,20 +6472,6 @@
           "shots_on_target": 3,
           "total_shots": 5,
           "possession_pct": 31.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "LIV",
-          "opponent_name": "리버풀",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 2,
-          "total_shots": 10,
-          "possession_pct": 30.7
         }
       ],
       "key_players": [
@@ -7028,20 +6580,6 @@
           "shots_on_target": 4,
           "total_shots": 5,
           "possession_pct": 32.3
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "CHE",
-          "opponent_name": "첼시",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 2,
-          "total_shots": 9,
-          "possession_pct": 26.8
         }
       ],
       "key_players": [
@@ -7109,18 +6647,18 @@
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "선덜랜드 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.53,
-      "predicted_away_goals": 1.39,
+      "predicted_home_goals": 1.54,
+      "predicted_away_goals": 1.4,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.92,
+      "predicted_total_goals": 2.93,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 55.1,
-      "btts_prob": 59.0,
+      "total_prob": 55.4,
+      "btts_prob": 59.2,
       "summary_headline": "선덜랜드 승 (40.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.53골 vs 팰리스 1.39골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.92골로 OVER 확률 55.1%, 양팀 모두 득점할 확률은 59.0%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.54골 vs 팰리스 1.40골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.93골로 OVER 확률 55.4%, 양팀 모두 득점할 확률은 59.2%입니다.",
         "핵심 선수 매치업: 선덜랜드 엔조 르 페(3골 1도움) vs 팰리스 장-필리프 마테타(5골 0도움)."
       ],
       "factors": [
@@ -7133,10 +6671,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 56.1,
-          "away_score": 56.1,
+          "home_score": 71.7,
+          "away_score": 71.7,
           "weight": 0.25,
-          "summary": "선덜랜드 최근 1.3득/1.3실 vs 팰리스 2.0득/2.0실"
+          "summary": "선덜랜드 최근 1.5득/1.0실 vs 팰리스 2.5득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -7165,7 +6703,7 @@
     "actual_total_goals": 4,
     "ai_win_correct": false,
     "ai_total_correct": true,
-    "total_goal_error": 1.08
+    "total_goal_error": 1.07
   },
   {
     "game": {
@@ -7250,20 +6788,6 @@
           "shots_on_target": 4,
           "total_shots": 14,
           "possession_pct": 54.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 50.0
         }
       ],
       "key_players": [
@@ -7372,20 +6896,6 @@
           "shots_on_target": 4,
           "total_shots": 20,
           "possession_pct": 69.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "MUN",
-          "opponent_name": "맨유",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 5,
-          "total_shots": 12,
-          "possession_pct": 40.1
         }
       ],
       "key_players": [
@@ -7447,24 +6957,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 40.3,
+      "home_win_prob": 41.4,
       "draw_prob": 27.8,
-      "away_win_prob": 31.9,
+      "away_win_prob": 30.8,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "브렌트포드 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.36,
-      "predicted_away_goals": 1.18,
+      "predicted_home_goals": 1.38,
+      "predicted_away_goals": 1.15,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.54,
+      "predicted_total_goals": 2.53,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 54.2,
-      "btts_prob": 51.6,
-      "summary_headline": "브렌트포드 승 (40.3%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 54.3,
+      "btts_prob": 51.4,
+      "summary_headline": "브렌트포드 승 (41.4%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 브렌트포드 1.36골 vs 뉴캐슬 1.18골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.54골로 UNDER 확률 54.2%, 양팀 모두 득점할 확률은 51.6%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 브렌트포드 1.38골 vs 뉴캐슬 1.15골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.53골로 UNDER 확률 54.3%, 양팀 모두 득점할 확률은 51.4%입니다.",
         "핵심 선수 매치업: 브렌트포드 킨 루이스-포터(5골 1도움) vs 뉴캐슬 하비 반스(8골 3도움)."
       ],
       "factors": [
@@ -7477,10 +6987,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 63.9,
-          "away_score": 71.7,
+          "home_score": 71.7,
+          "away_score": 60.0,
           "weight": 0.25,
-          "summary": "브렌트포드 최근 1.3득/0.7실 vs 뉴캐슬 1.7득/0.7실"
+          "summary": "브렌트포드 최근 1.5득/0.5실 vs 뉴캐슬 1.5득/0.5실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -7509,7 +7019,7 @@
     "actual_total_goals": 5,
     "ai_win_correct": false,
     "ai_total_correct": false,
-    "total_goal_error": 2.46
+    "total_goal_error": 2.47
   },
   {
     "game": {
@@ -7594,20 +7104,6 @@
           "shots_on_target": 4,
           "total_shots": 6,
           "possession_pct": 27.2
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "NFO",
-          "opponent_name": "노팅엄",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 17,
-          "possession_pct": 37.2
         }
       ],
       "key_players": [
@@ -7791,24 +7287,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 41.9,
+      "home_win_prob": 42.8,
       "draw_prob": 29.2,
-      "away_win_prob": 28.9,
+      "away_win_prob": 28.0,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "헐 시티 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.29,
-      "predicted_away_goals": 1.02,
+      "predicted_home_goals": 1.31,
+      "predicted_away_goals": 1.0,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.32,
+      "predicted_total_goals": 2.31,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 59.9,
-      "btts_prob": 46.7,
-      "summary_headline": "헐 시티 승 (41.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 60.1,
+      "btts_prob": 46.4,
+      "summary_headline": "헐 시티 승 (42.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.29골 vs 토트넘 1.02골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.32골로 UNDER 확률 59.9%, 양팀 모두 득점할 확률은 46.7%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.31골 vs 토트넘 1.00골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.31골로 UNDER 확률 60.1%, 양팀 모두 득점할 확률은 46.4%입니다.",
         "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 토트넘 제임스 매디슨(4골 0도움)."
       ],
       "factors": [
@@ -7821,10 +7317,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 71.7,
+          "home_score": 95.0,
           "away_score": 48.3,
           "weight": 0.25,
-          "summary": "헐 시티 최근 1.5득/0.5실 vs 토트넘 1.0득/1.0실"
+          "summary": "헐 시티 최근 2.0득/0.0실 vs 토트넘 1.0득/1.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -7853,7 +7349,7 @@
     "actual_total_goals": 2,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 0.32
+    "total_goal_error": 0.31
   },
   {
     "game": {
@@ -8046,20 +7542,6 @@
           "shots_on_target": 7,
           "total_shots": 22,
           "possession_pct": 67.7
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "EVE",
-          "opponent_name": "에버튼",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 14,
-          "possession_pct": 56.4
         }
       ],
       "key_players": [
@@ -8121,24 +7603,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 28.6,
-      "draw_prob": 24.0,
-      "away_win_prob": 47.4,
+      "home_win_prob": 29.4,
+      "draw_prob": 23.8,
+      "away_win_prob": 46.8,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "빌라 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.35,
-      "predicted_away_goals": 1.8,
+      "predicted_home_goals": 1.39,
+      "predicted_away_goals": 1.81,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 3.15,
+      "predicted_total_goals": 3.21,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 60.0,
-      "btts_prob": 61.8,
-      "summary_headline": "빌라 승 (47.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 61.3,
+      "btts_prob": 63.0,
+      "summary_headline": "빌라 승 (46.8%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.35골 vs 빌라 1.80골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.15골로 OVER 확률 60.0%, 양팀 모두 득점할 확률은 61.8%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.39골 vs 빌라 1.81골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.21골로 OVER 확률 61.3%, 양팀 모두 득점할 확률은 63.0%입니다.",
         "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 빌라 니콜라 잭슨(9골 1도움)."
       ],
       "factors": [
@@ -8152,9 +7634,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 25.0,
-          "away_score": 71.7,
+          "away_score": 48.3,
           "weight": 0.25,
-          "summary": "코벤트리 최근 1.0득/3.0실 vs 빌라 2.5득/2.0실"
+          "summary": "코벤트리 최근 1.0득/3.0실 vs 빌라 3.0득/3.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -8183,7 +7665,7 @@
     "actual_total_goals": 6,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 2.85
+    "total_goal_error": 2.79
   },
   {
     "game": {
@@ -8268,20 +7750,6 @@
           "shots_on_target": 4,
           "total_shots": 5,
           "possession_pct": 32.3
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "CHE",
-          "opponent_name": "첼시",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 2,
-          "total_shots": 9,
-          "possession_pct": 26.8
         }
       ],
       "key_players": [
@@ -8390,20 +7858,6 @@
           "shots_on_target": 10,
           "total_shots": 24,
           "possession_pct": 56.5
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "NEW",
-          "opponent_name": "뉴캐슬",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 13,
-          "possession_pct": 59.9
         }
       ],
       "key_players": [
@@ -8465,24 +7919,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 38.9,
-      "draw_prob": 23.9,
-      "away_win_prob": 37.2,
+      "home_win_prob": 38.4,
+      "draw_prob": 23.6,
+      "away_win_prob": 38.0,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "팰리스 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.68,
-      "predicted_away_goals": 1.64,
+      "predicted_home_goals": 1.7,
+      "predicted_away_goals": 1.69,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 3.32,
+      "predicted_total_goals": 3.39,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 63.6,
-      "btts_prob": 65.5,
-      "summary_headline": "팰리스 승 (38.9%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 65.0,
+      "btts_prob": 66.7,
+      "summary_headline": "팰리스 승 (38.4%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.68골 vs 맨유 1.64골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.32골로 OVER 확률 63.6%, 양팀 모두 득점할 확률은 65.5%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.70골 vs 맨유 1.69골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.39골로 OVER 확률 65.0%, 양팀 모두 득점할 확률은 66.7%입니다.",
         "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 맨유 브루노 페르난데스(7골 4도움)."
       ],
       "factors": [
@@ -8495,10 +7949,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 36.7,
-          "away_score": 60.0,
+          "home_score": 48.3,
+          "away_score": 95.0,
           "weight": 0.25,
-          "summary": "팰리스 최근 2.0득/2.5실 vs 맨유 2.0득/1.5실"
+          "summary": "팰리스 최근 3.0득/3.0실 vs 맨유 3.0득/1.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -8527,7 +7981,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 0.32
+    "total_goal_error": 0.39
   },
   {
     "game": {
@@ -8734,20 +8188,6 @@
           "shots_on_target": 4,
           "total_shots": 14,
           "possession_pct": 54.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 50.0
         }
       ],
       "key_players": [
@@ -8809,24 +8249,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 31.7,
-      "draw_prob": 28.1,
-      "away_win_prob": 40.2,
+      "home_win_prob": 31.3,
+      "draw_prob": 28.0,
+      "away_win_prob": 40.7,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브렌트포드 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.16,
-      "predicted_away_goals": 1.34,
+      "predicted_home_goals": 1.15,
+      "predicted_away_goals": 1.35,
       "predicted_score_text": "0 : 1",
       "predicted_total_goals": 2.5,
       "total_line": 2.5,
       "total_pick": "UNDER",
       "total_prob": 55.1,
-      "btts_prob": 50.9,
-      "summary_headline": "브렌트포드 승 (40.2%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+      "btts_prob": 50.8,
+      "summary_headline": "브렌트포드 승 (40.7%) · 예상 스코어 0 : 1 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 풀럼 1.16골 vs 브렌트포드 1.34골로 가장 유력한 스코어는 0 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.50골로 UNDER 확률 55.1%, 양팀 모두 득점할 확률은 50.9%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 풀럼 1.15골 vs 브렌트포드 1.35골로 가장 유력한 스코어는 0 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.50골로 UNDER 확률 55.1%, 양팀 모두 득점할 확률은 50.8%입니다.",
         "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
       ],
       "factors": [
@@ -8956,20 +8396,6 @@
           "shots_on_target": 4,
           "total_shots": 10,
           "possession_pct": 61.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BRE",
-          "opponent_name": "브렌트포드",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 17,
-          "possession_pct": 50.0
         }
       ],
       "key_players": [
@@ -9078,20 +8504,6 @@
           "shots_on_target": 8,
           "total_shots": 24,
           "possession_pct": 72.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BHA",
-          "opponent_name": "브라이튼",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 0,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 46.1
         }
       ],
       "key_players": [
@@ -9153,24 +8565,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 45.7,
-      "draw_prob": 28.3,
-      "away_win_prob": 26.0,
+      "home_win_prob": 47.2,
+      "draw_prob": 27.1,
+      "away_win_prob": 25.7,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "아스널 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.4,
-      "predicted_away_goals": 0.98,
+      "predicted_home_goals": 1.5,
+      "predicted_away_goals": 1.03,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.38,
+      "predicted_total_goals": 2.53,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 58.3,
-      "btts_prob": 47.2,
-      "summary_headline": "아스널 승 (45.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 54.4,
+      "btts_prob": 50.1,
+      "summary_headline": "아스널 승 (47.2%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 아스널 1.40골 vs 본머스 0.98골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.38골로 UNDER 확률 58.3%, 양팀 모두 득점할 확률은 47.2%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 아스널 1.50골 vs 본머스 1.03골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.53골로 UNDER 확률 54.4%, 양팀 모두 득점할 확률은 50.1%입니다.",
         "핵심 선수 매치업: 아스널 카이 하베르츠(6골 1도움) vs 본머스 에바니우송(6골 5도움)."
       ],
       "factors": [
@@ -9184,9 +8596,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 48.3,
-          "away_score": 36.7,
+          "away_score": 25.0,
           "weight": 0.25,
-          "summary": "아스널 최근 1.0득/1.0실 vs 본머스 0.0득/1.0실"
+          "summary": "아스널 최근 1.0득/1.0실 vs 본머스 0.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -9215,7 +8627,7 @@
     "actual_total_goals": 5,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 2.62
+    "total_goal_error": 2.47
   },
   {
     "game": {
@@ -9300,20 +8712,6 @@
           "shots_on_target": 1,
           "total_shots": 16,
           "possession_pct": 63.7
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 0,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 15,
-          "possession_pct": 53.9
         }
       ],
       "key_players": [
@@ -9422,20 +8820,6 @@
           "shots_on_target": 6,
           "total_shots": 20,
           "possession_pct": 48.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "AVL",
-          "opponent_name": "빌라",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 14,
-          "possession_pct": 43.6
         }
       ],
       "key_players": [
@@ -9497,24 +8881,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 48.7,
-      "draw_prob": 27.6,
-      "away_win_prob": 23.7,
+      "home_win_prob": 47.8,
+      "draw_prob": 27.2,
+      "away_win_prob": 25.0,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "브라이튼 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.47,
-      "predicted_away_goals": 0.94,
+      "predicted_home_goals": 1.5,
+      "predicted_away_goals": 1.01,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.41,
+      "predicted_total_goals": 2.51,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 57.4,
-      "btts_prob": 47.1,
-      "summary_headline": "브라이튼 승 (48.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 54.9,
+      "btts_prob": 49.6,
+      "summary_headline": "브라이튼 승 (47.8%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.47골 vs 에버튼 0.94골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.41골로 UNDER 확률 57.4%, 양팀 모두 득점할 확률은 47.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.50골 vs 에버튼 1.01골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.51골로 UNDER 확률 54.9%, 양팀 모두 득점할 확률은 49.6%입니다.",
         "핵심 선수 매치업: 브라이튼 파스칼 그로스(6골 4도움) vs 에버튼 티에르노 바리(7골 2도움)."
       ],
       "factors": [
@@ -9528,9 +8912,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 48.3,
-          "away_score": 36.7,
+          "away_score": 48.3,
           "weight": 0.25,
-          "summary": "브라이튼 최근 0.0득/0.0실 vs 에버튼 1.5득/2.0실"
+          "summary": "브라이튼 최근 0.0득/0.0실 vs 에버튼 2.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -9559,7 +8943,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.59
+    "total_goal_error": 0.49
   },
   {
     "game": {
@@ -9752,20 +9136,6 @@
           "shots_on_target": 4,
           "total_shots": 20,
           "possession_pct": 69.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "MUN",
-          "opponent_name": "맨유",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 5,
-          "total_shots": 12,
-          "possession_pct": 40.1
         }
       ],
       "key_players": [
@@ -9827,24 +9197,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 30.3,
-      "draw_prob": 26.7,
-      "away_win_prob": 43.0,
+      "home_win_prob": 31.2,
+      "draw_prob": 27.2,
+      "away_win_prob": 41.6,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "뉴캐슬 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.21,
-      "predicted_away_goals": 1.49,
+      "predicted_home_goals": 1.2,
+      "predicted_away_goals": 1.42,
       "predicted_score_text": "0 : 1",
-      "predicted_total_goals": 2.7,
+      "predicted_total_goals": 2.62,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 50.5,
-      "btts_prob": 54.5,
-      "summary_headline": "뉴캐슬 승 (43.0%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+      "total_prob": 52.1,
+      "btts_prob": 53.1,
+      "summary_headline": "뉴캐슬 승 (41.6%) · 예상 스코어 0 : 1 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.21골 vs 뉴캐슬 1.49골로 가장 유력한 스코어는 0 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.70골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 54.5%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.20골 vs 뉴캐슬 1.42골로 가장 유력한 스코어는 0 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.62골로 UNDER 확률 52.1%, 양팀 모두 득점할 확률은 53.1%입니다.",
         "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 뉴캐슬 하비 반스(8골 3도움)."
       ],
       "factors": [
@@ -9858,9 +9228,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 25.0,
-          "away_score": 60.0,
+          "away_score": 25.0,
           "weight": 0.25,
-          "summary": "입스위치 최근 1.0득/2.0실 vs 뉴캐슬 1.0득/1.0실"
+          "summary": "입스위치 최근 1.0득/2.0실 vs 뉴캐슬 0.0득/1.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -9889,7 +9259,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.3
+    "total_goal_error": 0.38
   },
   {
     "game": {
@@ -9974,20 +9344,6 @@
           "shots_on_target": 2,
           "total_shots": 9,
           "possession_pct": 46.1
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 7,
-          "total_shots": 27,
-          "possession_pct": 69.3
         }
       ],
       "key_players": [
@@ -10096,20 +9452,6 @@
           "shots_on_target": 3,
           "total_shots": 10,
           "possession_pct": 57.8
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "MCI",
-          "opponent_name": "맨시티",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 1,
-          "total_shots": 9,
-          "possession_pct": 48.7
         }
       ],
       "key_players": [
@@ -10171,24 +9513,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 35.9,
-      "draw_prob": 28.1,
-      "away_win_prob": 36.0,
+      "home_win_prob": 29.3,
+      "draw_prob": 27.4,
+      "away_win_prob": 43.3,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "리즈 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.26,
-      "predicted_away_goals": 1.26,
+      "predicted_home_goals": 1.13,
+      "predicted_away_goals": 1.43,
       "predicted_score_text": "0 : 1",
-      "predicted_total_goals": 2.52,
+      "predicted_total_goals": 2.56,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 54.6,
-      "btts_prob": 51.5,
-      "summary_headline": "리즈 승 (36.0%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+      "total_prob": 53.5,
+      "btts_prob": 51.7,
+      "summary_headline": "리즈 승 (43.3%) · 예상 스코어 0 : 1 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.26골 vs 리즈 1.26골로 가장 유력한 스코어는 0 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.52골로 UNDER 확률 54.6%, 양팀 모두 득점할 확률은 51.5%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.13골 vs 리즈 1.43골로 가장 유력한 스코어는 0 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.56골로 UNDER 확률 53.5%, 양팀 모두 득점할 확률은 51.7%입니다.",
         "핵심 선수 매치업: 리버풀 알렉산데르 이사크(7골 0도움) vs 리즈 도미닉 칼버트-르윈(9골 2도움)."
       ],
       "factors": [
@@ -10201,10 +9543,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 60.0,
-          "away_score": 60.0,
+          "home_score": 25.0,
+          "away_score": 95.0,
           "weight": 0.25,
-          "summary": "리버풀 최근 1.0득/2.0실 vs 리즈 1.0득/1.5실"
+          "summary": "리버풀 최근 0.0득/3.0실 vs 리즈 2.0득/1.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -10233,7 +9575,7 @@
     "actual_total_goals": 0,
     "ai_win_correct": false,
     "ai_total_correct": true,
-    "total_goal_error": 2.52
+    "total_goal_error": 2.56
   },
   {
     "game": {
@@ -10318,20 +9660,6 @@
           "shots_on_target": 7,
           "total_shots": 17,
           "possession_pct": 45.9
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "LEE",
-          "opponent_name": "리즈",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 11,
-          "possession_pct": 51.3
         }
       ],
       "key_players": [
@@ -10440,20 +9768,6 @@
           "shots_on_target": 10,
           "total_shots": 23,
           "possession_pct": 53.9
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "CRY",
-          "opponent_name": "팰리스",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 10,
-          "total_shots": 24,
-          "possession_pct": 73.2
         }
       ],
       "key_players": [
@@ -10515,24 +9829,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 40.9,
-      "draw_prob": 25.2,
-      "away_win_prob": 33.9,
+      "home_win_prob": 37.9,
+      "draw_prob": 25.1,
+      "away_win_prob": 37.0,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "맨시티 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.59,
-      "predicted_away_goals": 1.42,
+      "predicted_home_goals": 1.53,
+      "predicted_away_goals": 1.51,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 3.01,
+      "predicted_total_goals": 3.05,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 57.1,
-      "btts_prob": 60.5,
-      "summary_headline": "맨시티 승 (40.9%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 57.9,
+      "btts_prob": 61.3,
+      "summary_headline": "맨시티 승 (37.9%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.59골 vs 첼시 1.42골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.01골로 OVER 확률 57.1%, 양팀 모두 득점할 확률은 60.5%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.53골 vs 첼시 1.51골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.05골로 OVER 확률 57.9%, 양팀 모두 득점할 확률은 61.3%입니다.",
         "핵심 선수 매치업: 맨시티 엘링 홀란드(15골 0도움) vs 첼시 모건 로저스(6골 2도움)."
       ],
       "factors": [
@@ -10545,10 +9859,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 71.7,
+          "home_score": 48.3,
           "away_score": 95.0,
           "weight": 0.25,
-          "summary": "맨시티 최근 1.5득/0.5실 vs 첼시 2.5득/0.5실"
+          "summary": "맨시티 최근 1.0득/1.0실 vs 첼시 3.0득/0.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -10577,7 +9891,7 @@
     "actual_total_goals": 6,
     "ai_win_correct": false,
     "ai_total_correct": true,
-    "total_goal_error": 2.99
+    "total_goal_error": 2.95
   },
   {
     "game": {
@@ -10662,20 +9976,6 @@
           "shots_on_target": 3,
           "total_shots": 5,
           "possession_pct": 31.0
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "LIV",
-          "opponent_name": "리버풀",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 2,
-          "total_shots": 10,
-          "possession_pct": 30.7
         }
       ],
       "key_players": [
@@ -10784,20 +10084,6 @@
           "shots_on_target": 2,
           "total_shots": 14,
           "possession_pct": 36.3
-        },
-        {
-          "date": "2026-12-03",
-          "opponent_code": "HUL",
-          "opponent_name": "헐 시티",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 12,
-          "possession_pct": 62.8
         }
       ],
       "key_players": [
@@ -10859,24 +10145,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 34.7,
-      "draw_prob": 30.3,
-      "away_win_prob": 35.0,
-      "predicted_outcome": "AWAY",
-      "predicted_outcome_label": "노팅엄 승",
+      "home_win_prob": 36.0,
+      "draw_prob": 31.1,
+      "away_win_prob": 32.9,
+      "predicted_outcome": "HOME",
+      "predicted_outcome_label": "선덜랜드 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.11,
-      "predicted_away_goals": 1.11,
-      "predicted_score_text": "0 : 1",
-      "predicted_total_goals": 2.22,
+      "predicted_home_goals": 1.09,
+      "predicted_away_goals": 1.03,
+      "predicted_score_text": "1 : 0",
+      "predicted_total_goals": 2.13,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 62.5,
-      "btts_prob": 45.1,
-      "summary_headline": "노팅엄 승 (35.0%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+      "total_prob": 65.0,
+      "btts_prob": 43.0,
+      "summary_headline": "선덜랜드 승 (36.0%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.11골 vs 노팅엄 1.11골로 가장 유력한 스코어는 0 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.22골로 UNDER 확률 62.5%, 양팀 모두 득점할 확률은 45.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.09골 vs 노팅엄 1.03골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.13골로 UNDER 확률 65.0%, 양팀 모두 득점할 확률은 43.0%입니다.",
         "핵심 선수 매치업: 선덜랜드 엔조 르 페(3골 1도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
       ],
       "factors": [
@@ -10889,10 +10175,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 60.0,
+          "home_score": 95.0,
           "away_score": 48.3,
           "weight": 0.25,
-          "summary": "선덜랜드 최근 1.0득/1.0실 vs 노팅엄 0.5득/0.5실"
+          "summary": "선덜랜드 최근 1.0득/0.0실 vs 노팅엄 0.0득/0.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -10921,6 +10207,6 @@
     "actual_total_goals": 4,
     "ai_win_correct": false,
     "ai_total_correct": false,
-    "total_goal_error": 1.78
+    "total_goal_error": 1.87
   }
 ]
