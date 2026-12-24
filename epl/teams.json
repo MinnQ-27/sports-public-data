@@ -1254,20 +1254,6 @@
         "shots_on_target": 4,
         "total_shots": 13,
         "possession_pct": 38.9
-      },
-      {
-        "date": "2026-12-04",
-        "opponent_code": "FUL",
-        "opponent_name": "풀럼",
-        "is_home": true,
-        "scored": 1,
-        "conceded": 1,
-        "result": "D",
-        "season_id": "2026-27",
-        "stage": "REGULAR",
-        "shots_on_target": 1,
-        "total_shots": 12,
-        "possession_pct": 56.6
       }
     ],
     "key_players": [
@@ -1808,20 +1794,6 @@
         "shots_on_target": 6,
         "total_shots": 15,
         "possession_pct": 51.2
-      },
-      {
-        "date": "2026-12-04",
-        "opponent_code": "TOT",
-        "opponent_name": "토트넘",
-        "is_home": false,
-        "scored": 1,
-        "conceded": 1,
-        "result": "D",
-        "season_id": "2026-27",
-        "stage": "REGULAR",
-        "shots_on_target": 4,
-        "total_shots": 9,
-        "possession_pct": 43.4
       }
     ],
     "key_players": [
