@@ -1,884 +1,6 @@
 [
   {
     "game": {
-      "game_id": "ENG1-401878736",
-      "date": "2026-12-27",
-      "time": "23:00",
-      "arena": "Coventry Building Society Arena",
-      "season": "2026-2027",
-      "season_id": "2026-27",
-      "stage": "REGULAR",
-      "status": "SCHEDULED",
-      "home_code": "COV",
-      "away_code": "CHE",
-      "total_line": 2.5,
-      "actual_home_score": null,
-      "actual_away_score": null
-    },
-    "home_team": {
-      "code": "COV",
-      "name": "코벤트리 시티",
-      "short_name": "코벤트리",
-      "city": "코벤트리",
-      "primary_color": "#27A9E1",
-      "secondary_color": "#0A2240",
-      "rank": 16,
-      "played": 16,
-      "wins": 5,
-      "draws": 1,
-      "losses": 10,
-      "points": 16,
-      "win_pct": 0.312,
-      "home_wins": 3,
-      "home_draws": 0,
-      "home_losses": 4,
-      "away_wins": 2,
-      "away_draws": 0,
-      "away_losses": 6,
-      "avg_scored": 1.06,
-      "avg_conceded": 2.12,
-      "xg_for": 1.02,
-      "xg_against": 2.04,
-      "streak": "1패",
-      "recent_games": [
-        {
-          "date": "2026-12-20",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 7,
-          "possession_pct": 28.8
-        },
-        {
-          "date": "2026-12-14",
-          "opponent_code": "AVL",
-          "opponent_name": "빌라",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 6,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 0,
-          "total_shots": 14,
-          "possession_pct": 53.8
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "COV-ESPN-1",
-          "name": "잭 루도니",
-          "position": "MF",
-          "goals": 4,
-          "assists": 3,
-          "xg_per90": 0.22,
-          "rating": 7.2,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "COV-ESPN-2",
-          "name": "브랜든 토마스-아산테",
-          "position": "FW",
-          "goals": 2,
-          "assists": 2,
-          "xg_per90": 0.11,
-          "rating": 6.8,
-          "form_trend": "STEADY",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "COV-ESPN-3",
-          "name": "사카모토 타츠히로",
-          "position": "MF",
-          "goals": 3,
-          "assists": 0,
-          "xg_per90": 0.22,
-          "rating": 6.8,
-          "form_trend": "STEADY",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "away_team": {
-      "code": "CHE",
-      "name": "첼시 FC",
-      "short_name": "첼시",
-      "city": "런던",
-      "primary_color": "#034694",
-      "secondary_color": "#DBA111",
-      "rank": 10,
-      "played": 16,
-      "wins": 7,
-      "draws": 2,
-      "losses": 7,
-      "points": 23,
-      "win_pct": 0.438,
-      "home_wins": 6,
-      "home_draws": 2,
-      "home_losses": 0,
-      "away_wins": 4,
-      "away_draws": 1,
-      "away_losses": 3,
-      "avg_scored": 1.88,
-      "avg_conceded": 1.81,
-      "xg_for": 1.8,
-      "xg_against": 1.74,
-      "streak": "4연승",
-      "recent_games": [
-        {
-          "date": "2026-12-22",
-          "opponent_code": "AVL",
-          "opponent_name": "빌라",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 5,
-          "total_shots": 19,
-          "possession_pct": 68.1
-        },
-        {
-          "date": "2026-12-13",
-          "opponent_code": "MCI",
-          "opponent_name": "맨시티",
-          "is_home": false,
-          "scored": 3,
-          "conceded": 3,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 7,
-          "possession_pct": 32.1
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "CHE-ESPN-1",
-          "name": "모건 로저스",
-          "position": "MF",
-          "goals": 6,
-          "assists": 2,
-          "xg_per90": 0.32,
-          "rating": 7.4,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "CHE-ESPN-2",
-          "name": "주앙 페드루",
-          "position": "FW",
-          "goals": 5,
-          "assists": 3,
-          "xg_per90": 0.61,
-          "rating": 7.3,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "CHE-ESPN-3",
-          "name": "페드루 네투",
-          "position": "FW",
-          "goals": 3,
-          "assists": 5,
-          "xg_per90": 0.16,
-          "rating": 7.2,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "h2h": {
-      "home_code": "COV",
-      "away_code": "CHE",
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 1,
-      "avg_total_goals": 3.0,
-      "recent_meetings": [
-        {
-          "date": "2026-03-10",
-          "home_code": "COV",
-          "away_code": "CHE",
-          "home_score": 1,
-          "away_score": 2,
-          "season_id": "2026-27",
-          "stage": "REGULAR"
-        }
-      ]
-    },
-    "prediction": {
-      "home_win_prob": 30.2,
-      "draw_prob": 23.7,
-      "away_win_prob": 46.1,
-      "predicted_outcome": "AWAY",
-      "predicted_outcome_label": "첼시 승",
-      "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.44,
-      "predicted_away_goals": 1.82,
-      "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 3.26,
-      "total_line": 2.5,
-      "total_pick": "OVER",
-      "total_prob": 62.4,
-      "btts_prob": 63.9,
-      "summary_headline": "첼시 승 (46.1%) · 예상 스코어 1 : 2 · 2.5 OVER",
-      "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.44골 vs 첼시 1.82골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.26골로 OVER 확률 62.4%, 양팀 모두 득점할 확률은 63.9%입니다.",
-        "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 첼시 모건 로저스(6골 2도움)."
-      ],
-      "factors": [
-        {
-          "label": "시즌 xG 공수 효율",
-          "home_score": 21.4,
-          "away_score": 51.7,
-          "weight": 0.35,
-          "summary": "코벤트리 xG 1.02/2.04 vs 첼시 1.80/1.74"
-        },
-        {
-          "label": "최근 5경기 폼",
-          "home_score": 36.7,
-          "away_score": 36.7,
-          "weight": 0.25,
-          "summary": "코벤트리 최근 0.5득/3.5실 vs 첼시 1.5득/2.5실"
-        },
-        {
-          "label": "핵심 공격수/미드필더",
-          "home_score": 30.7,
-          "away_score": 70.9,
-          "weight": 0.2,
-          "summary": "잭 루도니(4골) vs 모건 로저스(6골)"
-        },
-        {
-          "label": "상대 전적 상성",
-          "home_score": 15.0,
-          "away_score": 85.0,
-          "weight": 0.1,
-          "summary": "맞대결 코벤트리 0승 0무 1패 (평균 3.0골)"
-        },
-        {
-          "label": "홈/원정 경기력",
-          "home_score": 66.4,
-          "away_score": 60.0,
-          "weight": 0.1,
-          "summary": "코벤트리 홈 3승0무4패 vs 첼시 원정 4승1무3패"
-        }
-      ]
-    },
-    "actual_outcome": null,
-    "actual_total_goals": null,
-    "ai_win_correct": null,
-    "ai_total_correct": null,
-    "total_goal_error": null
-  },
-  {
-    "game": {
-      "game_id": "ENG1-401879195",
-      "date": "2026-12-28",
-      "time": "01:30",
-      "arena": "Old Trafford",
-      "season": "2026-2027",
-      "season_id": "2026-27",
-      "stage": "REGULAR",
-      "status": "SCHEDULED",
-      "home_code": "MUN",
-      "away_code": "NFO",
-      "total_line": 2.5,
-      "actual_home_score": null,
-      "actual_away_score": null
-    },
-    "home_team": {
-      "code": "MUN",
-      "name": "맨체스터 유나이티드",
-      "short_name": "맨유",
-      "city": "맨체스터",
-      "primary_color": "#DA291C",
-      "secondary_color": "#FBE122",
-      "rank": 20,
-      "played": 16,
-      "wins": 2,
-      "draws": 5,
-      "losses": 9,
-      "points": 11,
-      "win_pct": 0.125,
-      "home_wins": 3,
-      "home_draws": 2,
-      "home_losses": 3,
-      "away_wins": 3,
-      "away_draws": 2,
-      "away_losses": 3,
-      "avg_scored": 1.31,
-      "avg_conceded": 2.19,
-      "xg_for": 1.26,
-      "xg_against": 2.1,
-      "streak": "1승",
-      "recent_games": [
-        {
-          "date": "2026-12-21",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 3,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 16,
-          "possession_pct": 50.9
-        },
-        {
-          "date": "2026-12-14",
-          "opponent_code": "CRY",
-          "opponent_name": "팰리스",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 8,
-          "total_shots": 25,
-          "possession_pct": 64.0
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "MUN-ESPN-1",
-          "name": "브루노 페르난데스",
-          "position": "MF",
-          "goals": 7,
-          "assists": 4,
-          "xg_per90": 0.4,
-          "rating": 7.7,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "MUN-ESPN-2",
-          "name": "브라이언 음뵈모",
-          "position": "FW",
-          "goals": 5,
-          "assists": 1,
-          "xg_per90": 0.27,
-          "rating": 7.2,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "MUN-ESPN-3",
-          "name": "마테우스 쿠냐",
-          "position": "FW",
-          "goals": 3,
-          "assists": 2,
-          "xg_per90": 0.17,
-          "rating": 7.0,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "away_team": {
-      "code": "NFO",
-      "name": "노팅엄 포레스트",
-      "short_name": "노팅엄",
-      "city": "노팅엄",
-      "primary_color": "#DD0000",
-      "secondary_color": "#1E293B",
-      "rank": 13,
-      "played": 16,
-      "wins": 4,
-      "draws": 6,
-      "losses": 6,
-      "points": 18,
-      "win_pct": 0.25,
-      "home_wins": 5,
-      "home_draws": 2,
-      "home_losses": 1,
-      "away_wins": 4,
-      "away_draws": 1,
-      "away_losses": 3,
-      "avg_scored": 1.06,
-      "avg_conceded": 1.31,
-      "xg_for": 1.02,
-      "xg_against": 1.26,
-      "streak": "2연승",
-      "recent_games": [
-        {
-          "date": "2026-12-20",
-          "opponent_code": "EVE",
-          "opponent_name": "에버튼",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 5,
-          "total_shots": 18,
-          "possession_pct": 47.0
-        },
-        {
-          "date": "2026-12-13",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 5,
-          "total_shots": 13,
-          "possession_pct": 56.7
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "NFO-ESPN-1",
-          "name": "모건 깁스-화이트",
-          "position": "MF",
-          "goals": 3,
-          "assists": 4,
-          "xg_per90": 0.17,
-          "rating": 7.1,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "NFO-ESPN-2",
-          "name": "리암 델랍",
-          "position": "FW",
-          "goals": 5,
-          "assists": 0,
-          "xg_per90": 0.31,
-          "rating": 7.1,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "NFO-ESPN-3",
-          "name": "단 은도예",
-          "position": "FW",
-          "goals": 4,
-          "assists": 1,
-          "xg_per90": 0.23,
-          "rating": 7.0,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "h2h": {
-      "home_code": "MUN",
-      "away_code": "NFO",
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 1,
-      "avg_total_goals": 3.0,
-      "recent_meetings": [
-        {
-          "date": "2026-03-10",
-          "home_code": "MUN",
-          "away_code": "NFO",
-          "home_score": 1,
-          "away_score": 2,
-          "season_id": "2026-27",
-          "stage": "REGULAR"
-        }
-      ]
-    },
-    "prediction": {
-      "home_win_prob": 32.8,
-      "draw_prob": 25.6,
-      "away_win_prob": 41.6,
-      "predicted_outcome": "AWAY",
-      "predicted_outcome_label": "노팅엄 승",
-      "win_confidence": "LOW",
-      "predicted_home_goals": 1.36,
-      "predicted_away_goals": 1.56,
-      "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.92,
-      "total_line": 2.5,
-      "total_pick": "OVER",
-      "total_prob": 55.1,
-      "btts_prob": 58.8,
-      "summary_headline": "노팅엄 승 (41.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
-      "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 맨유 1.36골 vs 노팅엄 1.56골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.92골로 OVER 확률 55.1%, 양팀 모두 득점할 확률은 58.8%입니다.",
-        "핵심 선수 매치업: 맨유 브루노 페르난데스(7골 4도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
-      ],
-      "factors": [
-        {
-          "label": "시즌 xG 공수 효율",
-          "home_score": 26.5,
-          "away_score": 43.3,
-          "weight": 0.35,
-          "summary": "맨유 xG 1.26/2.10 vs 노팅엄 1.02/1.26"
-        },
-        {
-          "label": "최근 5경기 폼",
-          "home_score": 25.0,
-          "away_score": 71.7,
-          "weight": 0.25,
-          "summary": "맨유 최근 1.5득/2.5실 vs 노팅엄 2.0득/1.5실"
-        },
-        {
-          "label": "핵심 공격수/미드필더",
-          "home_score": 70.9,
-          "away_score": 53.5,
-          "weight": 0.2,
-          "summary": "브루노 페르난데스(7골) vs 모건 깁스-화이트(3골)"
-        },
-        {
-          "label": "상대 전적 상성",
-          "home_score": 15.0,
-          "away_score": 85.0,
-          "weight": 0.1,
-          "summary": "맞대결 맨유 0승 0무 1패 (평균 3.0골)"
-        },
-        {
-          "label": "홈/원정 경기력",
-          "home_score": 63.8,
-          "away_score": 60.0,
-          "weight": 0.1,
-          "summary": "맨유 홈 3승2무3패 vs 노팅엄 원정 4승1무3패"
-        }
-      ]
-    },
-    "actual_outcome": null,
-    "actual_total_goals": null,
-    "ai_win_correct": null,
-    "ai_total_correct": null,
-    "total_goal_error": null
-  },
-  {
-    "game": {
-      "game_id": "ENG1-401878735",
-      "date": "2026-12-28",
-      "time": "04:00",
-      "arena": "Selhurst Park",
-      "season": "2026-2027",
-      "season_id": "2026-27",
-      "stage": "REGULAR",
-      "status": "SCHEDULED",
-      "home_code": "CRY",
-      "away_code": "ARS",
-      "total_line": 2.5,
-      "actual_home_score": null,
-      "actual_away_score": null
-    },
-    "home_team": {
-      "code": "CRY",
-      "name": "크리스탈 팰리스",
-      "short_name": "팰리스",
-      "city": "런던",
-      "primary_color": "#1B458F",
-      "secondary_color": "#C4122E",
-      "rank": 19,
-      "played": 16,
-      "wins": 3,
-      "draws": 3,
-      "losses": 10,
-      "points": 12,
-      "win_pct": 0.188,
-      "home_wins": 2,
-      "home_draws": 4,
-      "home_losses": 2,
-      "away_wins": 1,
-      "away_draws": 3,
-      "away_losses": 4,
-      "avg_scored": 1.38,
-      "avg_conceded": 2.38,
-      "xg_for": 1.32,
-      "xg_against": 2.28,
-      "streak": "1승",
-      "recent_games": [
-        {
-          "date": "2026-12-20",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 7,
-          "possession_pct": 47.1
-        },
-        {
-          "date": "2026-12-14",
-          "opponent_code": "MUN",
-          "opponent_name": "맨유",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 9,
-          "possession_pct": 36.0
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "CRY-ESPN-1",
-          "name": "장-필리프 마테타",
-          "position": "FW",
-          "goals": 5,
-          "assists": 0,
-          "xg_per90": 0.54,
-          "rating": 7.1,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "CRY-ESPN-2",
-          "name": "예레미 피노",
-          "position": "MF",
-          "goals": 3,
-          "assists": 3,
-          "xg_per90": 0.17,
-          "rating": 7.1,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "CRY-ESPN-3",
-          "name": "Darío Osorio",
-          "position": "MF",
-          "goals": 2,
-          "assists": 3,
-          "xg_per90": 0.19,
-          "rating": 6.9,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "away_team": {
-      "code": "ARS",
-      "name": "아스널 FC",
-      "short_name": "아스널",
-      "city": "런던",
-      "primary_color": "#EF0107",
-      "secondary_color": "#063672",
-      "rank": 1,
-      "played": 16,
-      "wins": 11,
-      "draws": 4,
-      "losses": 1,
-      "points": 37,
-      "win_pct": 0.688,
-      "home_wins": 6,
-      "home_draws": 2,
-      "home_losses": 0,
-      "away_wins": 5,
-      "away_draws": 1,
-      "away_losses": 2,
-      "avg_scored": 1.75,
-      "avg_conceded": 0.88,
-      "xg_for": 1.68,
-      "xg_against": 0.84,
-      "streak": "3연승",
-      "recent_games": [
-        {
-          "date": "2026-12-21",
-          "opponent_code": "MUN",
-          "opponent_name": "맨유",
-          "is_home": true,
-          "scored": 3,
-          "conceded": 2,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 11,
-          "possession_pct": 49.1
-        },
-        {
-          "date": "2026-12-13",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": true,
-          "scored": 4,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 8,
-          "total_shots": 13,
-          "possession_pct": 53.9
-        },
-        {
-          "date": "2026-12-07",
-          "opponent_code": "TOT",
-          "opponent_name": "토트넘",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 10,
-          "possession_pct": 61.1
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "ARS-ESPN-1",
-          "name": "카이 하베르츠",
-          "position": "FW",
-          "goals": 6,
-          "assists": 1,
-          "xg_per90": 0.32,
-          "rating": 7.3,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "ARS-ESPN-2",
-          "name": "마르틴 외데고르",
-          "position": "MF",
-          "goals": 5,
-          "assists": 1,
-          "xg_per90": 0.27,
-          "rating": 7.2,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "ARS-ESPN-3",
-          "name": "데클란 라이스",
-          "position": "MF",
-          "goals": 0,
-          "assists": 6,
-          "xg_per90": 0.0,
-          "rating": 6.9,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "h2h": {
-      "home_code": "CRY",
-      "away_code": "ARS",
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 1,
-      "avg_total_goals": 3.0,
-      "recent_meetings": [
-        {
-          "date": "2026-03-10",
-          "home_code": "CRY",
-          "away_code": "ARS",
-          "home_score": 1,
-          "away_score": 2,
-          "season_id": "2026-27",
-          "stage": "REGULAR"
-        }
-      ]
-    },
-    "prediction": {
-      "home_win_prob": 29.7,
-      "draw_prob": 24.7,
-      "away_win_prob": 45.6,
-      "predicted_outcome": "AWAY",
-      "predicted_outcome_label": "아스널 승",
-      "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.33,
-      "predicted_away_goals": 1.7,
-      "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 3.03,
-      "total_line": 2.5,
-      "total_pick": "OVER",
-      "total_prob": 57.5,
-      "btts_prob": 60.2,
-      "summary_headline": "아스널 승 (45.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
-      "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.33골 vs 아스널 1.70골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.03골로 OVER 확률 57.5%, 양팀 모두 득점할 확률은 60.2%입니다.",
-        "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 아스널 카이 하베르츠(6골 1도움)."
-      ],
-      "factors": [
-        {
-          "label": "시즌 xG 공수 효율",
-          "home_score": 23.1,
-          "away_score": 73.5,
-          "weight": 0.35,
-          "summary": "팰리스 xG 1.32/2.28 vs 아스널 1.68/0.84"
-        },
-        {
-          "label": "최근 5경기 폼",
-          "home_score": 71.7,
-          "away_score": 79.4,
-          "weight": 0.25,
-          "summary": "팰리스 최근 2.0득/1.5실 vs 아스널 2.7득/1.3실"
-        },
-        {
-          "label": "핵심 공격수/미드필더",
-          "home_score": 51.0,
-          "away_score": 58.5,
-          "weight": 0.2,
-          "summary": "장-필리프 마테타(5골) vs 카이 하베르츠(6골)"
-        },
-        {
-          "label": "상대 전적 상성",
-          "home_score": 15.0,
-          "away_score": 85.0,
-          "weight": 0.1,
-          "summary": "맞대결 팰리스 0승 0무 1패 (평균 3.0골)"
-        },
-        {
-          "label": "홈/원정 경기력",
-          "home_score": 57.5,
-          "away_score": 66.2,
-          "weight": 0.1,
-          "summary": "팰리스 홈 2승4무2패 vs 아스널 원정 5승1무2패"
-        }
-      ]
-    },
-    "actual_outcome": null,
-    "actual_total_goals": null,
-    "ai_win_correct": null,
-    "ai_total_correct": null,
-    "total_goal_error": null
-  },
-  {
-    "game": {
       "game_id": "ENG1-401879186",
       "date": "2026-12-30",
       "time": "04:30",
@@ -960,20 +82,6 @@
           "shots_on_target": 6,
           "total_shots": 21,
           "possession_pct": 79.6
-        },
-        {
-          "date": "2026-12-07",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 38.9
         }
       ],
       "key_players": [
@@ -1143,24 +251,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 19.9,
+      "home_win_prob": 20.4,
       "draw_prob": 25.8,
-      "away_win_prob": 54.3,
+      "away_win_prob": 53.8,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브라이튼 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 0.88,
+      "predicted_home_goals": 0.9,
       "predicted_away_goals": 1.64,
       "predicted_score_text": "0 : 1",
-      "predicted_total_goals": 2.51,
+      "predicted_total_goals": 2.54,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 54.8,
-      "btts_prob": 47.3,
-      "summary_headline": "브라이튼 승 (54.3%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+      "total_prob": 54.2,
+      "btts_prob": 48.1,
+      "summary_headline": "브라이튼 승 (53.8%) · 예상 스코어 0 : 1 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 토트넘 0.88골 vs 브라이튼 1.64골로 가장 유력한 스코어는 0 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.51골로 UNDER 확률 54.8%, 양팀 모두 득점할 확률은 47.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 토트넘 0.90골 vs 브라이튼 1.64골로 가장 유력한 스코어는 0 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.54골로 UNDER 확률 54.2%, 양팀 모두 득점할 확률은 48.1%입니다.",
         "핵심 선수 매치업: 토트넘 제임스 매디슨(5골 0도움) vs 브라이튼 파스칼 그로스(6골 4도움)."
       ],
       "factors": [
@@ -1176,7 +284,7 @@
           "home_score": 48.3,
           "away_score": 95.0,
           "weight": 0.25,
-          "summary": "토트넘 최근 0.8득/1.2실 vs 브라이튼 3.3득/0.3실"
+          "summary": "토트넘 최근 0.7득/1.3실 vs 브라이튼 3.3득/0.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -1230,7 +338,7 @@
       "city": "헐",
       "primary_color": "#F5A12D",
       "secondary_color": "#111111",
-      "rank": 8,
+      "rank": 9,
       "played": 17,
       "wins": 6,
       "draws": 7,
@@ -1459,24 +567,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 35.6,
-      "draw_prob": 30.0,
-      "away_win_prob": 34.4,
+      "home_win_prob": 35.9,
+      "draw_prob": 29.9,
+      "away_win_prob": 34.2,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "헐 시티 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.14,
+      "predicted_home_goals": 1.15,
       "predicted_away_goals": 1.12,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.26,
+      "predicted_total_goals": 2.27,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 61.4,
-      "btts_prob": 46.1,
-      "summary_headline": "헐 시티 승 (35.6%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 61.1,
+      "btts_prob": 46.3,
+      "summary_headline": "헐 시티 승 (35.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.14골 vs 리즈 1.12골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.26골로 UNDER 확률 61.4%, 양팀 모두 득점할 확률은 46.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.15골 vs 리즈 1.12골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.27골로 UNDER 확률 61.1%, 양팀 모두 득점할 확률은 46.3%입니다.",
         "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 리즈 도미닉 칼버트-르윈(9골 2도움)."
       ],
       "factors": [
@@ -1606,20 +714,6 @@
           "shots_on_target": 3,
           "total_shots": 13,
           "possession_pct": 54.3
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "FUL",
-          "opponent_name": "풀럼",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 20,
-          "possession_pct": 48.8
         }
       ],
       "key_players": [
@@ -1789,24 +883,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 26.6,
-      "draw_prob": 24.7,
-      "away_win_prob": 48.7,
+      "home_win_prob": 26.5,
+      "draw_prob": 24.9,
+      "away_win_prob": 48.6,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "맨시티 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.22,
-      "predicted_away_goals": 1.73,
+      "predicted_home_goals": 1.2,
+      "predicted_away_goals": 1.71,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.95,
+      "predicted_total_goals": 2.9,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 55.8,
-      "btts_prob": 58.1,
-      "summary_headline": "맨시티 승 (48.7%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 54.6,
+      "btts_prob": 57.2,
+      "summary_headline": "맨시티 승 (48.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.22골 vs 맨시티 1.73골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.95골로 OVER 확률 55.8%, 양팀 모두 득점할 확률은 58.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.20골 vs 맨시티 1.71골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.90골로 OVER 확률 54.6%, 양팀 모두 득점할 확률은 57.2%입니다.",
         "핵심 선수 매치업: 에버튼 티에르노 바리(7골 2도움) vs 맨시티 엘링 홀란드(16골 1도움)."
       ],
       "factors": [
@@ -1819,10 +913,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 30.8,
+          "home_score": 25.0,
           "away_score": 79.4,
           "weight": 0.25,
-          "summary": "에버튼 최근 1.0득/2.0실 vs 맨시티 2.3득/1.7실"
+          "summary": "에버튼 최근 0.7득/2.0실 vs 맨시티 2.3득/1.7실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -1877,12 +971,12 @@
       "primary_color": "#27A9E1",
       "secondary_color": "#0A2240",
       "rank": 16,
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 1,
-      "losses": 10,
+      "losses": 11,
       "points": 16,
-      "win_pct": 0.312,
+      "win_pct": 0.294,
       "home_wins": 3,
       "home_draws": 0,
       "home_losses": 4,
@@ -1890,11 +984,25 @@
       "away_draws": 0,
       "away_losses": 6,
       "avg_scored": 1.06,
-      "avg_conceded": 2.12,
+      "avg_conceded": 2.18,
       "xg_for": 1.02,
-      "xg_against": 2.04,
+      "xg_against": 2.09,
       "streak": "1패",
       "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "CHE",
+          "opponent_name": "첼시",
+          "is_home": true,
+          "scored": 1,
+          "conceded": 3,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 11,
+          "possession_pct": 28.1
+        },
         {
           "date": "2026-12-20",
           "opponent_code": "BOU",
@@ -2091,40 +1199,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 24.9,
-      "draw_prob": 25.7,
-      "away_win_prob": 49.4,
+      "home_win_prob": 24.3,
+      "draw_prob": 25.2,
+      "away_win_prob": 50.5,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브렌트포드 승",
       "win_confidence": "MEDIUM",
       "predicted_home_goals": 1.09,
-      "predicted_away_goals": 1.64,
+      "predicted_away_goals": 1.69,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.73,
+      "predicted_total_goals": 2.78,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 50.6,
-      "btts_prob": 53.7,
-      "summary_headline": "브렌트포드 승 (49.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 51.7,
+      "btts_prob": 54.3,
+      "summary_headline": "브렌트포드 승 (50.5%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.09골 vs 브렌트포드 1.64골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.73골로 OVER 확률 50.6%, 양팀 모두 득점할 확률은 53.7%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.09골 vs 브렌트포드 1.69골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.78골로 OVER 확률 51.7%, 양팀 모두 득점할 확률은 54.3%입니다.",
         "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
-          "home_score": 21.4,
+          "home_score": 20.0,
           "away_score": 69.0,
           "weight": 0.35,
-          "summary": "코벤트리 xG 1.02/2.04 vs 브렌트포드 1.64/0.96"
+          "summary": "코벤트리 xG 1.02/2.09 vs 브렌트포드 1.64/0.96"
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 36.7,
+          "home_score": 32.8,
           "away_score": 56.1,
           "weight": 0.25,
-          "summary": "코벤트리 최근 0.5득/3.5실 vs 브렌트포드 1.0득/1.3실"
+          "summary": "코벤트리 최근 0.7득/3.3실 vs 브렌트포드 1.0득/1.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -2178,7 +1286,7 @@
       "city": "뉴캐슬",
       "primary_color": "#241F20",
       "secondary_color": "#41B6E6",
-      "rank": 9,
+      "rank": 10,
       "played": 17,
       "wins": 7,
       "draws": 4,
@@ -2238,20 +1346,6 @@
           "shots_on_target": 3,
           "total_shots": 12,
           "possession_pct": 51.0
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 1,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 20,
-          "possession_pct": 69.0
         }
       ],
       "key_players": [
@@ -2301,24 +1395,38 @@
       "primary_color": "#DD0000",
       "secondary_color": "#1E293B",
       "rank": 13,
-      "played": 16,
+      "played": 17,
       "wins": 4,
       "draws": 6,
-      "losses": 6,
+      "losses": 7,
       "points": 18,
-      "win_pct": 0.25,
+      "win_pct": 0.235,
       "home_wins": 5,
       "home_draws": 2,
       "home_losses": 1,
       "away_wins": 4,
       "away_draws": 1,
       "away_losses": 3,
-      "avg_scored": 1.06,
-      "avg_conceded": 1.31,
-      "xg_for": 1.02,
-      "xg_against": 1.26,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.35,
+      "xg_for": 0.96,
+      "xg_against": 1.3,
       "streak": "2연승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "MUN",
+          "opponent_name": "맨유",
+          "is_home": false,
+          "scored": 0,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 13,
+          "possession_pct": 44.9
+        },
         {
           "date": "2026-12-20",
           "opponent_code": "EVE",
@@ -2407,40 +1515,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 42.5,
-      "draw_prob": 26.5,
-      "away_win_prob": 31.0,
+      "home_win_prob": 47.5,
+      "draw_prob": 25.7,
+      "away_win_prob": 26.8,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "뉴캐슬 승",
-      "win_confidence": "LOW",
-      "predicted_home_goals": 1.5,
-      "predicted_away_goals": 1.24,
+      "win_confidence": "MEDIUM",
+      "predicted_home_goals": 1.62,
+      "predicted_away_goals": 1.16,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.74,
+      "predicted_total_goals": 2.78,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 50.7,
-      "btts_prob": 55.3,
-      "summary_headline": "뉴캐슬 승 (42.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 51.8,
+      "btts_prob": 55.2,
+      "summary_headline": "뉴캐슬 승 (47.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.50골 vs 노팅엄 1.24골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.74골로 OVER 확률 50.7%, 양팀 모두 득점할 확률은 55.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.62골 vs 노팅엄 1.16골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.78골로 OVER 확률 51.8%, 양팀 모두 득점할 확률은 55.2%입니다.",
         "핵심 선수 매치업: 뉴캐슬 하비 반스(8골 3도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
           "home_score": 54.8,
-          "away_score": 43.3,
+          "away_score": 40.5,
           "weight": 0.35,
-          "summary": "뉴캐슬 xG 1.47/1.30 vs 노팅엄 1.02/1.26"
+          "summary": "뉴캐슬 xG 1.47/1.30 vs 노팅엄 0.96/1.30"
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 60.0,
-          "away_score": 71.7,
+          "home_score": 71.7,
+          "away_score": 56.1,
           "weight": 0.25,
-          "summary": "뉴캐슬 최근 2.0득/1.0실 vs 노팅엄 2.0득/1.5실"
+          "summary": "뉴캐슬 최근 2.7득/1.0실 vs 노팅엄 1.3득/1.7실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -2494,25 +1602,39 @@
       "city": "맨체스터",
       "primary_color": "#DA291C",
       "secondary_color": "#FBE122",
-      "rank": 20,
-      "played": 16,
-      "wins": 2,
+      "rank": 17,
+      "played": 17,
+      "wins": 3,
       "draws": 5,
       "losses": 9,
-      "points": 11,
-      "win_pct": 0.125,
+      "points": 14,
+      "win_pct": 0.176,
       "home_wins": 3,
       "home_draws": 2,
       "home_losses": 3,
       "away_wins": 3,
       "away_draws": 2,
       "away_losses": 3,
-      "avg_scored": 1.31,
-      "avg_conceded": 2.19,
-      "xg_for": 1.26,
-      "xg_against": 2.1,
+      "avg_scored": 1.35,
+      "avg_conceded": 2.06,
+      "xg_for": 1.3,
+      "xg_against": 1.98,
       "streak": "1승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "NFO",
+          "opponent_name": "노팅엄",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 16,
+          "possession_pct": 55.1
+        },
         {
           "date": "2026-12-21",
           "opponent_code": "ARS",
@@ -2648,20 +1770,6 @@
           "shots_on_target": 3,
           "total_shots": 13,
           "possession_pct": 43.3
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "NEW",
-          "opponent_name": "뉴캐슬",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 5,
-          "possession_pct": 31.0
         }
       ],
       "key_players": [
@@ -2723,40 +1831,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 32.4,
+      "home_win_prob": 36.5,
       "draw_prob": 26.1,
-      "away_win_prob": 41.5,
+      "away_win_prob": 37.4,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "선덜랜드 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.31,
-      "predicted_away_goals": 1.52,
+      "predicted_home_goals": 1.41,
+      "predicted_away_goals": 1.43,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.83,
+      "predicted_total_goals": 2.84,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 53.0,
-      "btts_prob": 57.2,
-      "summary_headline": "선덜랜드 승 (41.5%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 53.2,
+      "btts_prob": 57.6,
+      "summary_headline": "선덜랜드 승 (37.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 맨유 1.31골 vs 선덜랜드 1.52골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.83골로 OVER 확률 53.0%, 양팀 모두 득점할 확률은 57.2%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 맨유 1.41골 vs 선덜랜드 1.43골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.84골로 OVER 확률 53.2%, 양팀 모두 득점할 확률은 57.6%입니다.",
         "핵심 선수 매치업: 맨유 브루노 페르난데스(7골 4도움) vs 선덜랜드 엔조 르 페(3골 1도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
-          "home_score": 26.5,
+          "home_score": 31.0,
           "away_score": 35.7,
           "weight": 0.35,
-          "summary": "맨유 xG 1.26/2.10 vs 선덜랜드 0.90/1.41"
+          "summary": "맨유 xG 1.30/1.98 vs 선덜랜드 0.90/1.41"
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 25.0,
-          "away_score": 71.7,
+          "home_score": 48.3,
+          "away_score": 63.9,
           "weight": 0.25,
-          "summary": "맨유 최근 1.5득/2.5실 vs 선덜랜드 1.8득/1.0실"
+          "summary": "맨유 최근 1.7득/1.7실 vs 선덜랜드 2.0득/1.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -2810,7 +1918,7 @@
       "city": "런던",
       "primary_color": "#111111",
       "secondary_color": "#CC0000",
-      "rank": 17,
+      "rank": 18,
       "played": 17,
       "wins": 2,
       "draws": 7,
@@ -2870,20 +1978,6 @@
           "shots_on_target": 7,
           "total_shots": 23,
           "possession_pct": 52.5
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "EVE",
-          "opponent_name": "에버튼",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 15,
-          "possession_pct": 51.2
         }
       ],
       "key_players": [
@@ -2933,24 +2027,38 @@
       "primary_color": "#EF0107",
       "secondary_color": "#063672",
       "rank": 1,
-      "played": 16,
+      "played": 17,
       "wins": 11,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
-      "points": 37,
-      "win_pct": 0.688,
+      "points": 38,
+      "win_pct": 0.647,
       "home_wins": 6,
       "home_draws": 2,
       "home_losses": 0,
       "away_wins": 5,
       "away_draws": 1,
       "away_losses": 2,
-      "avg_scored": 1.75,
+      "avg_scored": 1.71,
       "avg_conceded": 0.88,
-      "xg_for": 1.68,
+      "xg_for": 1.64,
       "xg_against": 0.84,
       "streak": "3연승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "CRY",
+          "opponent_name": "팰리스",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 7,
+          "total_shots": 9,
+          "possession_pct": 66.5
+        },
         {
           "date": "2026-12-21",
           "opponent_code": "MUN",
@@ -2978,20 +2086,6 @@
           "shots_on_target": 8,
           "total_shots": 13,
           "possession_pct": 53.9
-        },
-        {
-          "date": "2026-12-07",
-          "opponent_code": "TOT",
-          "opponent_name": "토트넘",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 10,
-          "possession_pct": 61.1
         }
       ],
       "key_players": [
@@ -3053,40 +2147,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 19.7,
-      "draw_prob": 23.9,
-      "away_win_prob": 56.4,
+      "home_win_prob": 19.3,
+      "draw_prob": 24.1,
+      "away_win_prob": 56.6,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "아스널 승",
       "win_confidence": "HIGH",
-      "predicted_home_goals": 0.97,
-      "predicted_away_goals": 1.82,
+      "predicted_home_goals": 0.94,
+      "predicted_away_goals": 1.8,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.79,
+      "predicted_total_goals": 2.74,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 52.1,
-      "btts_prob": 52.3,
-      "summary_headline": "아스널 승 (56.4%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 50.7,
+      "btts_prob": 51.0,
+      "summary_headline": "아스널 승 (56.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.97골 vs 아스널 1.82골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.79골로 OVER 확률 52.1%, 양팀 모두 득점할 확률은 52.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.94골 vs 아스널 1.80골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.74골로 OVER 확률 50.7%, 양팀 모두 득점할 확률은 51.0%입니다.",
         "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 아스널 카이 하베르츠(6골 1도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
           "home_score": 30.7,
-          "away_score": 73.5,
+          "away_score": 72.4,
           "weight": 0.35,
-          "summary": "풀럼 xG 0.84/1.53 vs 아스널 1.68/0.84"
+          "summary": "풀럼 xG 0.84/1.53 vs 아스널 1.64/0.84"
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 30.8,
+          "home_score": 25.0,
           "away_score": 79.4,
           "weight": 0.25,
-          "summary": "풀럼 최근 0.5득/2.8실 vs 아스널 2.7득/1.3실"
+          "summary": "풀럼 최근 0.0득/3.0실 vs 아스널 2.7득/1.3실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -3141,24 +2235,38 @@
       "primary_color": "#1B458F",
       "secondary_color": "#C4122E",
       "rank": 19,
-      "played": 16,
+      "played": 17,
       "wins": 3,
-      "draws": 3,
+      "draws": 4,
       "losses": 10,
-      "points": 12,
-      "win_pct": 0.188,
+      "points": 13,
+      "win_pct": 0.176,
       "home_wins": 2,
       "home_draws": 4,
       "home_losses": 2,
       "away_wins": 1,
       "away_draws": 3,
       "away_losses": 4,
-      "avg_scored": 1.38,
-      "avg_conceded": 2.38,
-      "xg_for": 1.32,
-      "xg_against": 2.28,
+      "avg_scored": 1.35,
+      "avg_conceded": 2.29,
+      "xg_for": 1.3,
+      "xg_against": 2.2,
       "streak": "1승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "ARS",
+          "opponent_name": "아스널",
+          "is_home": true,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 1,
+          "total_shots": 6,
+          "possession_pct": 33.5
+        },
         {
           "date": "2026-12-20",
           "opponent_code": "SUN",
@@ -3355,40 +2463,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 39.6,
-      "draw_prob": 25.8,
-      "away_win_prob": 34.6,
+      "home_win_prob": 40.1,
+      "draw_prob": 26.1,
+      "away_win_prob": 33.8,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "팰리스 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.51,
-      "predicted_away_goals": 1.39,
+      "predicted_home_goals": 1.49,
+      "predicted_away_goals": 1.34,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.9,
+      "predicted_total_goals": 2.83,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 54.6,
-      "btts_prob": 58.6,
-      "summary_headline": "팰리스 승 (39.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 52.9,
+      "btts_prob": 57.3,
+      "summary_headline": "팰리스 승 (40.1%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.51골 vs 본머스 1.39골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.90골로 OVER 확률 54.6%, 양팀 모두 득점할 확률은 58.6%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.49골 vs 본머스 1.34골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.83골로 OVER 확률 52.9%, 양팀 모두 득점할 확률은 57.3%입니다.",
         "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 본머스 에바니우송(6골 5도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
-          "home_score": 23.1,
+          "home_score": 24.8,
           "away_score": 48.3,
           "weight": 0.35,
-          "summary": "팰리스 xG 1.32/2.28 vs 본머스 1.24/1.30"
+          "summary": "팰리스 xG 1.30/2.20 vs 본머스 1.24/1.30"
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 71.7,
+          "home_score": 63.9,
           "away_score": 32.8,
           "weight": 0.25,
-          "summary": "팰리스 최근 2.0득/1.5실 vs 본머스 0.7득/2.0실"
+          "summary": "팰리스 최근 1.7득/1.3실 vs 본머스 0.7득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -3442,7 +2550,7 @@
       "city": "입스위치",
       "primary_color": "#0033A0",
       "secondary_color": "#DE2C37",
-      "rank": 18,
+      "rank": 20,
       "played": 17,
       "wins": 3,
       "draws": 4,
@@ -3550,25 +2658,39 @@
       "city": "런던",
       "primary_color": "#034694",
       "secondary_color": "#DBA111",
-      "rank": 10,
-      "played": 16,
-      "wins": 7,
+      "rank": 8,
+      "played": 17,
+      "wins": 8,
       "draws": 2,
       "losses": 7,
-      "points": 23,
-      "win_pct": 0.438,
+      "points": 26,
+      "win_pct": 0.471,
       "home_wins": 6,
       "home_draws": 2,
       "home_losses": 0,
       "away_wins": 4,
       "away_draws": 1,
       "away_losses": 3,
-      "avg_scored": 1.88,
-      "avg_conceded": 1.81,
-      "xg_for": 1.8,
-      "xg_against": 1.74,
+      "avg_scored": 1.94,
+      "avg_conceded": 1.76,
+      "xg_for": 1.86,
+      "xg_against": 1.69,
       "streak": "4연승",
       "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "COV",
+          "opponent_name": "코벤트리",
+          "is_home": false,
+          "scored": 3,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 13,
+          "possession_pct": 71.9
+        },
         {
           "date": "2026-12-22",
           "opponent_code": "AVL",
@@ -3657,40 +2779,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 28.2,
-      "draw_prob": 24.9,
-      "away_win_prob": 46.9,
+      "home_win_prob": 25.7,
+      "draw_prob": 24.3,
+      "away_win_prob": 50.0,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "첼시 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.27,
-      "predicted_away_goals": 1.7,
+      "predicted_home_goals": 1.22,
+      "predicted_away_goals": 1.78,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.96,
+      "predicted_total_goals": 3.0,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 56.0,
-      "btts_prob": 58.7,
-      "summary_headline": "첼시 승 (46.9%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 56.9,
+      "btts_prob": 58.6,
+      "summary_headline": "첼시 승 (50.0%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.27골 vs 첼시 1.70골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.96골로 OVER 확률 56.0%, 양팀 모두 득점할 확률은 58.7%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.22골 vs 첼시 1.78골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.00골로 OVER 확률 56.9%, 양팀 모두 득점할 확률은 58.6%입니다.",
         "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 첼시 모건 로저스(6골 2도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
           "home_score": 23.1,
-          "away_score": 51.7,
+          "away_score": 54.8,
           "weight": 0.35,
-          "summary": "입스위치 xG 1.02/1.98 vs 첼시 1.80/1.74"
+          "summary": "입스위치 xG 1.02/1.98 vs 첼시 1.86/1.69"
         },
         {
           "label": "최근 5경기 폼",
           "home_score": 32.8,
-          "away_score": 36.7,
+          "away_score": 56.1,
           "weight": 0.25,
-          "summary": "입스위치 최근 0.0득/2.3실 vs 첼시 1.5득/2.5실"
+          "summary": "입스위치 최근 0.0득/2.3실 vs 첼시 2.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -3720,6 +2842,1586 @@
     "ai_win_correct": null,
     "ai_total_correct": null,
     "total_goal_error": null
+  },
+  {
+    "game": {
+      "game_id": "ENG1-401879194",
+      "date": "2026-12-31",
+      "time": "05:15",
+      "arena": "Villa Park",
+      "season": "2026-2027",
+      "season_id": "2026-27",
+      "stage": "REGULAR",
+      "status": "SCHEDULED",
+      "home_code": "AVL",
+      "away_code": "LIV",
+      "total_line": 2.5,
+      "actual_home_score": null,
+      "actual_away_score": null
+    },
+    "home_team": {
+      "code": "AVL",
+      "name": "아스톤 빌라",
+      "short_name": "빌라",
+      "city": "버밍엄",
+      "primary_color": "#670E36",
+      "secondary_color": "#95BFE5",
+      "rank": 5,
+      "played": 17,
+      "wins": 7,
+      "draws": 7,
+      "losses": 3,
+      "points": 28,
+      "win_pct": 0.412,
+      "home_wins": 5,
+      "home_draws": 2,
+      "home_losses": 1,
+      "away_wins": 3,
+      "away_draws": 1,
+      "away_losses": 4,
+      "avg_scored": 1.82,
+      "avg_conceded": 1.35,
+      "xg_for": 1.75,
+      "xg_against": 1.3,
+      "streak": "1패",
+      "recent_games": [
+        {
+          "date": "2026-12-26",
+          "opponent_code": "LEE",
+          "opponent_name": "리즈",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 6,
+          "total_shots": 19,
+          "possession_pct": 58.9
+        },
+        {
+          "date": "2026-12-22",
+          "opponent_code": "CHE",
+          "opponent_name": "첼시",
+          "is_home": false,
+          "scored": 2,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 8,
+          "possession_pct": 31.9
+        },
+        {
+          "date": "2026-12-14",
+          "opponent_code": "COV",
+          "opponent_name": "코벤트리",
+          "is_home": false,
+          "scored": 6,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 8,
+          "total_shots": 17,
+          "possession_pct": 46.2
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "AVL-ESPN-1",
+          "name": "니콜라 잭슨",
+          "position": "FW",
+          "goals": 10,
+          "assists": 1,
+          "xg_per90": 0.53,
+          "rating": 7.9,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "AVL-ESPN-2",
+          "name": "알리송",
+          "position": "FW",
+          "goals": 8,
+          "assists": 0,
+          "xg_per90": 0.46,
+          "rating": 7.5,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "AVL-ESPN-3",
+          "name": "요한 만잠비",
+          "position": "MF",
+          "goals": 3,
+          "assists": 8,
+          "xg_per90": 0.19,
+          "rating": 7.5,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "away_team": {
+      "code": "LIV",
+      "name": "리버풀 FC",
+      "short_name": "리버풀",
+      "city": "리버풀",
+      "primary_color": "#C8102E",
+      "secondary_color": "#00B2A9",
+      "rank": 4,
+      "played": 17,
+      "wins": 8,
+      "draws": 6,
+      "losses": 3,
+      "points": 30,
+      "win_pct": 0.471,
+      "home_wins": 6,
+      "home_draws": 1,
+      "home_losses": 1,
+      "away_wins": 5,
+      "away_draws": 1,
+      "away_losses": 2,
+      "avg_scored": 1.41,
+      "avg_conceded": 1.0,
+      "xg_for": 1.35,
+      "xg_against": 0.96,
+      "streak": "1승",
+      "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "HUL",
+          "opponent_name": "헐 시티",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 7,
+          "total_shots": 21,
+          "possession_pct": 68.5
+        },
+        {
+          "date": "2026-12-20",
+          "opponent_code": "TOT",
+          "opponent_name": "토트넘",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 7,
+          "total_shots": 21,
+          "possession_pct": 47.0
+        },
+        {
+          "date": "2026-12-13",
+          "opponent_code": "LEE",
+          "opponent_name": "리즈",
+          "is_home": true,
+          "scored": 0,
+          "conceded": 0,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 7,
+          "total_shots": 18,
+          "possession_pct": 51.4
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "LIV-ESPN-1",
+          "name": "알렉산데르 이사크",
+          "position": "FW",
+          "goals": 7,
+          "assists": 0,
+          "xg_per90": 0.38,
+          "rating": 7.4,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "LIV-ESPN-2",
+          "name": "플로리안 비르츠",
+          "position": "MF",
+          "goals": 3,
+          "assists": 6,
+          "xg_per90": 0.15,
+          "rating": 7.3,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "LIV-ESPN-3",
+          "name": "코디 각포",
+          "position": "FW",
+          "goals": 3,
+          "assists": 3,
+          "xg_per90": 0.26,
+          "rating": 7.1,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "h2h": {
+      "home_code": "AVL",
+      "away_code": "LIV",
+      "home_wins": 0,
+      "draws": 1,
+      "away_wins": 0,
+      "avg_total_goals": 2.0,
+      "recent_meetings": [
+        {
+          "date": "2026-03-10",
+          "home_code": "AVL",
+          "away_code": "LIV",
+          "home_score": 1,
+          "away_score": 1,
+          "season_id": "2026-27",
+          "stage": "REGULAR"
+        }
+      ]
+    },
+    "prediction": {
+      "home_win_prob": 49.7,
+      "draw_prob": 25.8,
+      "away_win_prob": 24.5,
+      "predicted_outcome": "HOME",
+      "predicted_outcome_label": "빌라 승",
+      "win_confidence": "MEDIUM",
+      "predicted_home_goals": 1.63,
+      "predicted_away_goals": 1.06,
+      "predicted_score_text": "1 : 0",
+      "predicted_total_goals": 2.69,
+      "total_line": 2.5,
+      "total_pick": "UNDER",
+      "total_prob": 50.5,
+      "btts_prob": 52.6,
+      "summary_headline": "빌라 승 (49.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "deep_insights": [
+        "포아송 기대득점(xG) 시뮬레이션: 빌라 1.63골 vs 리버풀 1.06골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.69골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 52.6%입니다.",
+        "핵심 선수 매치업: 빌라 니콜라 잭슨(10골 1도움) vs 리버풀 알렉산데르 이사크(7골 0도움)."
+      ],
+      "factors": [
+        {
+          "label": "시즌 xG 공수 효율",
+          "home_score": 62.6,
+          "away_score": 60.9,
+          "weight": 0.35,
+          "summary": "빌라 xG 1.75/1.30 vs 리버풀 1.35/0.96"
+        },
+        {
+          "label": "최근 5경기 폼",
+          "home_score": 95.0,
+          "away_score": 63.9,
+          "weight": 0.25,
+          "summary": "빌라 최근 3.3득/0.0실 vs 리버풀 1.0득/0.7실"
+        },
+        {
+          "label": "핵심 공격수/미드필더",
+          "home_score": 95.6,
+          "away_score": 68.4,
+          "weight": 0.2,
+          "summary": "니콜라 잭슨(10골) vs 알렉산데르 이사크(7골)"
+        },
+        {
+          "label": "상대 전적 상성",
+          "home_score": 50.0,
+          "away_score": 50.0,
+          "weight": 0.1,
+          "summary": "맞대결 빌라 0승 1무 0패 (평균 2.0골)"
+        },
+        {
+          "label": "홈/원정 경기력",
+          "home_score": 76.2,
+          "away_score": 66.2,
+          "weight": 0.1,
+          "summary": "빌라 홈 5승2무1패 vs 리버풀 원정 5승1무2패"
+        }
+      ]
+    },
+    "actual_outcome": null,
+    "actual_total_goals": null,
+    "ai_win_correct": null,
+    "ai_total_correct": null,
+    "total_goal_error": null
+  },
+  {
+    "game": {
+      "game_id": "ENG1-401879182",
+      "date": "2027-01-02",
+      "time": "05:00",
+      "arena": "Elland Road",
+      "season": "2026-2027",
+      "season_id": "2026-27",
+      "stage": "REGULAR",
+      "status": "SCHEDULED",
+      "home_code": "LEE",
+      "away_code": "EVE",
+      "total_line": 2.5,
+      "actual_home_score": null,
+      "actual_away_score": null
+    },
+    "home_team": {
+      "code": "LEE",
+      "name": "리즈 유나이티드",
+      "short_name": "리즈",
+      "city": "리즈",
+      "primary_color": "#1D428A",
+      "secondary_color": "#FFCD00",
+      "rank": 6,
+      "played": 17,
+      "wins": 7,
+      "draws": 6,
+      "losses": 4,
+      "points": 27,
+      "win_pct": 0.412,
+      "home_wins": 2,
+      "home_draws": 2,
+      "home_losses": 4,
+      "away_wins": 1,
+      "away_draws": 3,
+      "away_losses": 4,
+      "avg_scored": 1.29,
+      "avg_conceded": 0.82,
+      "xg_for": 1.24,
+      "xg_against": 0.79,
+      "streak": "2연패",
+      "recent_games": [
+        {
+          "date": "2026-12-26",
+          "opponent_code": "AVL",
+          "opponent_name": "빌라",
+          "is_home": false,
+          "scored": 0,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 9,
+          "possession_pct": 41.1
+        },
+        {
+          "date": "2026-12-20",
+          "opponent_code": "FUL",
+          "opponent_name": "풀럼",
+          "is_home": true,
+          "scored": 3,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 7,
+          "total_shots": 15,
+          "possession_pct": 54.2
+        },
+        {
+          "date": "2026-12-13",
+          "opponent_code": "LIV",
+          "opponent_name": "리버풀",
+          "is_home": false,
+          "scored": 0,
+          "conceded": 0,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 1,
+          "total_shots": 12,
+          "possession_pct": 48.6
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "LEE-ESPN-1",
+          "name": "도미닉 칼버트-르윈",
+          "position": "FW",
+          "goals": 9,
+          "assists": 2,
+          "xg_per90": 0.45,
+          "rating": 7.8,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "LEE-ESPN-2",
+          "name": "노아 오카포르",
+          "position": "FW",
+          "goals": 4,
+          "assists": 0,
+          "xg_per90": 0.25,
+          "rating": 7.0,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "LEE-ESPN-3",
+          "name": "션 롱스태프",
+          "position": "MF",
+          "goals": 2,
+          "assists": 1,
+          "xg_per90": 0.13,
+          "rating": 6.8,
+          "form_trend": "STEADY",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "away_team": {
+      "code": "EVE",
+      "name": "에버튼 FC",
+      "short_name": "에버튼",
+      "city": "리버풀",
+      "primary_color": "#003399",
+      "secondary_color": "#F59E0B",
+      "rank": 14,
+      "played": 17,
+      "wins": 4,
+      "draws": 6,
+      "losses": 7,
+      "points": 18,
+      "win_pct": 0.235,
+      "home_wins": 2,
+      "home_draws": 3,
+      "home_losses": 3,
+      "away_wins": 1,
+      "away_draws": 3,
+      "away_losses": 4,
+      "avg_scored": 1.06,
+      "avg_conceded": 1.47,
+      "xg_for": 1.02,
+      "xg_against": 1.41,
+      "streak": "1패",
+      "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "SUN",
+          "opponent_name": "선덜랜드",
+          "is_home": true,
+          "scored": 0,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 2,
+          "total_shots": 18,
+          "possession_pct": 62.7
+        },
+        {
+          "date": "2026-12-20",
+          "opponent_code": "NFO",
+          "opponent_name": "노팅엄",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 8,
+          "possession_pct": 53.0
+        },
+        {
+          "date": "2026-12-13",
+          "opponent_code": "BHA",
+          "opponent_name": "브라이튼",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 13,
+          "possession_pct": 54.3
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "EVE-ESPN-1",
+          "name": "티에르노 바리",
+          "position": "FW",
+          "goals": 7,
+          "assists": 2,
+          "xg_per90": 0.35,
+          "rating": 7.5,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "EVE-ESPN-2",
+          "name": "키어넌 듀스버리-홀",
+          "position": "MF",
+          "goals": 4,
+          "assists": 1,
+          "xg_per90": 0.2,
+          "rating": 7.0,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "EVE-ESPN-3",
+          "name": "Harrison Armstrong",
+          "position": "MF",
+          "goals": 1,
+          "assists": 1,
+          "xg_per90": 0.05,
+          "rating": 6.6,
+          "form_trend": "STEADY",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "h2h": {
+      "home_code": "LEE",
+      "away_code": "EVE",
+      "home_wins": 0,
+      "draws": 1,
+      "away_wins": 0,
+      "avg_total_goals": 2.0,
+      "recent_meetings": [
+        {
+          "date": "2026-03-10",
+          "home_code": "LEE",
+          "away_code": "EVE",
+          "home_score": 1,
+          "away_score": 1,
+          "season_id": "2026-27",
+          "stage": "REGULAR"
+        }
+      ]
+    },
+    "prediction": {
+      "home_win_prob": 47.1,
+      "draw_prob": 28.3,
+      "away_win_prob": 24.6,
+      "predicted_outcome": "HOME",
+      "predicted_outcome_label": "리즈 승",
+      "win_confidence": "MEDIUM",
+      "predicted_home_goals": 1.42,
+      "predicted_away_goals": 0.94,
+      "predicted_score_text": "1 : 0",
+      "predicted_total_goals": 2.36,
+      "total_line": 2.5,
+      "total_pick": "UNDER",
+      "total_prob": 58.9,
+      "btts_prob": 46.3,
+      "summary_headline": "리즈 승 (47.1%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "deep_insights": [
+        "포아송 기대득점(xG) 시뮬레이션: 리즈 1.42골 vs 에버튼 0.94골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.36골로 UNDER 확률 58.9%, 양팀 모두 득점할 확률은 46.3%입니다.",
+        "핵심 선수 매치업: 리즈 도미닉 칼버트-르윈(9골 2도움) vs 에버튼 티에르노 바리(7골 2도움)."
+      ],
+      "factors": [
+        {
+          "label": "시즌 xG 공수 효율",
+          "home_score": 62.6,
+          "away_score": 39.1,
+          "weight": 0.35,
+          "summary": "리즈 xG 1.24/0.79 vs 에버튼 1.02/1.41"
+        },
+        {
+          "label": "최근 5경기 폼",
+          "home_score": 56.1,
+          "away_score": 25.0,
+          "weight": 0.25,
+          "summary": "리즈 최근 1.0득/0.7실 vs 에버튼 0.7득/2.0실"
+        },
+        {
+          "label": "핵심 공격수/미드필더",
+          "home_score": 57.0,
+          "away_score": 44.8,
+          "weight": 0.2,
+          "summary": "도미닉 칼버트-르윈(9골) vs 티에르노 바리(7골)"
+        },
+        {
+          "label": "상대 전적 상성",
+          "home_score": 50.0,
+          "away_score": 50.0,
+          "weight": 0.1,
+          "summary": "맞대결 리즈 0승 1무 0패 (평균 2.0골)"
+        },
+        {
+          "label": "홈/원정 경기력",
+          "home_score": 57.5,
+          "away_score": 41.2,
+          "weight": 0.1,
+          "summary": "리즈 홈 2승2무4패 vs 에버튼 원정 1승3무4패"
+        }
+      ]
+    },
+    "actual_outcome": null,
+    "actual_total_goals": null,
+    "ai_win_correct": null,
+    "ai_total_correct": null,
+    "total_goal_error": null
+  },
+  {
+    "game": {
+      "game_id": "ENG1-401878728",
+      "date": "2027-01-02",
+      "time": "21:30",
+      "arena": "American Express Stadium",
+      "season": "2026-2027",
+      "season_id": "2026-27",
+      "stage": "REGULAR",
+      "status": "SCHEDULED",
+      "home_code": "BHA",
+      "away_code": "MUN",
+      "total_line": 2.5,
+      "actual_home_score": null,
+      "actual_away_score": null
+    },
+    "home_team": {
+      "code": "BHA",
+      "name": "브라이튼 앤 호브 알비온",
+      "short_name": "브라이튼",
+      "city": "브라이튼",
+      "primary_color": "#0057B8",
+      "secondary_color": "#FFCD00",
+      "rank": 3,
+      "played": 17,
+      "wins": 10,
+      "draws": 3,
+      "losses": 4,
+      "points": 33,
+      "win_pct": 0.588,
+      "home_wins": 3,
+      "home_draws": 3,
+      "home_losses": 2,
+      "away_wins": 3,
+      "away_draws": 3,
+      "away_losses": 2,
+      "avg_scored": 2.12,
+      "avg_conceded": 0.65,
+      "xg_for": 2.04,
+      "xg_against": 0.62,
+      "streak": "1패",
+      "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "FUL",
+          "opponent_name": "풀럼",
+          "is_home": false,
+          "scored": 4,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 8,
+          "total_shots": 21,
+          "possession_pct": 50.1
+        },
+        {
+          "date": "2026-12-20",
+          "opponent_code": "IPS",
+          "opponent_name": "입스위치",
+          "is_home": true,
+          "scored": 4,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 9,
+          "total_shots": 26,
+          "possession_pct": 66.2
+        },
+        {
+          "date": "2026-12-13",
+          "opponent_code": "EVE",
+          "opponent_name": "에버튼",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 6,
+          "total_shots": 18,
+          "possession_pct": 45.7
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "BHA-ESPN-1",
+          "name": "파스칼 그로스",
+          "position": "MF",
+          "goals": 6,
+          "assists": 4,
+          "xg_per90": 0.3,
+          "rating": 7.6,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "BHA-ESPN-2",
+          "name": "디에고 고메스",
+          "position": "MF",
+          "goals": 4,
+          "assists": 4,
+          "xg_per90": 0.2,
+          "rating": 7.3,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "BHA-ESPN-3",
+          "name": "하랄람보스 코스툴라스",
+          "position": "FW",
+          "goals": 5,
+          "assists": 2,
+          "xg_per90": 0.25,
+          "rating": 7.3,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "away_team": {
+      "code": "MUN",
+      "name": "맨체스터 유나이티드",
+      "short_name": "맨유",
+      "city": "맨체스터",
+      "primary_color": "#DA291C",
+      "secondary_color": "#FBE122",
+      "rank": 17,
+      "played": 17,
+      "wins": 3,
+      "draws": 5,
+      "losses": 9,
+      "points": 14,
+      "win_pct": 0.176,
+      "home_wins": 3,
+      "home_draws": 2,
+      "home_losses": 3,
+      "away_wins": 3,
+      "away_draws": 2,
+      "away_losses": 3,
+      "avg_scored": 1.35,
+      "avg_conceded": 2.06,
+      "xg_for": 1.3,
+      "xg_against": 1.98,
+      "streak": "1승",
+      "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "NFO",
+          "opponent_name": "노팅엄",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 16,
+          "possession_pct": 55.1
+        },
+        {
+          "date": "2026-12-21",
+          "opponent_code": "ARS",
+          "opponent_name": "아스널",
+          "is_home": false,
+          "scored": 2,
+          "conceded": 3,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 6,
+          "total_shots": 16,
+          "possession_pct": 50.9
+        },
+        {
+          "date": "2026-12-14",
+          "opponent_code": "CRY",
+          "opponent_name": "팰리스",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 8,
+          "total_shots": 25,
+          "possession_pct": 64.0
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "MUN-ESPN-1",
+          "name": "브루노 페르난데스",
+          "position": "MF",
+          "goals": 7,
+          "assists": 4,
+          "xg_per90": 0.4,
+          "rating": 7.7,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "MUN-ESPN-2",
+          "name": "브라이언 음뵈모",
+          "position": "FW",
+          "goals": 5,
+          "assists": 1,
+          "xg_per90": 0.27,
+          "rating": 7.2,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "MUN-ESPN-3",
+          "name": "마테우스 쿠냐",
+          "position": "FW",
+          "goals": 3,
+          "assists": 2,
+          "xg_per90": 0.17,
+          "rating": 7.0,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "h2h": {
+      "home_code": "BHA",
+      "away_code": "MUN",
+      "home_wins": 1,
+      "draws": 0,
+      "away_wins": 0,
+      "avg_total_goals": 3.0,
+      "recent_meetings": [
+        {
+          "date": "2026-03-10",
+          "home_code": "BHA",
+          "away_code": "MUN",
+          "home_score": 2,
+          "away_score": 1,
+          "season_id": "2026-27",
+          "stage": "REGULAR"
+        }
+      ]
+    },
+    "prediction": {
+      "home_win_prob": 58.3,
+      "draw_prob": 22.4,
+      "away_win_prob": 19.3,
+      "predicted_outcome": "HOME",
+      "predicted_outcome_label": "브라이튼 승",
+      "win_confidence": "HIGH",
+      "predicted_home_goals": 1.99,
+      "predicted_away_goals": 1.05,
+      "predicted_score_text": "2 : 1",
+      "predicted_total_goals": 3.04,
+      "total_line": 2.5,
+      "total_pick": "OVER",
+      "total_prob": 57.7,
+      "btts_prob": 56.2,
+      "summary_headline": "브라이튼 승 (58.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "deep_insights": [
+        "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.99골 vs 맨유 1.05골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.04골로 OVER 확률 57.7%, 양팀 모두 득점할 확률은 56.2%입니다.",
+        "핵심 선수 매치업: 브라이튼 파스칼 그로스(6골 4도움) vs 맨유 브루노 페르난데스(7골 4도움)."
+      ],
+      "factors": [
+        {
+          "label": "시즌 xG 공수 효율",
+          "home_score": 89.8,
+          "away_score": 31.0,
+          "weight": 0.35,
+          "summary": "브라이튼 xG 2.04/0.62 vs 맨유 1.30/1.98"
+        },
+        {
+          "label": "최근 5경기 폼",
+          "home_score": 95.0,
+          "away_score": 48.3,
+          "weight": 0.25,
+          "summary": "브라이튼 최근 3.3득/0.3실 vs 맨유 1.7득/1.7실"
+        },
+        {
+          "label": "핵심 공격수/미드필더",
+          "home_score": 78.3,
+          "away_score": 70.9,
+          "weight": 0.2,
+          "summary": "파스칼 그로스(6골) vs 브루노 페르난데스(7골)"
+        },
+        {
+          "label": "상대 전적 상성",
+          "home_score": 90.0,
+          "away_score": 15.0,
+          "weight": 0.1,
+          "summary": "맞대결 브라이튼 1승 0무 0패 (평균 3.0골)"
+        },
+        {
+          "label": "홈/원정 경기력",
+          "home_score": 63.8,
+          "away_score": 53.8,
+          "weight": 0.1,
+          "summary": "브라이튼 홈 3승3무2패 vs 맨유 원정 3승2무3패"
+        }
+      ]
+    },
+    "actual_outcome": null,
+    "actual_total_goals": null,
+    "ai_win_correct": null,
+    "ai_total_correct": null,
+    "total_goal_error": null
+  },
+  {
+    "game": {
+      "game_id": "ENG1-401879195",
+      "date": "2026-12-28",
+      "time": "01:30",
+      "arena": "Old Trafford",
+      "season": "2026-2027",
+      "season_id": "2026-27",
+      "stage": "REGULAR",
+      "status": "FINISHED",
+      "home_code": "MUN",
+      "away_code": "NFO",
+      "total_line": 2.5,
+      "actual_home_score": 2,
+      "actual_away_score": 0
+    },
+    "home_team": {
+      "code": "MUN",
+      "name": "맨체스터 유나이티드",
+      "short_name": "맨유",
+      "city": "맨체스터",
+      "primary_color": "#DA291C",
+      "secondary_color": "#FBE122",
+      "rank": 17,
+      "played": 17,
+      "wins": 3,
+      "draws": 5,
+      "losses": 9,
+      "points": 14,
+      "win_pct": 0.176,
+      "home_wins": 3,
+      "home_draws": 2,
+      "home_losses": 3,
+      "away_wins": 3,
+      "away_draws": 2,
+      "away_losses": 3,
+      "avg_scored": 1.35,
+      "avg_conceded": 2.06,
+      "xg_for": 1.3,
+      "xg_against": 1.98,
+      "streak": "1승",
+      "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "NFO",
+          "opponent_name": "노팅엄",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 16,
+          "possession_pct": 55.1
+        },
+        {
+          "date": "2026-12-21",
+          "opponent_code": "ARS",
+          "opponent_name": "아스널",
+          "is_home": false,
+          "scored": 2,
+          "conceded": 3,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 6,
+          "total_shots": 16,
+          "possession_pct": 50.9
+        },
+        {
+          "date": "2026-12-14",
+          "opponent_code": "CRY",
+          "opponent_name": "팰리스",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 8,
+          "total_shots": 25,
+          "possession_pct": 64.0
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "MUN-ESPN-1",
+          "name": "브루노 페르난데스",
+          "position": "MF",
+          "goals": 7,
+          "assists": 4,
+          "xg_per90": 0.4,
+          "rating": 7.7,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "MUN-ESPN-2",
+          "name": "브라이언 음뵈모",
+          "position": "FW",
+          "goals": 5,
+          "assists": 1,
+          "xg_per90": 0.27,
+          "rating": 7.2,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "MUN-ESPN-3",
+          "name": "마테우스 쿠냐",
+          "position": "FW",
+          "goals": 3,
+          "assists": 2,
+          "xg_per90": 0.17,
+          "rating": 7.0,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "away_team": {
+      "code": "NFO",
+      "name": "노팅엄 포레스트",
+      "short_name": "노팅엄",
+      "city": "노팅엄",
+      "primary_color": "#DD0000",
+      "secondary_color": "#1E293B",
+      "rank": 13,
+      "played": 17,
+      "wins": 4,
+      "draws": 6,
+      "losses": 7,
+      "points": 18,
+      "win_pct": 0.235,
+      "home_wins": 5,
+      "home_draws": 2,
+      "home_losses": 1,
+      "away_wins": 4,
+      "away_draws": 1,
+      "away_losses": 3,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.35,
+      "xg_for": 0.96,
+      "xg_against": 1.3,
+      "streak": "2연승",
+      "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "MUN",
+          "opponent_name": "맨유",
+          "is_home": false,
+          "scored": 0,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 13,
+          "possession_pct": 44.9
+        },
+        {
+          "date": "2026-12-20",
+          "opponent_code": "EVE",
+          "opponent_name": "에버튼",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 5,
+          "total_shots": 18,
+          "possession_pct": 47.0
+        },
+        {
+          "date": "2026-12-13",
+          "opponent_code": "SUN",
+          "opponent_name": "선덜랜드",
+          "is_home": false,
+          "scored": 2,
+          "conceded": 2,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 5,
+          "total_shots": 13,
+          "possession_pct": 56.7
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "NFO-ESPN-1",
+          "name": "모건 깁스-화이트",
+          "position": "MF",
+          "goals": 3,
+          "assists": 4,
+          "xg_per90": 0.17,
+          "rating": 7.1,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "NFO-ESPN-2",
+          "name": "리암 델랍",
+          "position": "FW",
+          "goals": 5,
+          "assists": 0,
+          "xg_per90": 0.31,
+          "rating": 7.1,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "NFO-ESPN-3",
+          "name": "단 은도예",
+          "position": "FW",
+          "goals": 4,
+          "assists": 1,
+          "xg_per90": 0.23,
+          "rating": 7.0,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "h2h": {
+      "home_code": "MUN",
+      "away_code": "NFO",
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 1,
+      "avg_total_goals": 3.0,
+      "recent_meetings": [
+        {
+          "date": "2026-03-10",
+          "home_code": "MUN",
+          "away_code": "NFO",
+          "home_score": 1,
+          "away_score": 2,
+          "season_id": "2026-27",
+          "stage": "REGULAR"
+        }
+      ]
+    },
+    "prediction": {
+      "home_win_prob": 34.0,
+      "draw_prob": 25.7,
+      "away_win_prob": 40.3,
+      "predicted_outcome": "AWAY",
+      "predicted_outcome_label": "노팅엄 승",
+      "win_confidence": "LOW",
+      "predicted_home_goals": 1.38,
+      "predicted_away_goals": 1.53,
+      "predicted_score_text": "1 : 2",
+      "predicted_total_goals": 2.92,
+      "total_line": 2.5,
+      "total_pick": "OVER",
+      "total_prob": 54.9,
+      "btts_prob": 58.8,
+      "summary_headline": "노팅엄 승 (40.3%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "deep_insights": [
+        "포아송 기대득점(xG) 시뮬레이션: 맨유 1.38골 vs 노팅엄 1.53골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.92골로 OVER 확률 54.9%, 양팀 모두 득점할 확률은 58.8%입니다.",
+        "핵심 선수 매치업: 맨유 브루노 페르난데스(7골 4도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
+      ],
+      "factors": [
+        {
+          "label": "시즌 xG 공수 효율",
+          "home_score": 31.0,
+          "away_score": 40.5,
+          "weight": 0.35,
+          "summary": "맨유 xG 1.30/1.98 vs 노팅엄 0.96/1.30"
+        },
+        {
+          "label": "최근 5경기 폼",
+          "home_score": 25.0,
+          "away_score": 71.7,
+          "weight": 0.25,
+          "summary": "맨유 최근 1.5득/2.5실 vs 노팅엄 2.0득/1.5실"
+        },
+        {
+          "label": "핵심 공격수/미드필더",
+          "home_score": 70.9,
+          "away_score": 53.5,
+          "weight": 0.2,
+          "summary": "브루노 페르난데스(7골) vs 모건 깁스-화이트(3골)"
+        },
+        {
+          "label": "상대 전적 상성",
+          "home_score": 15.0,
+          "away_score": 85.0,
+          "weight": 0.1,
+          "summary": "맞대결 맨유 0승 0무 1패 (평균 3.0골)"
+        },
+        {
+          "label": "홈/원정 경기력",
+          "home_score": 63.8,
+          "away_score": 60.0,
+          "weight": 0.1,
+          "summary": "맨유 홈 3승2무3패 vs 노팅엄 원정 4승1무3패"
+        }
+      ]
+    },
+    "actual_outcome": "HOME",
+    "actual_total_goals": 2,
+    "ai_win_correct": false,
+    "ai_total_correct": false,
+    "total_goal_error": 0.92
+  },
+  {
+    "game": {
+      "game_id": "ENG1-401878735",
+      "date": "2026-12-28",
+      "time": "04:00",
+      "arena": "Selhurst Park",
+      "season": "2026-2027",
+      "season_id": "2026-27",
+      "stage": "REGULAR",
+      "status": "FINISHED",
+      "home_code": "CRY",
+      "away_code": "ARS",
+      "total_line": 2.5,
+      "actual_home_score": 1,
+      "actual_away_score": 1
+    },
+    "home_team": {
+      "code": "CRY",
+      "name": "크리스탈 팰리스",
+      "short_name": "팰리스",
+      "city": "런던",
+      "primary_color": "#1B458F",
+      "secondary_color": "#C4122E",
+      "rank": 19,
+      "played": 17,
+      "wins": 3,
+      "draws": 4,
+      "losses": 10,
+      "points": 13,
+      "win_pct": 0.176,
+      "home_wins": 2,
+      "home_draws": 4,
+      "home_losses": 2,
+      "away_wins": 1,
+      "away_draws": 3,
+      "away_losses": 4,
+      "avg_scored": 1.35,
+      "avg_conceded": 2.29,
+      "xg_for": 1.3,
+      "xg_against": 2.2,
+      "streak": "1승",
+      "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "ARS",
+          "opponent_name": "아스널",
+          "is_home": true,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 1,
+          "total_shots": 6,
+          "possession_pct": 33.5
+        },
+        {
+          "date": "2026-12-20",
+          "opponent_code": "SUN",
+          "opponent_name": "선덜랜드",
+          "is_home": false,
+          "scored": 2,
+          "conceded": 2,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 7,
+          "possession_pct": 47.1
+        },
+        {
+          "date": "2026-12-14",
+          "opponent_code": "MUN",
+          "opponent_name": "맨유",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 9,
+          "possession_pct": 36.0
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "CRY-ESPN-1",
+          "name": "장-필리프 마테타",
+          "position": "FW",
+          "goals": 5,
+          "assists": 0,
+          "xg_per90": 0.54,
+          "rating": 7.1,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "CRY-ESPN-2",
+          "name": "예레미 피노",
+          "position": "MF",
+          "goals": 3,
+          "assists": 3,
+          "xg_per90": 0.17,
+          "rating": 7.1,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "CRY-ESPN-3",
+          "name": "Darío Osorio",
+          "position": "MF",
+          "goals": 2,
+          "assists": 3,
+          "xg_per90": 0.19,
+          "rating": 6.9,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "away_team": {
+      "code": "ARS",
+      "name": "아스널 FC",
+      "short_name": "아스널",
+      "city": "런던",
+      "primary_color": "#EF0107",
+      "secondary_color": "#063672",
+      "rank": 1,
+      "played": 17,
+      "wins": 11,
+      "draws": 5,
+      "losses": 1,
+      "points": 38,
+      "win_pct": 0.647,
+      "home_wins": 6,
+      "home_draws": 2,
+      "home_losses": 0,
+      "away_wins": 5,
+      "away_draws": 1,
+      "away_losses": 2,
+      "avg_scored": 1.71,
+      "avg_conceded": 0.88,
+      "xg_for": 1.64,
+      "xg_against": 0.84,
+      "streak": "3연승",
+      "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "CRY",
+          "opponent_name": "팰리스",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 7,
+          "total_shots": 9,
+          "possession_pct": 66.5
+        },
+        {
+          "date": "2026-12-21",
+          "opponent_code": "MUN",
+          "opponent_name": "맨유",
+          "is_home": true,
+          "scored": 3,
+          "conceded": 2,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 6,
+          "total_shots": 11,
+          "possession_pct": 49.1
+        },
+        {
+          "date": "2026-12-13",
+          "opponent_code": "BOU",
+          "opponent_name": "본머스",
+          "is_home": true,
+          "scored": 4,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 8,
+          "total_shots": 13,
+          "possession_pct": 53.9
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "ARS-ESPN-1",
+          "name": "카이 하베르츠",
+          "position": "FW",
+          "goals": 6,
+          "assists": 1,
+          "xg_per90": 0.32,
+          "rating": 7.3,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "ARS-ESPN-2",
+          "name": "마르틴 외데고르",
+          "position": "MF",
+          "goals": 5,
+          "assists": 1,
+          "xg_per90": 0.27,
+          "rating": 7.2,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "ARS-ESPN-3",
+          "name": "데클란 라이스",
+          "position": "MF",
+          "goals": 0,
+          "assists": 6,
+          "xg_per90": 0.0,
+          "rating": 6.9,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "h2h": {
+      "home_code": "CRY",
+      "away_code": "ARS",
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 1,
+      "avg_total_goals": 3.0,
+      "recent_meetings": [
+        {
+          "date": "2026-03-10",
+          "home_code": "CRY",
+          "away_code": "ARS",
+          "home_score": 1,
+          "away_score": 2,
+          "season_id": "2026-27",
+          "stage": "REGULAR"
+        }
+      ]
+    },
+    "prediction": {
+      "home_win_prob": 29.7,
+      "draw_prob": 24.5,
+      "away_win_prob": 45.8,
+      "predicted_outcome": "AWAY",
+      "predicted_outcome_label": "아스널 승",
+      "win_confidence": "MEDIUM",
+      "predicted_home_goals": 1.35,
+      "predicted_away_goals": 1.73,
+      "predicted_score_text": "1 : 2",
+      "predicted_total_goals": 3.07,
+      "total_line": 2.5,
+      "total_pick": "OVER",
+      "total_prob": 58.5,
+      "btts_prob": 60.9,
+      "summary_headline": "아스널 승 (45.8%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "deep_insights": [
+        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.35골 vs 아스널 1.73골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.07골로 OVER 확률 58.5%, 양팀 모두 득점할 확률은 60.9%입니다.",
+        "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 아스널 카이 하베르츠(6골 1도움)."
+      ],
+      "factors": [
+        {
+          "label": "시즌 xG 공수 효율",
+          "home_score": 24.8,
+          "away_score": 72.4,
+          "weight": 0.35,
+          "summary": "팰리스 xG 1.30/2.20 vs 아스널 1.64/0.84"
+        },
+        {
+          "label": "최근 5경기 폼",
+          "home_score": 71.7,
+          "away_score": 95.0,
+          "weight": 0.25,
+          "summary": "팰리스 최근 2.0득/1.5실 vs 아스널 3.5득/1.5실"
+        },
+        {
+          "label": "핵심 공격수/미드필더",
+          "home_score": 51.0,
+          "away_score": 58.5,
+          "weight": 0.2,
+          "summary": "장-필리프 마테타(5골) vs 카이 하베르츠(6골)"
+        },
+        {
+          "label": "상대 전적 상성",
+          "home_score": 15.0,
+          "away_score": 85.0,
+          "weight": 0.1,
+          "summary": "맞대결 팰리스 0승 0무 1패 (평균 3.0골)"
+        },
+        {
+          "label": "홈/원정 경기력",
+          "home_score": 57.5,
+          "away_score": 66.2,
+          "weight": 0.1,
+          "summary": "팰리스 홈 2승4무2패 vs 아스널 원정 5승1무2패"
+        }
+      ]
+    },
+    "actual_outcome": "DRAW",
+    "actual_total_goals": 2,
+    "ai_win_correct": false,
+    "ai_total_correct": false,
+    "total_goal_error": 1.07
   },
   {
     "game": {
@@ -3804,20 +4506,6 @@
           "shots_on_target": 3,
           "total_shots": 13,
           "possession_pct": 54.3
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "FUL",
-          "opponent_name": "풀럼",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 20,
-          "possession_pct": 48.8
         }
       ],
       "key_players": [
@@ -3926,20 +4614,6 @@
           "shots_on_target": 3,
           "total_shots": 13,
           "possession_pct": 43.3
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "NEW",
-          "opponent_name": "뉴캐슬",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 5,
-          "possession_pct": 31.0
         }
       ],
       "key_players": [
@@ -4001,24 +4675,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 37.3,
-      "draw_prob": 27.2,
-      "away_win_prob": 35.5,
+      "home_win_prob": 40.2,
+      "draw_prob": 26.6,
+      "away_win_prob": 33.2,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "에버튼 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.35,
-      "predicted_away_goals": 1.31,
-      "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.66,
+      "predicted_home_goals": 1.45,
+      "predicted_away_goals": 1.3,
+      "predicted_score_text": "2 : 1",
+      "predicted_total_goals": 2.75,
       "total_line": 2.5,
-      "total_pick": "UNDER",
+      "total_pick": "OVER",
       "total_prob": 51.1,
-      "btts_prob": 54.3,
-      "summary_headline": "에버튼 승 (37.3%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "btts_prob": 55.8,
+      "summary_headline": "에버튼 승 (40.2%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.35골 vs 선덜랜드 1.31골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.66골로 UNDER 확률 51.1%, 양팀 모두 득점할 확률은 54.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.45골 vs 선덜랜드 1.30골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.75골로 OVER 확률 51.1%, 양팀 모두 득점할 확률은 55.8%입니다.",
         "핵심 선수 매치업: 에버튼 티에르노 바리(7골 2도움) vs 선덜랜드 엔조 르 페(3골 1도움)."
       ],
       "factors": [
@@ -4031,10 +4705,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 32.8,
-          "away_score": 63.9,
+          "home_score": 25.0,
+          "away_score": 48.3,
           "weight": 0.25,
-          "summary": "에버튼 최근 1.3득/2.0실 vs 선덜랜드 1.7득/1.3실"
+          "summary": "에버튼 최근 1.0득/2.0실 vs 선덜랜드 2.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -4062,8 +4736,8 @@
     "actual_outcome": "AWAY",
     "actual_total_goals": 2,
     "ai_win_correct": false,
-    "ai_total_correct": true,
-    "total_goal_error": 0.66
+    "ai_total_correct": false,
+    "total_goal_error": 0.75
   },
   {
     "game": {
@@ -4088,7 +4762,7 @@
       "city": "입스위치",
       "primary_color": "#0033A0",
       "secondary_color": "#DE2C37",
-      "rank": 18,
+      "rank": 20,
       "played": 17,
       "wins": 3,
       "draws": 4,
@@ -4317,24 +4991,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 25.8,
+      "home_win_prob": 26.1,
       "draw_prob": 25.0,
-      "away_win_prob": 49.2,
+      "away_win_prob": 48.9,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브렌트포드 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.16,
-      "predicted_away_goals": 1.7,
+      "predicted_home_goals": 1.18,
+      "predicted_away_goals": 1.71,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.86,
+      "predicted_total_goals": 2.89,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 53.7,
-      "btts_prob": 56.3,
-      "summary_headline": "브렌트포드 승 (49.2%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 54.3,
+      "btts_prob": 56.8,
+      "summary_headline": "브렌트포드 승 (48.9%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.16골 vs 브렌트포드 1.70골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.86골로 OVER 확률 53.7%, 양팀 모두 득점할 확률은 56.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.18골 vs 브렌트포드 1.71골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.89골로 OVER 확률 54.3%, 양팀 모두 득점할 확률은 56.8%입니다.",
         "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
       ],
       "factors": [
@@ -4379,7 +5053,323 @@
     "actual_total_goals": 0,
     "ai_win_correct": false,
     "ai_total_correct": false,
-    "total_goal_error": 2.86
+    "total_goal_error": 2.89
+  },
+  {
+    "game": {
+      "game_id": "ENG1-401878736",
+      "date": "2026-12-27",
+      "time": "23:00",
+      "arena": "Coventry Building Society Arena",
+      "season": "2026-2027",
+      "season_id": "2026-27",
+      "stage": "REGULAR",
+      "status": "FINISHED",
+      "home_code": "COV",
+      "away_code": "CHE",
+      "total_line": 2.5,
+      "actual_home_score": 1,
+      "actual_away_score": 3
+    },
+    "home_team": {
+      "code": "COV",
+      "name": "코벤트리 시티",
+      "short_name": "코벤트리",
+      "city": "코벤트리",
+      "primary_color": "#27A9E1",
+      "secondary_color": "#0A2240",
+      "rank": 16,
+      "played": 17,
+      "wins": 5,
+      "draws": 1,
+      "losses": 11,
+      "points": 16,
+      "win_pct": 0.294,
+      "home_wins": 3,
+      "home_draws": 0,
+      "home_losses": 4,
+      "away_wins": 2,
+      "away_draws": 0,
+      "away_losses": 6,
+      "avg_scored": 1.06,
+      "avg_conceded": 2.18,
+      "xg_for": 1.02,
+      "xg_against": 2.09,
+      "streak": "1패",
+      "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "CHE",
+          "opponent_name": "첼시",
+          "is_home": true,
+          "scored": 1,
+          "conceded": 3,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 11,
+          "possession_pct": 28.1
+        },
+        {
+          "date": "2026-12-20",
+          "opponent_code": "BOU",
+          "opponent_name": "본머스",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 7,
+          "possession_pct": 28.8
+        },
+        {
+          "date": "2026-12-14",
+          "opponent_code": "AVL",
+          "opponent_name": "빌라",
+          "is_home": true,
+          "scored": 0,
+          "conceded": 6,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 0,
+          "total_shots": 14,
+          "possession_pct": 53.8
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "COV-ESPN-1",
+          "name": "잭 루도니",
+          "position": "MF",
+          "goals": 4,
+          "assists": 3,
+          "xg_per90": 0.22,
+          "rating": 7.2,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "COV-ESPN-2",
+          "name": "브랜든 토마스-아산테",
+          "position": "FW",
+          "goals": 2,
+          "assists": 2,
+          "xg_per90": 0.11,
+          "rating": 6.8,
+          "form_trend": "STEADY",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "COV-ESPN-3",
+          "name": "사카모토 타츠히로",
+          "position": "MF",
+          "goals": 3,
+          "assists": 0,
+          "xg_per90": 0.22,
+          "rating": 6.8,
+          "form_trend": "STEADY",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "away_team": {
+      "code": "CHE",
+      "name": "첼시 FC",
+      "short_name": "첼시",
+      "city": "런던",
+      "primary_color": "#034694",
+      "secondary_color": "#DBA111",
+      "rank": 8,
+      "played": 17,
+      "wins": 8,
+      "draws": 2,
+      "losses": 7,
+      "points": 26,
+      "win_pct": 0.471,
+      "home_wins": 6,
+      "home_draws": 2,
+      "home_losses": 0,
+      "away_wins": 4,
+      "away_draws": 1,
+      "away_losses": 3,
+      "avg_scored": 1.94,
+      "avg_conceded": 1.76,
+      "xg_for": 1.86,
+      "xg_against": 1.69,
+      "streak": "4연승",
+      "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "COV",
+          "opponent_name": "코벤트리",
+          "is_home": false,
+          "scored": 3,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 13,
+          "possession_pct": 71.9
+        },
+        {
+          "date": "2026-12-22",
+          "opponent_code": "AVL",
+          "opponent_name": "빌라",
+          "is_home": true,
+          "scored": 0,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 5,
+          "total_shots": 19,
+          "possession_pct": 68.1
+        },
+        {
+          "date": "2026-12-13",
+          "opponent_code": "MCI",
+          "opponent_name": "맨시티",
+          "is_home": false,
+          "scored": 3,
+          "conceded": 3,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 7,
+          "possession_pct": 32.1
+        }
+      ],
+      "key_players": [
+        {
+          "player_id": "CHE-ESPN-1",
+          "name": "모건 로저스",
+          "position": "MF",
+          "goals": 6,
+          "assists": 2,
+          "xg_per90": 0.32,
+          "rating": 7.4,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "CHE-ESPN-2",
+          "name": "주앙 페드루",
+          "position": "FW",
+          "goals": 5,
+          "assists": 3,
+          "xg_per90": 0.61,
+          "rating": 7.3,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        },
+        {
+          "player_id": "CHE-ESPN-3",
+          "name": "페드루 네투",
+          "position": "FW",
+          "goals": 3,
+          "assists": 5,
+          "xg_per90": 0.16,
+          "rating": 7.2,
+          "form_trend": "HOT",
+          "status": "ACTIVE",
+          "status_reason": null
+        }
+      ]
+    },
+    "h2h": {
+      "home_code": "COV",
+      "away_code": "CHE",
+      "home_wins": 0,
+      "draws": 0,
+      "away_wins": 1,
+      "avg_total_goals": 3.0,
+      "recent_meetings": [
+        {
+          "date": "2026-03-10",
+          "home_code": "COV",
+          "away_code": "CHE",
+          "home_score": 1,
+          "away_score": 2,
+          "season_id": "2026-27",
+          "stage": "REGULAR"
+        }
+      ]
+    },
+    "prediction": {
+      "home_win_prob": 30.1,
+      "draw_prob": 23.4,
+      "away_win_prob": 46.5,
+      "predicted_outcome": "AWAY",
+      "predicted_outcome_label": "첼시 승",
+      "win_confidence": "MEDIUM",
+      "predicted_home_goals": 1.45,
+      "predicted_away_goals": 1.85,
+      "predicted_score_text": "1 : 2",
+      "predicted_total_goals": 3.31,
+      "total_line": 2.5,
+      "total_pick": "OVER",
+      "total_prob": 63.4,
+      "btts_prob": 64.7,
+      "summary_headline": "첼시 승 (46.5%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "deep_insights": [
+        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.45골 vs 첼시 1.85골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.31골로 OVER 확률 63.4%, 양팀 모두 득점할 확률은 64.7%입니다.",
+        "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 첼시 모건 로저스(6골 2도움)."
+      ],
+      "factors": [
+        {
+          "label": "시즌 xG 공수 효율",
+          "home_score": 20.0,
+          "away_score": 54.8,
+          "weight": 0.35,
+          "summary": "코벤트리 xG 1.02/2.09 vs 첼시 1.86/1.69"
+        },
+        {
+          "label": "최근 5경기 폼",
+          "home_score": 36.7,
+          "away_score": 36.7,
+          "weight": 0.25,
+          "summary": "코벤트리 최근 0.5득/3.5실 vs 첼시 1.5득/2.5실"
+        },
+        {
+          "label": "핵심 공격수/미드필더",
+          "home_score": 30.7,
+          "away_score": 70.9,
+          "weight": 0.2,
+          "summary": "잭 루도니(4골) vs 모건 로저스(6골)"
+        },
+        {
+          "label": "상대 전적 상성",
+          "home_score": 15.0,
+          "away_score": 85.0,
+          "weight": 0.1,
+          "summary": "맞대결 코벤트리 0승 0무 1패 (평균 3.0골)"
+        },
+        {
+          "label": "홈/원정 경기력",
+          "home_score": 66.4,
+          "away_score": 60.0,
+          "weight": 0.1,
+          "summary": "코벤트리 홈 3승0무4패 vs 첼시 원정 4승1무3패"
+        }
+      ]
+    },
+    "actual_outcome": "AWAY",
+    "actual_total_goals": 4,
+    "ai_win_correct": true,
+    "ai_total_correct": true,
+    "total_goal_error": 0.69
   },
   {
     "game": {
@@ -4404,7 +5394,7 @@
       "city": "런던",
       "primary_color": "#111111",
       "secondary_color": "#CC0000",
-      "rank": 17,
+      "rank": 18,
       "played": 17,
       "wins": 2,
       "draws": 7,
@@ -4464,20 +5454,6 @@
           "shots_on_target": 7,
           "total_shots": 23,
           "possession_pct": 52.5
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "EVE",
-          "opponent_name": "에버튼",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 15,
-          "possession_pct": 51.2
         }
       ],
       "key_players": [
@@ -4647,24 +5623,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 19.3,
+      "home_win_prob": 18.9,
       "draw_prob": 24.2,
-      "away_win_prob": 56.5,
+      "away_win_prob": 56.9,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "브라이튼 승",
       "win_confidence": "HIGH",
-      "predicted_home_goals": 0.94,
-      "predicted_away_goals": 1.79,
-      "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.73,
+      "predicted_home_goals": 0.92,
+      "predicted_away_goals": 1.78,
+      "predicted_score_text": "0 : 1",
+      "predicted_total_goals": 2.7,
       "total_line": 2.5,
-      "total_pick": "OVER",
-      "total_prob": 50.6,
-      "btts_prob": 50.9,
-      "summary_headline": "브라이튼 승 (56.5%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_pick": "UNDER",
+      "total_prob": 50.5,
+      "btts_prob": 50.1,
+      "summary_headline": "브라이튼 승 (56.9%) · 예상 스코어 0 : 1 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.94골 vs 브라이튼 1.79골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.73골로 OVER 확률 50.6%, 양팀 모두 득점할 확률은 50.9%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.92골 vs 브라이튼 1.78골로 가장 유력한 스코어는 0 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.70골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 50.1%입니다.",
         "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 브라이튼 파스칼 그로스(6골 4도움)."
       ],
       "factors": [
@@ -4677,10 +5653,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 32.8,
+          "home_score": 25.0,
           "away_score": 95.0,
           "weight": 0.25,
-          "summary": "풀럼 최근 0.7득/2.3실 vs 브라이튼 3.0득/0.5실"
+          "summary": "풀럼 최근 0.0득/2.5실 vs 브라이튼 3.0득/0.5실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -4708,8 +5684,8 @@
     "actual_outcome": "AWAY",
     "actual_total_goals": 4,
     "ai_win_correct": true,
-    "ai_total_correct": true,
-    "total_goal_error": 1.27
+    "ai_total_correct": false,
+    "total_goal_error": 1.3
   },
   {
     "game": {
@@ -4734,7 +5710,7 @@
       "city": "헐",
       "primary_color": "#F5A12D",
       "secondary_color": "#111111",
-      "rank": 8,
+      "rank": 9,
       "played": 17,
       "wins": 6,
       "draws": 7,
@@ -4963,24 +5939,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 38.9,
-      "draw_prob": 28.7,
-      "away_win_prob": 32.4,
+      "home_win_prob": 39.7,
+      "draw_prob": 28.6,
+      "away_win_prob": 31.7,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "헐 시티 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.28,
-      "predicted_away_goals": 1.14,
+      "predicted_home_goals": 1.3,
+      "predicted_away_goals": 1.13,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.42,
+      "predicted_total_goals": 2.43,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 57.1,
+      "total_prob": 56.9,
       "btts_prob": 49.4,
-      "summary_headline": "헐 시티 승 (38.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "summary_headline": "헐 시티 승 (39.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.28골 vs 리버풀 1.14골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.42골로 UNDER 확률 57.1%, 양팀 모두 득점할 확률은 49.4%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.30골 vs 리버풀 1.13골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.43골로 UNDER 확률 56.9%, 양팀 모두 득점할 확률은 49.4%입니다.",
         "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 리버풀 알렉산데르 이사크(7골 0도움)."
       ],
       "factors": [
@@ -5025,7 +6001,7 @@
     "actual_total_goals": 2,
     "ai_win_correct": false,
     "ai_total_correct": true,
-    "total_goal_error": 0.42
+    "total_goal_error": 0.43
   },
   {
     "game": {
@@ -5050,7 +6026,7 @@
       "city": "뉴캐슬",
       "primary_color": "#241F20",
       "secondary_color": "#41B6E6",
-      "rank": 9,
+      "rank": 10,
       "played": 17,
       "wins": 7,
       "draws": 4,
@@ -5110,20 +6086,6 @@
           "shots_on_target": 3,
           "total_shots": 12,
           "possession_pct": 51.0
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 1,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 20,
-          "possession_pct": 69.0
         }
       ],
       "key_players": [
@@ -5293,24 +6255,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 41.7,
-      "draw_prob": 24.5,
-      "away_win_prob": 33.8,
+      "home_win_prob": 46.0,
+      "draw_prob": 23.5,
+      "away_win_prob": 30.5,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "뉴캐슬 승",
-      "win_confidence": "LOW",
-      "predicted_home_goals": 1.66,
-      "predicted_away_goals": 1.48,
+      "win_confidence": "MEDIUM",
+      "predicted_home_goals": 1.85,
+      "predicted_away_goals": 1.47,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 3.14,
+      "predicted_total_goals": 3.32,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 60.0,
-      "btts_prob": 62.6,
-      "summary_headline": "뉴캐슬 승 (41.7%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 63.6,
+      "btts_prob": 64.9,
+      "summary_headline": "뉴캐슬 승 (46.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.66골 vs 맨시티 1.48골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.14골로 OVER 확률 60.0%, 양팀 모두 득점할 확률은 62.6%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.85골 vs 맨시티 1.47골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.32골로 OVER 확률 63.6%, 양팀 모두 득점할 확률은 64.9%입니다.",
         "핵심 선수 매치업: 뉴캐슬 하비 반스(8골 3도움) vs 맨시티 엘링 홀란드(16골 1도움)."
       ],
       "factors": [
@@ -5323,10 +6285,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 71.7,
+          "home_score": 95.0,
           "away_score": 71.7,
           "weight": 0.25,
-          "summary": "뉴캐슬 최근 2.3득/0.7실 vs 맨시티 2.5득/2.0실"
+          "summary": "뉴캐슬 최근 3.5득/0.5실 vs 맨시티 2.5득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -5355,7 +6317,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": false,
     "ai_total_correct": true,
-    "total_goal_error": 0.14
+    "total_goal_error": 0.32
   },
   {
     "game": {
@@ -5440,20 +6402,6 @@
           "shots_on_target": 6,
           "total_shots": 21,
           "possession_pct": 79.6
-        },
-        {
-          "date": "2026-12-07",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 38.9
         }
       ],
       "key_players": [
@@ -5623,24 +6571,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 40.3,
-      "draw_prob": 27.7,
-      "away_win_prob": 32.0,
+      "home_win_prob": 40.9,
+      "draw_prob": 27.3,
+      "away_win_prob": 31.8,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "토트넘 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.37,
-      "predicted_away_goals": 1.19,
+      "predicted_home_goals": 1.41,
+      "predicted_away_goals": 1.21,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.56,
+      "predicted_total_goals": 2.62,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 53.6,
-      "btts_prob": 52.1,
-      "summary_headline": "토트넘 승 (40.3%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 52.1,
+      "btts_prob": 53.2,
+      "summary_headline": "토트넘 승 (40.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 토트넘 1.37골 vs 본머스 1.19골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.56골로 UNDER 확률 53.6%, 양팀 모두 득점할 확률은 52.1%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 토트넘 1.41골 vs 본머스 1.21골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.62골로 UNDER 확률 52.1%, 양팀 모두 득점할 확률은 53.2%입니다.",
         "핵심 선수 매치업: 토트넘 제임스 매디슨(5골 0도움) vs 본머스 에바니우송(6골 5도움)."
       ],
       "factors": [
@@ -5653,10 +6601,10 @@
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 32.8,
+          "home_score": 25.0,
           "away_score": 36.7,
           "weight": 0.25,
-          "summary": "토트넘 최근 0.7득/1.7실 vs 본머스 1.0득/2.5실"
+          "summary": "토트넘 최근 0.5득/2.0실 vs 본머스 1.0득/2.5실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -5685,7 +6633,7 @@
     "actual_total_goals": 1,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 1.56
+    "total_goal_error": 1.62
   },
   {
     "game": {
@@ -5939,24 +6887,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 48.1,
-      "draw_prob": 25.7,
-      "away_win_prob": 26.2,
+      "home_win_prob": 49.6,
+      "draw_prob": 25.3,
+      "away_win_prob": 25.1,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "빌라 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.62,
-      "predicted_away_goals": 1.13,
+      "predicted_home_goals": 1.67,
+      "predicted_away_goals": 1.12,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.76,
+      "predicted_total_goals": 2.79,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 51.2,
-      "btts_prob": 54.6,
-      "summary_headline": "빌라 승 (48.1%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 52.0,
+      "btts_prob": 54.8,
+      "summary_headline": "빌라 승 (49.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 빌라 1.62골 vs 리즈 1.13골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.76골로 OVER 확률 51.2%, 양팀 모두 득점할 확률은 54.6%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 빌라 1.67골 vs 리즈 1.12골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.79골로 OVER 확률 52.0%, 양팀 모두 득점할 확률은 54.8%입니다.",
         "핵심 선수 매치업: 빌라 니콜라 잭슨(10골 1도움) vs 리즈 도미닉 칼버트-르윈(9골 2도움)."
       ],
       "factors": [
@@ -6001,7 +6949,7 @@
     "actual_total_goals": 2,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.76
+    "total_goal_error": 0.79
   },
   {
     "game": {
@@ -6026,25 +6974,39 @@
       "city": "런던",
       "primary_color": "#034694",
       "secondary_color": "#DBA111",
-      "rank": 10,
-      "played": 16,
-      "wins": 7,
+      "rank": 8,
+      "played": 17,
+      "wins": 8,
       "draws": 2,
       "losses": 7,
-      "points": 23,
-      "win_pct": 0.438,
+      "points": 26,
+      "win_pct": 0.471,
       "home_wins": 6,
       "home_draws": 2,
       "home_losses": 0,
       "away_wins": 4,
       "away_draws": 1,
       "away_losses": 3,
-      "avg_scored": 1.88,
-      "avg_conceded": 1.81,
-      "xg_for": 1.8,
-      "xg_against": 1.74,
+      "avg_scored": 1.94,
+      "avg_conceded": 1.76,
+      "xg_for": 1.86,
+      "xg_against": 1.69,
       "streak": "4연승",
       "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "COV",
+          "opponent_name": "코벤트리",
+          "is_home": false,
+          "scored": 3,
+          "conceded": 1,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 13,
+          "possession_pct": 71.9
+        },
         {
           "date": "2026-12-22",
           "opponent_code": "AVL",
@@ -6241,33 +7203,33 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 33.5,
-      "draw_prob": 22.7,
-      "away_win_prob": 43.8,
+      "home_win_prob": 34.2,
+      "draw_prob": 22.5,
+      "away_win_prob": 43.3,
       "predicted_outcome": "AWAY",
       "predicted_outcome_label": "빌라 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.65,
-      "predicted_away_goals": 1.92,
+      "predicted_home_goals": 1.71,
+      "predicted_away_goals": 1.94,
       "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 3.57,
+      "predicted_total_goals": 3.65,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 68.4,
-      "btts_prob": 69.0,
-      "summary_headline": "빌라 승 (43.8%) · 예상 스코어 1 : 2 · 2.5 OVER",
+      "total_prob": 69.8,
+      "btts_prob": 70.1,
+      "summary_headline": "빌라 승 (43.3%) · 예상 스코어 1 : 2 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 첼시 1.65골 vs 빌라 1.92골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.57골로 OVER 확률 68.4%, 양팀 모두 득점할 확률은 69.0%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 첼시 1.71골 vs 빌라 1.94골로 가장 유력한 스코어는 1 : 2입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.65골로 OVER 확률 69.8%, 양팀 모두 득점할 확률은 70.1%입니다.",
         "핵심 선수 매치업: 첼시 모건 로저스(6골 2도움) vs 빌라 니콜라 잭슨(10골 1도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
-          "home_score": 51.7,
+          "home_score": 54.8,
           "away_score": 62.6,
           "weight": 0.35,
-          "summary": "첼시 xG 1.80/1.74 vs 빌라 1.75/1.30"
+          "summary": "첼시 xG 1.86/1.69 vs 빌라 1.75/1.30"
         },
         {
           "label": "최근 5경기 폼",
@@ -6303,7 +7265,7 @@
     "actual_total_goals": 2,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 1.57
+    "total_goal_error": 1.65
   },
   {
     "game": {
@@ -6329,24 +7291,38 @@
       "primary_color": "#EF0107",
       "secondary_color": "#063672",
       "rank": 1,
-      "played": 16,
+      "played": 17,
       "wins": 11,
-      "draws": 4,
+      "draws": 5,
       "losses": 1,
-      "points": 37,
-      "win_pct": 0.688,
+      "points": 38,
+      "win_pct": 0.647,
       "home_wins": 6,
       "home_draws": 2,
       "home_losses": 0,
       "away_wins": 5,
       "away_draws": 1,
       "away_losses": 2,
-      "avg_scored": 1.75,
+      "avg_scored": 1.71,
       "avg_conceded": 0.88,
-      "xg_for": 1.68,
+      "xg_for": 1.64,
       "xg_against": 0.84,
       "streak": "3연승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "CRY",
+          "opponent_name": "팰리스",
+          "is_home": false,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 7,
+          "total_shots": 9,
+          "possession_pct": 66.5
+        },
         {
           "date": "2026-12-21",
           "opponent_code": "MUN",
@@ -6374,20 +7350,6 @@
           "shots_on_target": 8,
           "total_shots": 13,
           "possession_pct": 53.9
-        },
-        {
-          "date": "2026-12-07",
-          "opponent_code": "TOT",
-          "opponent_name": "토트넘",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 10,
-          "possession_pct": 61.1
         }
       ],
       "key_players": [
@@ -6436,25 +7398,39 @@
       "city": "맨체스터",
       "primary_color": "#DA291C",
       "secondary_color": "#FBE122",
-      "rank": 20,
-      "played": 16,
-      "wins": 2,
+      "rank": 17,
+      "played": 17,
+      "wins": 3,
       "draws": 5,
       "losses": 9,
-      "points": 11,
-      "win_pct": 0.125,
+      "points": 14,
+      "win_pct": 0.176,
       "home_wins": 3,
       "home_draws": 2,
       "home_losses": 3,
       "away_wins": 3,
       "away_draws": 2,
       "away_losses": 3,
-      "avg_scored": 1.31,
-      "avg_conceded": 2.19,
-      "xg_for": 1.26,
-      "xg_against": 2.1,
+      "avg_scored": 1.35,
+      "avg_conceded": 2.06,
+      "xg_for": 1.3,
+      "xg_against": 1.98,
       "streak": "1승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "NFO",
+          "opponent_name": "노팅엄",
+          "is_home": true,
+          "scored": 2,
+          "conceded": 0,
+          "result": "W",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 3,
+          "total_shots": 16,
+          "possession_pct": 55.1
+        },
         {
           "date": "2026-12-21",
           "opponent_code": "ARS",
@@ -6543,40 +7519,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 54.2,
-      "draw_prob": 23.6,
-      "away_win_prob": 22.2,
+      "home_win_prob": 55.3,
+      "draw_prob": 22.9,
+      "away_win_prob": 21.8,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "아스널 승",
-      "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.87,
-      "predicted_away_goals": 1.11,
+      "win_confidence": "HIGH",
+      "predicted_home_goals": 1.94,
+      "predicted_away_goals": 1.14,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.98,
+      "predicted_total_goals": 3.08,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 56.3,
-      "btts_prob": 56.8,
-      "summary_headline": "아스널 승 (54.2%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 58.6,
+      "btts_prob": 58.3,
+      "summary_headline": "아스널 승 (55.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 아스널 1.87골 vs 맨유 1.11골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.98골로 OVER 확률 56.3%, 양팀 모두 득점할 확률은 56.8%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 아스널 1.94골 vs 맨유 1.14골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.08골로 OVER 확률 58.6%, 양팀 모두 득점할 확률은 58.3%입니다.",
         "핵심 선수 매치업: 아스널 카이 하베르츠(6골 1도움) vs 맨유 브루노 페르난데스(7골 4도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
-          "home_score": 73.5,
-          "away_score": 26.5,
+          "home_score": 72.4,
+          "away_score": 31.0,
           "weight": 0.35,
-          "summary": "아스널 xG 1.68/0.84 vs 맨유 1.26/2.10"
+          "summary": "아스널 xG 1.64/0.84 vs 맨유 1.30/1.98"
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 71.7,
+          "home_score": 95.0,
           "away_score": 25.0,
           "weight": 0.25,
-          "summary": "아스널 최근 2.5득/1.0실 vs 맨유 1.0득/2.0실"
+          "summary": "아스널 최근 4.0득/1.0실 vs 맨유 1.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -6605,7 +7581,7 @@
     "actual_total_goals": 5,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 2.02
+    "total_goal_error": 1.92
   },
   {
     "game": {
@@ -6738,7 +7714,7 @@
       "city": "런던",
       "primary_color": "#111111",
       "secondary_color": "#CC0000",
-      "rank": 17,
+      "rank": 18,
       "played": 17,
       "wins": 2,
       "draws": 7,
@@ -6798,20 +7774,6 @@
           "shots_on_target": 7,
           "total_shots": 23,
           "possession_pct": 52.5
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "EVE",
-          "opponent_name": "에버튼",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 15,
-          "possession_pct": 51.2
         }
       ],
       "key_players": [
@@ -6873,24 +7835,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 47.0,
-      "draw_prob": 28.9,
-      "away_win_prob": 24.1,
+      "home_win_prob": 48.2,
+      "draw_prob": 29.2,
+      "away_win_prob": 22.6,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "리즈 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.37,
-      "predicted_away_goals": 0.9,
+      "predicted_home_goals": 1.36,
+      "predicted_away_goals": 0.83,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.27,
+      "predicted_total_goals": 2.19,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 61.1,
-      "btts_prob": 44.5,
-      "summary_headline": "리즈 승 (47.0%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 63.2,
+      "btts_prob": 42.2,
+      "summary_headline": "리즈 승 (48.2%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 리즈 1.37골 vs 풀럼 0.90골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.27골로 UNDER 확률 61.1%, 양팀 모두 득점할 확률은 44.5%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 리즈 1.36골 vs 풀럼 0.83골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.19골로 UNDER 확률 63.2%, 양팀 모두 득점할 확률은 42.2%입니다.",
         "핵심 선수 매치업: 리즈 도미닉 칼버트-르윈(9골 2도움) vs 풀럼 호드리구 무니스(4골 1도움)."
       ],
       "factors": [
@@ -6904,9 +7866,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 48.3,
-          "away_score": 36.7,
+          "away_score": 25.0,
           "weight": 0.25,
-          "summary": "리즈 최근 0.0득/0.0실 vs 풀럼 1.0득/2.0실"
+          "summary": "리즈 최근 0.0득/0.0실 vs 풀럼 0.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -6935,7 +7897,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.73
+    "total_goal_error": 0.81
   },
   {
     "game": {
@@ -7128,20 +8090,6 @@
           "shots_on_target": 6,
           "total_shots": 21,
           "possession_pct": 79.6
-        },
-        {
-          "date": "2026-12-07",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 38.9
         }
       ],
       "key_players": [
@@ -7203,24 +8151,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 41.3,
-      "draw_prob": 30.8,
-      "away_win_prob": 27.9,
+      "home_win_prob": 42.7,
+      "draw_prob": 30.3,
+      "away_win_prob": 27.0,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "리버풀 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.2,
-      "predicted_away_goals": 0.93,
+      "predicted_home_goals": 1.24,
+      "predicted_away_goals": 0.92,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.12,
+      "predicted_total_goals": 2.16,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 65.1,
-      "btts_prob": 42.3,
-      "summary_headline": "리버풀 승 (41.3%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 64.1,
+      "btts_prob": 43.0,
+      "summary_headline": "리버풀 승 (42.7%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.20골 vs 토트넘 0.93골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.12골로 UNDER 확률 65.1%, 양팀 모두 득점할 확률은 42.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 리버풀 1.24골 vs 토트넘 0.92골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.16골로 UNDER 확률 64.1%, 양팀 모두 득점할 확률은 43.0%입니다.",
         "핵심 선수 매치업: 리버풀 알렉산데르 이사크(7골 0도움) vs 토트넘 제임스 매디슨(5골 0도움)."
       ],
       "factors": [
@@ -7234,9 +8182,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 48.3,
-          "away_score": 36.7,
+          "away_score": 25.0,
           "weight": 0.25,
-          "summary": "리버풀 최근 0.0득/0.0실 vs 토트넘 0.5득/1.5실"
+          "summary": "리버풀 최근 0.0득/0.0실 vs 토트넘 0.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -7265,7 +8213,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": false,
-    "total_goal_error": 0.88
+    "total_goal_error": 0.84
   },
   {
     "game": {
@@ -7398,7 +8346,7 @@
       "city": "헐",
       "primary_color": "#F5A12D",
       "secondary_color": "#111111",
-      "rank": 8,
+      "rank": 9,
       "played": 17,
       "wins": 6,
       "draws": 7,
@@ -7519,24 +8467,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 39.6,
-      "draw_prob": 25.5,
-      "away_win_prob": 34.9,
+      "home_win_prob": 39.2,
+      "draw_prob": 25.4,
+      "away_win_prob": 35.4,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "맨시티 승",
       "win_confidence": "LOW",
       "predicted_home_goals": 1.53,
-      "predicted_away_goals": 1.42,
+      "predicted_away_goals": 1.44,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.95,
+      "predicted_total_goals": 2.97,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 55.6,
-      "btts_prob": 59.4,
-      "summary_headline": "맨시티 승 (39.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 56.2,
+      "btts_prob": 59.9,
+      "summary_headline": "맨시티 승 (39.2%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.53골 vs 헐 시티 1.42골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.95골로 OVER 확률 55.6%, 양팀 모두 득점할 확률은 59.4%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 맨시티 1.53골 vs 헐 시티 1.44골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.97골로 OVER 확률 56.2%, 양팀 모두 득점할 확률은 59.9%입니다.",
         "핵심 선수 매치업: 맨시티 엘링 홀란드(16골 1도움) vs 헐 시티 올리버 맥버니(7골 3도움)."
       ],
       "factors": [
@@ -7581,7 +8529,7 @@
     "actual_total_goals": 3,
     "ai_win_correct": true,
     "ai_total_correct": true,
-    "total_goal_error": 0.05
+    "total_goal_error": 0.03
   },
   {
     "game": {
@@ -7607,24 +8555,38 @@
       "primary_color": "#DD0000",
       "secondary_color": "#1E293B",
       "rank": 13,
-      "played": 16,
+      "played": 17,
       "wins": 4,
       "draws": 6,
-      "losses": 6,
+      "losses": 7,
       "points": 18,
-      "win_pct": 0.25,
+      "win_pct": 0.235,
       "home_wins": 5,
       "home_draws": 2,
       "home_losses": 1,
       "away_wins": 4,
       "away_draws": 1,
       "away_losses": 3,
-      "avg_scored": 1.06,
-      "avg_conceded": 1.31,
-      "xg_for": 1.02,
-      "xg_against": 1.26,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.35,
+      "xg_for": 0.96,
+      "xg_against": 1.3,
       "streak": "2연승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "MUN",
+          "opponent_name": "맨유",
+          "is_home": false,
+          "scored": 0,
+          "conceded": 2,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 13,
+          "possession_pct": 44.9
+        },
         {
           "date": "2026-12-20",
           "opponent_code": "EVE",
@@ -7760,20 +8722,6 @@
           "shots_on_target": 3,
           "total_shots": 13,
           "possession_pct": 54.3
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "FUL",
-          "opponent_name": "풀럼",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 20,
-          "possession_pct": 48.8
         }
       ],
       "key_players": [
@@ -7835,40 +8783,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 41.2,
-      "draw_prob": 26.6,
-      "away_win_prob": 32.2,
+      "home_win_prob": 41.0,
+      "draw_prob": 27.1,
+      "away_win_prob": 31.9,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "노팅엄 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.47,
-      "predicted_away_goals": 1.27,
-      "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.73,
+      "predicted_home_goals": 1.43,
+      "predicted_away_goals": 1.23,
+      "predicted_score_text": "1 : 0",
+      "predicted_total_goals": 2.65,
       "total_line": 2.5,
-      "total_pick": "OVER",
-      "total_prob": 50.7,
-      "btts_prob": 55.4,
-      "summary_headline": "노팅엄 승 (41.2%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_pick": "UNDER",
+      "total_prob": 51.4,
+      "btts_prob": 53.8,
+      "summary_headline": "노팅엄 승 (41.0%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 노팅엄 1.47골 vs 에버튼 1.27골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.73골로 OVER 확률 50.7%, 양팀 모두 득점할 확률은 55.4%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 노팅엄 1.43골 vs 에버튼 1.23골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.65골로 UNDER 확률 51.4%, 양팀 모두 득점할 확률은 53.8%입니다.",
         "핵심 선수 매치업: 노팅엄 모건 깁스-화이트(3골 4도움) vs 에버튼 티에르노 바리(7골 2도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
-          "home_score": 43.3,
+          "home_score": 40.5,
           "away_score": 39.1,
           "weight": 0.35,
-          "summary": "노팅엄 xG 1.02/1.26 vs 에버튼 1.02/1.41"
+          "summary": "노팅엄 xG 0.96/1.30 vs 에버튼 1.02/1.41"
         },
         {
           "label": "최근 5경기 폼",
           "home_score": 48.3,
-          "away_score": 36.7,
+          "away_score": 25.0,
           "weight": 0.25,
-          "summary": "노팅엄 최근 2.0득/2.0실 vs 에버튼 1.5득/2.0실"
+          "summary": "노팅엄 최근 2.0득/2.0실 vs 에버튼 1.0득/2.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -7896,8 +8844,8 @@
     "actual_outcome": "HOME",
     "actual_total_goals": 3,
     "ai_win_correct": true,
-    "ai_total_correct": true,
-    "total_goal_error": 0.27
+    "ai_total_correct": false,
+    "total_goal_error": 0.35
   },
   {
     "game": {
@@ -8031,12 +8979,12 @@
       "primary_color": "#27A9E1",
       "secondary_color": "#0A2240",
       "rank": 16,
-      "played": 16,
+      "played": 17,
       "wins": 5,
       "draws": 1,
-      "losses": 10,
+      "losses": 11,
       "points": 16,
-      "win_pct": 0.312,
+      "win_pct": 0.294,
       "home_wins": 3,
       "home_draws": 0,
       "home_losses": 4,
@@ -8044,11 +8992,25 @@
       "away_draws": 0,
       "away_losses": 6,
       "avg_scored": 1.06,
-      "avg_conceded": 2.12,
+      "avg_conceded": 2.18,
       "xg_for": 1.02,
-      "xg_against": 2.04,
+      "xg_against": 2.09,
       "streak": "1패",
       "recent_games": [
+        {
+          "date": "2026-12-27",
+          "opponent_code": "CHE",
+          "opponent_name": "첼시",
+          "is_home": true,
+          "scored": 1,
+          "conceded": 3,
+          "result": "L",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 4,
+          "total_shots": 11,
+          "possession_pct": 28.1
+        },
         {
           "date": "2026-12-20",
           "opponent_code": "BOU",
@@ -8137,33 +9099,33 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 51.5,
-      "draw_prob": 23.3,
-      "away_win_prob": 25.2,
+      "home_win_prob": 53.1,
+      "draw_prob": 22.7,
+      "away_win_prob": 24.2,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "본머스 승",
       "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.9,
+      "predicted_home_goals": 1.98,
       "predicted_away_goals": 1.27,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 3.17,
+      "predicted_total_goals": 3.25,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 60.6,
-      "btts_prob": 61.3,
-      "summary_headline": "본머스 승 (51.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 62.3,
+      "btts_prob": 62.1,
+      "summary_headline": "본머스 승 (53.1%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 본머스 1.90골 vs 코벤트리 1.27골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.17골로 OVER 확률 60.6%, 양팀 모두 득점할 확률은 61.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 본머스 1.98골 vs 코벤트리 1.27골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.25골로 OVER 확률 62.3%, 양팀 모두 득점할 확률은 62.1%입니다.",
         "핵심 선수 매치업: 본머스 에바니우송(6골 5도움) vs 코벤트리 잭 루도니(4골 3도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
           "home_score": 48.3,
-          "away_score": 21.4,
+          "away_score": 20.0,
           "weight": 0.35,
-          "summary": "본머스 xG 1.24/1.30 vs 코벤트리 1.02/2.04"
+          "summary": "본머스 xG 1.24/1.30 vs 코벤트리 1.02/2.09"
         },
         {
           "label": "최근 5경기 폼",
@@ -8199,7 +9161,7 @@
     "actual_total_goals": 2,
     "ai_win_correct": false,
     "ai_total_correct": false,
-    "total_goal_error": 1.17
+    "total_goal_error": 1.25
   },
   {
     "game": {
@@ -8332,7 +9294,7 @@
       "city": "입스위치",
       "primary_color": "#0033A0",
       "secondary_color": "#DE2C37",
-      "rank": 18,
+      "rank": 20,
       "played": 17,
       "wins": 3,
       "draws": 4,
@@ -8453,24 +9415,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 59.1,
-      "draw_prob": 23.2,
-      "away_win_prob": 17.7,
+      "home_win_prob": 60.1,
+      "draw_prob": 22.9,
+      "away_win_prob": 17.0,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "브라이튼 승",
       "win_confidence": "HIGH",
-      "predicted_home_goals": 1.88,
-      "predicted_away_goals": 0.92,
+      "predicted_home_goals": 1.9,
+      "predicted_away_goals": 0.9,
       "predicted_score_text": "2 : 1",
       "predicted_total_goals": 2.8,
       "total_line": 2.5,
       "total_pick": "OVER",
       "total_prob": 52.2,
-      "btts_prob": 51.0,
-      "summary_headline": "브라이튼 승 (59.1%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "btts_prob": 50.5,
+      "summary_headline": "브라이튼 승 (60.1%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.88골 vs 입스위치 0.92골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.80골로 OVER 확률 52.2%, 양팀 모두 득점할 확률은 51.0%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 브라이튼 1.90골 vs 입스위치 0.90골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.80골로 OVER 확률 52.2%, 양팀 모두 득점할 확률은 50.5%입니다.",
         "핵심 선수 매치업: 브라이튼 파스칼 그로스(6골 4도움) vs 입스위치 훌리오 엔시소(2골 3도움)."
       ],
       "factors": [
@@ -8600,20 +9562,6 @@
           "shots_on_target": 3,
           "total_shots": 13,
           "possession_pct": 43.3
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "NEW",
-          "opponent_name": "뉴캐슬",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 5,
-          "possession_pct": 31.0
         }
       ],
       "key_players": [
@@ -8663,24 +9611,38 @@
       "primary_color": "#1B458F",
       "secondary_color": "#C4122E",
       "rank": 19,
-      "played": 16,
+      "played": 17,
       "wins": 3,
-      "draws": 3,
+      "draws": 4,
       "losses": 10,
-      "points": 12,
-      "win_pct": 0.188,
+      "points": 13,
+      "win_pct": 0.176,
       "home_wins": 2,
       "home_draws": 4,
       "home_losses": 2,
       "away_wins": 1,
       "away_draws": 3,
       "away_losses": 4,
-      "avg_scored": 1.38,
-      "avg_conceded": 2.38,
-      "xg_for": 1.32,
-      "xg_against": 2.28,
+      "avg_scored": 1.35,
+      "avg_conceded": 2.29,
+      "xg_for": 1.3,
+      "xg_against": 2.2,
       "streak": "1승",
       "recent_games": [
+        {
+          "date": "2026-12-28",
+          "opponent_code": "ARS",
+          "opponent_name": "아스널",
+          "is_home": true,
+          "scored": 1,
+          "conceded": 1,
+          "result": "D",
+          "season_id": "2026-27",
+          "stage": "REGULAR",
+          "shots_on_target": 1,
+          "total_shots": 6,
+          "possession_pct": 33.5
+        },
         {
           "date": "2026-12-20",
           "opponent_code": "SUN",
@@ -8769,40 +9731,40 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 40.6,
-      "draw_prob": 26.5,
-      "away_win_prob": 32.9,
+      "home_win_prob": 38.8,
+      "draw_prob": 25.9,
+      "away_win_prob": 35.3,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "선덜랜드 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.46,
-      "predicted_away_goals": 1.29,
+      "predicted_home_goals": 1.49,
+      "predicted_away_goals": 1.4,
       "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 2.75,
+      "predicted_total_goals": 2.89,
       "total_line": 2.5,
       "total_pick": "OVER",
-      "total_prob": 51.1,
-      "btts_prob": 55.8,
-      "summary_headline": "선덜랜드 승 (40.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
+      "total_prob": 54.4,
+      "btts_prob": 58.5,
+      "summary_headline": "선덜랜드 승 (38.8%) · 예상 스코어 2 : 1 · 2.5 OVER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.46골 vs 팰리스 1.29골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.75골로 OVER 확률 51.1%, 양팀 모두 득점할 확률은 55.8%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 선덜랜드 1.49골 vs 팰리스 1.40골로 가장 유력한 스코어는 2 : 1입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.89골로 OVER 확률 54.4%, 양팀 모두 득점할 확률은 58.5%입니다.",
         "핵심 선수 매치업: 선덜랜드 엔조 르 페(3골 1도움) vs 팰리스 장-필리프 마테타(5골 0도움)."
       ],
       "factors": [
         {
           "label": "시즌 xG 공수 효율",
           "home_score": 35.7,
-          "away_score": 23.1,
+          "away_score": 24.8,
           "weight": 0.35,
-          "summary": "선덜랜드 xG 0.90/1.41 vs 팰리스 1.32/2.28"
+          "summary": "선덜랜드 xG 0.90/1.41 vs 팰리스 1.30/2.20"
         },
         {
           "label": "최근 5경기 폼",
-          "home_score": 71.7,
+          "home_score": 48.3,
           "away_score": 95.0,
           "weight": 0.25,
-          "summary": "선덜랜드 최근 1.5득/1.0실 vs 팰리스 2.0득/1.0실"
+          "summary": "선덜랜드 최근 2.0득/2.0실 vs 팰리스 2.0득/1.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -8831,7 +9793,7 @@
     "actual_total_goals": 4,
     "ai_win_correct": false,
     "ai_total_correct": true,
-    "total_goal_error": 1.25
+    "total_goal_error": 1.11
   },
   {
     "game": {
@@ -8964,7 +9926,7 @@
       "city": "뉴캐슬",
       "primary_color": "#241F20",
       "secondary_color": "#41B6E6",
-      "rank": 9,
+      "rank": 10,
       "played": 17,
       "wins": 7,
       "draws": 4,
@@ -9024,20 +9986,6 @@
           "shots_on_target": 3,
           "total_shots": 12,
           "possession_pct": 51.0
-        },
-        {
-          "date": "2026-12-06",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 1,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 20,
-          "possession_pct": 69.0
         }
       ],
       "key_players": [
@@ -9099,24 +10047,24 @@
       ]
     },
     "prediction": {
-      "home_win_prob": 42.0,
-      "draw_prob": 28.0,
-      "away_win_prob": 30.0,
+      "home_win_prob": 39.9,
+      "draw_prob": 27.3,
+      "away_win_prob": 32.8,
       "predicted_outcome": "HOME",
       "predicted_outcome_label": "브렌트포드 승",
       "win_confidence": "LOW",
-      "predicted_home_goals": 1.37,
-      "predicted_away_goals": 1.11,
+      "predicted_home_goals": 1.39,
+      "predicted_away_goals": 1.24,
       "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.49,
+      "predicted_total_goals": 2.63,
       "total_line": 2.5,
       "total_pick": "UNDER",
-      "total_prob": 55.5,
-      "btts_prob": 50.3,
-      "summary_headline": "브렌트포드 승 (42.0%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+      "total_prob": 51.9,
+      "btts_prob": 53.5,
+      "summary_headline": "브렌트포드 승 (39.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
       "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 브렌트포드 1.37골 vs 뉴캐슬 1.11골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.49골로 UNDER 확률 55.5%, 양팀 모두 득점할 확률은 50.3%입니다.",
+        "포아송 기대득점(xG) 시뮬레이션: 브렌트포드 1.39골 vs 뉴캐슬 1.24골로 가장 유력한 스코어는 1 : 0입니다.",
+        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.63골로 UNDER 확률 51.9%, 양팀 모두 득점할 확률은 53.5%입니다.",
         "핵심 선수 매치업: 브렌트포드 킨 루이스-포터(5골 1도움) vs 뉴캐슬 하비 반스(8골 3도움)."
       ],
       "factors": [
@@ -9130,9 +10078,9 @@
         {
           "label": "최근 5경기 폼",
           "home_score": 95.0,
-          "away_score": 60.0,
+          "away_score": 95.0,
           "weight": 0.25,
-          "summary": "브렌트포드 최근 2.0득/0.0실 vs 뉴캐슬 1.5득/0.5실"
+          "summary": "브렌트포드 최근 2.0득/0.0실 vs 뉴캐슬 3.0득/0.0실"
         },
         {
           "label": "핵심 공격수/미드필더",
@@ -9161,926 +10109,6 @@
     "actual_total_goals": 5,
     "ai_win_correct": false,
     "ai_total_correct": false,
-    "total_goal_error": 2.51
-  },
-  {
-    "game": {
-      "game_id": "ENG1-401879205",
-      "date": "2026-12-15",
-      "time": "05:00",
-      "arena": "The MKM Stadium",
-      "season": "2026-2027",
-      "season_id": "2026-27",
-      "stage": "REGULAR",
-      "status": "FINISHED",
-      "home_code": "HUL",
-      "away_code": "TOT",
-      "total_line": 2.5,
-      "actual_home_score": 2,
-      "actual_away_score": 0
-    },
-    "home_team": {
-      "code": "HUL",
-      "name": "헐 시티 AFC",
-      "short_name": "헐 시티",
-      "city": "헐",
-      "primary_color": "#F5A12D",
-      "secondary_color": "#111111",
-      "rank": 8,
-      "played": 17,
-      "wins": 6,
-      "draws": 7,
-      "losses": 4,
-      "points": 25,
-      "win_pct": 0.353,
-      "home_wins": 3,
-      "home_draws": 3,
-      "home_losses": 1,
-      "away_wins": 3,
-      "away_draws": 3,
-      "away_losses": 2,
-      "avg_scored": 1.35,
-      "avg_conceded": 1.0,
-      "xg_for": 1.3,
-      "xg_against": 0.96,
-      "streak": "1승",
-      "recent_games": [
-        {
-          "date": "2026-12-27",
-          "opponent_code": "LIV",
-          "opponent_name": "리버풀",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 11,
-          "possession_pct": 31.5
-        },
-        {
-          "date": "2026-12-20",
-          "opponent_code": "MCI",
-          "opponent_name": "맨시티",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 6,
-          "possession_pct": 21.7
-        },
-        {
-          "date": "2026-12-15",
-          "opponent_code": "TOT",
-          "opponent_name": "토트넘",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 5,
-          "total_shots": 11,
-          "possession_pct": 20.4
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "HUL-ESPN-1",
-          "name": "올리버 맥버니",
-          "position": "FW",
-          "goals": 7,
-          "assists": 3,
-          "xg_per90": 0.43,
-          "rating": 7.6,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "HUL-ESPN-2",
-          "name": "모하메드 벨루미",
-          "position": "FW",
-          "goals": 4,
-          "assists": 3,
-          "xg_per90": 0.22,
-          "rating": 7.2,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "HUL-ESPN-3",
-          "name": "리건 슬레이터",
-          "position": "MF",
-          "goals": 1,
-          "assists": 2,
-          "xg_per90": 0.05,
-          "rating": 6.7,
-          "form_trend": "STEADY",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "away_team": {
-      "code": "TOT",
-      "name": "토트넘 홋스퍼",
-      "short_name": "토트넘",
-      "city": "런던",
-      "primary_color": "#132257",
-      "secondary_color": "#00AEEF",
-      "rank": 11,
-      "played": 17,
-      "wins": 6,
-      "draws": 5,
-      "losses": 6,
-      "points": 23,
-      "win_pct": 0.353,
-      "home_wins": 4,
-      "home_draws": 1,
-      "home_losses": 3,
-      "away_wins": 3,
-      "away_draws": 1,
-      "away_losses": 4,
-      "avg_scored": 1.06,
-      "avg_conceded": 1.0,
-      "xg_for": 1.02,
-      "xg_against": 0.96,
-      "streak": "1승",
-      "recent_games": [
-        {
-          "date": "2026-12-27",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 14,
-          "possession_pct": 48.9
-        },
-        {
-          "date": "2026-12-20",
-          "opponent_code": "LIV",
-          "opponent_name": "리버풀",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 7,
-          "total_shots": 18,
-          "possession_pct": 53.0
-        },
-        {
-          "date": "2026-12-15",
-          "opponent_code": "HUL",
-          "opponent_name": "헐 시티",
-          "is_home": false,
-          "scored": 0,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 21,
-          "possession_pct": 79.6
-        },
-        {
-          "date": "2026-12-07",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": true,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 13,
-          "possession_pct": 38.9
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "TOT-ESPN-1",
-          "name": "제임스 매디슨",
-          "position": "MF",
-          "goals": 5,
-          "assists": 0,
-          "xg_per90": 0.36,
-          "rating": 7.1,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "TOT-ESPN-2",
-          "name": "모하메드 쿠두스",
-          "position": "MF",
-          "goals": 1,
-          "assists": 4,
-          "xg_per90": 0.06,
-          "rating": 6.9,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "TOT-ESPN-3",
-          "name": "도미닉 솔란케",
-          "position": "FW",
-          "goals": 2,
-          "assists": 1,
-          "xg_per90": 0.11,
-          "rating": 6.8,
-          "form_trend": "STEADY",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "h2h": {
-      "home_code": "HUL",
-      "away_code": "TOT",
-      "home_wins": 0,
-      "draws": 1,
-      "away_wins": 0,
-      "avg_total_goals": 2.0,
-      "recent_meetings": [
-        {
-          "date": "2026-03-10",
-          "home_code": "HUL",
-          "away_code": "TOT",
-          "home_score": 1,
-          "away_score": 1,
-          "season_id": "2026-27",
-          "stage": "REGULAR"
-        }
-      ]
-    },
-    "prediction": {
-      "home_win_prob": 38.9,
-      "draw_prob": 29.1,
-      "away_win_prob": 32.0,
-      "predicted_outcome": "HOME",
-      "predicted_outcome_label": "헐 시티 승",
-      "win_confidence": "LOW",
-      "predicted_home_goals": 1.26,
-      "predicted_away_goals": 1.11,
-      "predicted_score_text": "1 : 0",
-      "predicted_total_goals": 2.37,
-      "total_line": 2.5,
-      "total_pick": "UNDER",
-      "total_prob": 58.6,
-      "btts_prob": 48.1,
-      "summary_headline": "헐 시티 승 (38.9%) · 예상 스코어 1 : 0 · 2.5 UNDER",
-      "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.26골 vs 토트넘 1.11골로 가장 유력한 스코어는 1 : 0입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.37골로 UNDER 확률 58.6%, 양팀 모두 득점할 확률은 48.1%입니다.",
-        "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 토트넘 제임스 매디슨(5골 0도움)."
-      ],
-      "factors": [
-        {
-          "label": "시즌 xG 공수 효율",
-          "home_score": 59.5,
-          "away_score": 51.7,
-          "weight": 0.35,
-          "summary": "헐 시티 xG 1.30/0.96 vs 토트넘 1.02/0.96"
-        },
-        {
-          "label": "최근 5경기 폼",
-          "home_score": 49.7,
-          "away_score": 48.3,
-          "weight": 0.25,
-          "summary": "헐 시티 최근 1.4득/1.0실 vs 토트넘 1.0득/1.0실"
-        },
-        {
-          "label": "핵심 공격수/미드필더",
-          "home_score": 54.6,
-          "away_score": 37.1,
-          "weight": 0.2,
-          "summary": "올리버 맥버니(7골) vs 제임스 매디슨(5골)"
-        },
-        {
-          "label": "상대 전적 상성",
-          "home_score": 50.0,
-          "away_score": 50.0,
-          "weight": 0.1,
-          "summary": "맞대결 헐 시티 0승 1무 0패 (평균 2.0골)"
-        },
-        {
-          "label": "홈/원정 경기력",
-          "home_score": 66.4,
-          "away_score": 53.8,
-          "weight": 0.1,
-          "summary": "헐 시티 홈 3승3무1패 vs 토트넘 원정 3승1무4패"
-        }
-      ]
-    },
-    "actual_outcome": "HOME",
-    "actual_total_goals": 2,
-    "ai_win_correct": true,
-    "ai_total_correct": true,
-    "total_goal_error": 0.37
-  },
-  {
-    "game": {
-      "game_id": "ENG1-401879208",
-      "date": "2026-12-14",
-      "time": "01:30",
-      "arena": "Coventry Building Society Arena",
-      "season": "2026-2027",
-      "season_id": "2026-27",
-      "stage": "REGULAR",
-      "status": "FINISHED",
-      "home_code": "COV",
-      "away_code": "AVL",
-      "total_line": 2.5,
-      "actual_home_score": 0,
-      "actual_away_score": 6
-    },
-    "home_team": {
-      "code": "COV",
-      "name": "코벤트리 시티",
-      "short_name": "코벤트리",
-      "city": "코벤트리",
-      "primary_color": "#27A9E1",
-      "secondary_color": "#0A2240",
-      "rank": 16,
-      "played": 16,
-      "wins": 5,
-      "draws": 1,
-      "losses": 10,
-      "points": 16,
-      "win_pct": 0.312,
-      "home_wins": 3,
-      "home_draws": 0,
-      "home_losses": 4,
-      "away_wins": 2,
-      "away_draws": 0,
-      "away_losses": 6,
-      "avg_scored": 1.06,
-      "avg_conceded": 2.12,
-      "xg_for": 1.02,
-      "xg_against": 2.04,
-      "streak": "1패",
-      "recent_games": [
-        {
-          "date": "2026-12-20",
-          "opponent_code": "BOU",
-          "opponent_name": "본머스",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 1,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 7,
-          "possession_pct": 28.8
-        },
-        {
-          "date": "2026-12-14",
-          "opponent_code": "AVL",
-          "opponent_name": "빌라",
-          "is_home": true,
-          "scored": 0,
-          "conceded": 6,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 0,
-          "total_shots": 14,
-          "possession_pct": 53.8
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "COV-ESPN-1",
-          "name": "잭 루도니",
-          "position": "MF",
-          "goals": 4,
-          "assists": 3,
-          "xg_per90": 0.22,
-          "rating": 7.2,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "COV-ESPN-2",
-          "name": "브랜든 토마스-아산테",
-          "position": "FW",
-          "goals": 2,
-          "assists": 2,
-          "xg_per90": 0.11,
-          "rating": 6.8,
-          "form_trend": "STEADY",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "COV-ESPN-3",
-          "name": "사카모토 타츠히로",
-          "position": "MF",
-          "goals": 3,
-          "assists": 0,
-          "xg_per90": 0.22,
-          "rating": 6.8,
-          "form_trend": "STEADY",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "away_team": {
-      "code": "AVL",
-      "name": "아스톤 빌라",
-      "short_name": "빌라",
-      "city": "버밍엄",
-      "primary_color": "#670E36",
-      "secondary_color": "#95BFE5",
-      "rank": 5,
-      "played": 17,
-      "wins": 7,
-      "draws": 7,
-      "losses": 3,
-      "points": 28,
-      "win_pct": 0.412,
-      "home_wins": 5,
-      "home_draws": 2,
-      "home_losses": 1,
-      "away_wins": 3,
-      "away_draws": 1,
-      "away_losses": 4,
-      "avg_scored": 1.82,
-      "avg_conceded": 1.35,
-      "xg_for": 1.75,
-      "xg_against": 1.3,
-      "streak": "1패",
-      "recent_games": [
-        {
-          "date": "2026-12-26",
-          "opponent_code": "LEE",
-          "opponent_name": "리즈",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 19,
-          "possession_pct": 58.9
-        },
-        {
-          "date": "2026-12-22",
-          "opponent_code": "CHE",
-          "opponent_name": "첼시",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 3,
-          "total_shots": 8,
-          "possession_pct": 31.9
-        },
-        {
-          "date": "2026-12-14",
-          "opponent_code": "COV",
-          "opponent_name": "코벤트리",
-          "is_home": false,
-          "scored": 6,
-          "conceded": 0,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 8,
-          "total_shots": 17,
-          "possession_pct": 46.2
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "AVL-ESPN-1",
-          "name": "니콜라 잭슨",
-          "position": "FW",
-          "goals": 10,
-          "assists": 1,
-          "xg_per90": 0.53,
-          "rating": 7.9,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "AVL-ESPN-2",
-          "name": "알리송",
-          "position": "FW",
-          "goals": 8,
-          "assists": 0,
-          "xg_per90": 0.46,
-          "rating": 7.5,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "AVL-ESPN-3",
-          "name": "요한 만잠비",
-          "position": "MF",
-          "goals": 3,
-          "assists": 8,
-          "xg_per90": 0.19,
-          "rating": 7.5,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "h2h": {
-      "home_code": "COV",
-      "away_code": "AVL",
-      "home_wins": 0,
-      "draws": 0,
-      "away_wins": 1,
-      "avg_total_goals": 3.0,
-      "recent_meetings": [
-        {
-          "date": "2026-03-10",
-          "home_code": "COV",
-          "away_code": "AVL",
-          "home_score": 1,
-          "away_score": 2,
-          "season_id": "2026-27",
-          "stage": "REGULAR"
-        }
-      ]
-    },
-    "prediction": {
-      "home_win_prob": 29.6,
-      "draw_prob": 25.5,
-      "away_win_prob": 44.9,
-      "predicted_outcome": "AWAY",
-      "predicted_outcome_label": "빌라 승",
-      "win_confidence": "MEDIUM",
-      "predicted_home_goals": 1.27,
-      "predicted_away_goals": 1.62,
-      "predicted_score_text": "1 : 2",
-      "predicted_total_goals": 2.89,
-      "total_line": 2.5,
-      "total_pick": "OVER",
-      "total_prob": 54.3,
-      "btts_prob": 57.7,
-      "summary_headline": "빌라 승 (44.9%) · 예상 스코어 1 : 2 · 2.5 OVER",
-      "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.27골 vs 빌라 1.62골로 가장 유력한 스코어는 1 : 2입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.89골로 OVER 확률 54.3%, 양팀 모두 득점할 확률은 57.7%입니다.",
-        "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 빌라 니콜라 잭슨(10골 1도움)."
-      ],
-      "factors": [
-        {
-          "label": "시즌 xG 공수 효율",
-          "home_score": 21.4,
-          "away_score": 62.6,
-          "weight": 0.35,
-          "summary": "코벤트리 xG 1.02/2.04 vs 빌라 1.75/1.30"
-        },
-        {
-          "label": "최근 5경기 폼",
-          "home_score": 46.8,
-          "away_score": 53.8,
-          "weight": 0.25,
-          "summary": "코벤트리 최근 1.1득/2.1실 vs 빌라 1.8득/1.4실"
-        },
-        {
-          "label": "핵심 공격수/미드필더",
-          "home_score": 30.7,
-          "away_score": 95.6,
-          "weight": 0.2,
-          "summary": "잭 루도니(4골) vs 니콜라 잭슨(10골)"
-        },
-        {
-          "label": "상대 전적 상성",
-          "home_score": 15.0,
-          "away_score": 85.0,
-          "weight": 0.1,
-          "summary": "맞대결 코벤트리 0승 0무 1패 (평균 3.0골)"
-        },
-        {
-          "label": "홈/원정 경기력",
-          "home_score": 66.4,
-          "away_score": 53.8,
-          "weight": 0.1,
-          "summary": "코벤트리 홈 3승0무4패 vs 빌라 원정 3승1무4패"
-        }
-      ]
-    },
-    "actual_outcome": "AWAY",
-    "actual_total_goals": 6,
-    "ai_win_correct": true,
-    "ai_total_correct": true,
-    "total_goal_error": 3.11
-  },
-  {
-    "game": {
-      "game_id": "ENG1-401879207",
-      "date": "2026-12-14",
-      "time": "04:00",
-      "arena": "Selhurst Park",
-      "season": "2026-2027",
-      "season_id": "2026-27",
-      "stage": "REGULAR",
-      "status": "FINISHED",
-      "home_code": "CRY",
-      "away_code": "MUN",
-      "total_line": 2.5,
-      "actual_home_score": 2,
-      "actual_away_score": 1
-    },
-    "home_team": {
-      "code": "CRY",
-      "name": "크리스탈 팰리스",
-      "short_name": "팰리스",
-      "city": "런던",
-      "primary_color": "#1B458F",
-      "secondary_color": "#C4122E",
-      "rank": 19,
-      "played": 16,
-      "wins": 3,
-      "draws": 3,
-      "losses": 10,
-      "points": 12,
-      "win_pct": 0.188,
-      "home_wins": 2,
-      "home_draws": 4,
-      "home_losses": 2,
-      "away_wins": 1,
-      "away_draws": 3,
-      "away_losses": 4,
-      "avg_scored": 1.38,
-      "avg_conceded": 2.38,
-      "xg_for": 1.32,
-      "xg_against": 2.28,
-      "streak": "1승",
-      "recent_games": [
-        {
-          "date": "2026-12-20",
-          "opponent_code": "SUN",
-          "opponent_name": "선덜랜드",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 2,
-          "result": "D",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 7,
-          "possession_pct": 47.1
-        },
-        {
-          "date": "2026-12-14",
-          "opponent_code": "MUN",
-          "opponent_name": "맨유",
-          "is_home": true,
-          "scored": 2,
-          "conceded": 1,
-          "result": "W",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 4,
-          "total_shots": 9,
-          "possession_pct": 36.0
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "CRY-ESPN-1",
-          "name": "장-필리프 마테타",
-          "position": "FW",
-          "goals": 5,
-          "assists": 0,
-          "xg_per90": 0.54,
-          "rating": 7.1,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "CRY-ESPN-2",
-          "name": "예레미 피노",
-          "position": "MF",
-          "goals": 3,
-          "assists": 3,
-          "xg_per90": 0.17,
-          "rating": 7.1,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "CRY-ESPN-3",
-          "name": "Darío Osorio",
-          "position": "MF",
-          "goals": 2,
-          "assists": 3,
-          "xg_per90": 0.19,
-          "rating": 6.9,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "away_team": {
-      "code": "MUN",
-      "name": "맨체스터 유나이티드",
-      "short_name": "맨유",
-      "city": "맨체스터",
-      "primary_color": "#DA291C",
-      "secondary_color": "#FBE122",
-      "rank": 20,
-      "played": 16,
-      "wins": 2,
-      "draws": 5,
-      "losses": 9,
-      "points": 11,
-      "win_pct": 0.125,
-      "home_wins": 3,
-      "home_draws": 2,
-      "home_losses": 3,
-      "away_wins": 3,
-      "away_draws": 2,
-      "away_losses": 3,
-      "avg_scored": 1.31,
-      "avg_conceded": 2.19,
-      "xg_for": 1.26,
-      "xg_against": 2.1,
-      "streak": "1승",
-      "recent_games": [
-        {
-          "date": "2026-12-21",
-          "opponent_code": "ARS",
-          "opponent_name": "아스널",
-          "is_home": false,
-          "scored": 2,
-          "conceded": 3,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 6,
-          "total_shots": 16,
-          "possession_pct": 50.9
-        },
-        {
-          "date": "2026-12-14",
-          "opponent_code": "CRY",
-          "opponent_name": "팰리스",
-          "is_home": false,
-          "scored": 1,
-          "conceded": 2,
-          "result": "L",
-          "season_id": "2026-27",
-          "stage": "REGULAR",
-          "shots_on_target": 8,
-          "total_shots": 25,
-          "possession_pct": 64.0
-        }
-      ],
-      "key_players": [
-        {
-          "player_id": "MUN-ESPN-1",
-          "name": "브루노 페르난데스",
-          "position": "MF",
-          "goals": 7,
-          "assists": 4,
-          "xg_per90": 0.4,
-          "rating": 7.7,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "MUN-ESPN-2",
-          "name": "브라이언 음뵈모",
-          "position": "FW",
-          "goals": 5,
-          "assists": 1,
-          "xg_per90": 0.27,
-          "rating": 7.2,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        },
-        {
-          "player_id": "MUN-ESPN-3",
-          "name": "마테우스 쿠냐",
-          "position": "FW",
-          "goals": 3,
-          "assists": 2,
-          "xg_per90": 0.17,
-          "rating": 7.0,
-          "form_trend": "HOT",
-          "status": "ACTIVE",
-          "status_reason": null
-        }
-      ]
-    },
-    "h2h": {
-      "home_code": "CRY",
-      "away_code": "MUN",
-      "home_wins": 0,
-      "draws": 1,
-      "away_wins": 0,
-      "avg_total_goals": 4.0,
-      "recent_meetings": [
-        {
-          "date": "2026-03-10",
-          "home_code": "CRY",
-          "away_code": "MUN",
-          "home_score": 2,
-          "away_score": 2,
-          "season_id": "2026-27",
-          "stage": "REGULAR"
-        }
-      ]
-    },
-    "prediction": {
-      "home_win_prob": 39.8,
-      "draw_prob": 24.8,
-      "away_win_prob": 35.4,
-      "predicted_outcome": "HOME",
-      "predicted_outcome_label": "팰리스 승",
-      "win_confidence": "LOW",
-      "predicted_home_goals": 1.6,
-      "predicted_away_goals": 1.5,
-      "predicted_score_text": "2 : 1",
-      "predicted_total_goals": 3.1,
-      "total_line": 2.5,
-      "total_pick": "OVER",
-      "total_prob": 59.0,
-      "btts_prob": 62.0,
-      "summary_headline": "팰리스 승 (39.8%) · 예상 스코어 2 : 1 · 2.5 OVER",
-      "deep_insights": [
-        "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.60골 vs 맨유 1.50골로 가장 유력한 스코어는 2 : 1입니다.",
-        "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.10골로 OVER 확률 59.0%, 양팀 모두 득점할 확률은 62.0%입니다.",
-        "핵심 선수 매치업: 팰리스 장-필리프 마테타(5골 0도움) vs 맨유 브루노 페르난데스(7골 4도움)."
-      ],
-      "factors": [
-        {
-          "label": "시즌 xG 공수 효율",
-          "home_score": 23.1,
-          "away_score": 26.5,
-          "weight": 0.35,
-          "summary": "팰리스 xG 1.32/2.28 vs 맨유 1.26/2.10"
-        },
-        {
-          "label": "최근 5경기 폼",
-          "home_score": 38.2,
-          "away_score": 33.8,
-          "weight": 0.25,
-          "summary": "팰리스 최근 1.4득/2.4실 vs 맨유 1.3득/2.2실"
-        },
-        {
-          "label": "핵심 공격수/미드필더",
-          "home_score": 51.0,
-          "away_score": 70.9,
-          "weight": 0.2,
-          "summary": "장-필리프 마테타(5골) vs 브루노 페르난데스(7골)"
-        },
-        {
-          "label": "상대 전적 상성",
-          "home_score": 50.0,
-          "away_score": 50.0,
-          "weight": 0.1,
-          "summary": "맞대결 팰리스 0승 1무 0패 (평균 4.0골)"
-        },
-        {
-          "label": "홈/원정 경기력",
-          "home_score": 57.5,
-          "away_score": 53.8,
-          "weight": 0.1,
-          "summary": "팰리스 홈 2승4무2패 vs 맨유 원정 3승2무3패"
-        }
-      ]
-    },
-    "actual_outcome": "HOME",
-    "actual_total_goals": 3,
-    "ai_win_correct": true,
-    "ai_total_correct": true,
-    "total_goal_error": 0.1
+    "total_goal_error": 2.37
   }
 ]
