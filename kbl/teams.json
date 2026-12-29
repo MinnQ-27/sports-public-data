@@ -14,11 +14,11 @@
     "home_losses": 3,
     "away_wins": 8,
     "away_losses": 5,
-    "avg_scored": 83.1,
-    "avg_conceded": 78.4,
+    "avg_scored": 82.4,
+    "avg_conceded": 77.8,
     "pace": 71.8,
-    "off_rating": 115.7,
-    "def_rating": 109.2,
+    "off_rating": 114.8,
+    "def_rating": 108.4,
     "streak": "2연승",
     "recent_games": [
       {
@@ -521,11 +521,11 @@
     "home_losses": 5,
     "away_wins": 3,
     "away_losses": 6,
-    "avg_scored": 77.8,
-    "avg_conceded": 80.2,
+    "avg_scored": 77.6,
+    "avg_conceded": 81.3,
     "pace": 74.8,
-    "off_rating": 104.0,
-    "def_rating": 107.2,
+    "off_rating": 103.7,
+    "def_rating": 108.7,
     "streak": "2연패",
     "recent_games": [
       {
@@ -690,11 +690,11 @@
     "home_losses": 6,
     "away_wins": 6,
     "away_losses": 6,
-    "avg_scored": 82.5,
-    "avg_conceded": 79.0,
+    "avg_scored": 83.2,
+    "avg_conceded": 78.6,
     "pace": 70.2,
-    "off_rating": 117.5,
-    "def_rating": 112.5,
+    "off_rating": 118.5,
+    "def_rating": 112.0,
     "streak": "2연패",
     "recent_games": [
       {
@@ -994,11 +994,11 @@
     "home_losses": 6,
     "away_wins": 6,
     "away_losses": 8,
-    "avg_scored": 78.4,
-    "avg_conceded": 83.3,
+    "avg_scored": 79.5,
+    "avg_conceded": 83.5,
     "pace": 74.1,
-    "off_rating": 105.8,
-    "def_rating": 112.4,
+    "off_rating": 107.3,
+    "def_rating": 112.7,
     "streak": "4연패",
     "recent_games": [
       {
@@ -1332,11 +1332,11 @@
     "home_losses": 7,
     "away_wins": 4,
     "away_losses": 8,
-    "avg_scored": 85.5,
-    "avg_conceded": 86.0,
+    "avg_scored": 85.6,
+    "avg_conceded": 86.9,
     "pace": 75.6,
-    "off_rating": 113.1,
-    "def_rating": 113.8,
+    "off_rating": 113.2,
+    "def_rating": 114.9,
     "streak": "1패",
     "recent_games": [
       {
@@ -1501,11 +1501,11 @@
     "home_losses": 8,
     "away_wins": 4,
     "away_losses": 10,
-    "avg_scored": 80.5,
-    "avg_conceded": 84.8,
+    "avg_scored": 80.2,
+    "avg_conceded": 84.3,
     "pace": 73.4,
-    "off_rating": 109.7,
-    "def_rating": 115.5,
+    "off_rating": 109.3,
+    "def_rating": 114.9,
     "streak": "1승",
     "recent_games": [
       {
@@ -1585,23 +1585,6 @@
       }
     ],
     "key_players": [
-      {
-        "player_id": "mb-1",
-        "name": "오마리 스펠맨",
-        "position": "PF/C",
-        "ppg": 20.2,
-        "rpg": 10.4,
-        "apg": 3.4,
-        "spg": 0.9,
-        "fg_pct": 48.6,
-        "three_p_pct": 36.2,
-        "eff": 25.4,
-        "is_foreign": true,
-        "form_trend": "HOT",
-        "status": "ACTIVE",
-        "status_reason": null,
-        "last_fg_pct": null
-      },
       {
         "player_id": "mb-2",
         "name": "다리우스 베즐리",
