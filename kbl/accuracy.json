@@ -1,13 +1,13 @@
 {
   "total_evaluated_games": 20,
-  "win_hits": 8,
-  "win_misses": 12,
-  "win_accuracy_pct": 40.0,
+  "win_hits": 9,
+  "win_misses": 11,
+  "win_accuracy_pct": 45.0,
   "total_ou_hits": 8,
   "total_ou_misses": 12,
   "total_ou_accuracy_pct": 40.0,
-  "avg_total_error": 17.0,
-  "recent_streak_text": "최근 승패 예측 1연속 적중 중",
+  "avg_total_error": 17.1,
+  "recent_streak_text": "최근 승패 예측 2연속 적중 중",
   "by_confidence": [
     {
       "tier": "HIGH",
@@ -23,15 +23,15 @@
       "win_hits": 3,
       "win_accuracy": 60.0,
       "total_hits": 2,
-      "total_accuracy": 33.3
+      "total_accuracy": 28.6
     },
     {
       "tier": "LOW",
       "games": 15,
-      "win_hits": 5,
-      "win_accuracy": 33.3,
+      "win_hits": 6,
+      "win_accuracy": 40.0,
       "total_hits": 4,
-      "total_accuracy": 50.0
+      "total_accuracy": 57.1
     }
   ],
   "evaluated_games": [
@@ -419,7 +419,7 @@
           {
             "label": "시즌 공수 효율",
             "home_score": 68.9,
-            "away_score": 62.0,
+            "away_score": 61.9,
             "weight": 0.3,
             "summary": "안양 정관장 Net +5.5 vs 창원 LG Net +5.4"
           },
@@ -663,10 +663,10 @@
         "home_losses": 6,
         "away_wins": 5,
         "away_losses": 8,
-        "avg_scored": 86.2,
+        "avg_scored": 86.8,
         "avg_conceded": 84.6,
         "pace": 72.9,
-        "off_rating": 118.2,
+        "off_rating": 119.1,
         "def_rating": 116.0,
         "streak": "2연승",
         "recent_games": [
@@ -837,22 +837,22 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 50.2,
-        "away_win_prob": 49.8,
-        "predicted_winner_code": "DB",
-        "predicted_winner_name": "원주 DB",
+        "home_win_prob": 49.7,
+        "away_win_prob": 50.3,
+        "predicted_winner_code": "KT",
+        "predicted_winner_name": "수원 KT",
         "win_confidence": "LOW",
         "predicted_home_score": 86.1,
-        "predicted_away_score": 84.0,
-        "predicted_total_points": 170.1,
+        "predicted_away_score": 84.1,
+        "predicted_total_points": 170.2,
         "total_line": 168.5,
         "total_pick": "OVER",
-        "total_prob": 63.0,
+        "total_prob": 63.8,
         "total_confidence": "MEDIUM",
-        "summary_headline": "원주 DB 승리 유력 (50.2%) · 총득점 168.5 기준 OVER (170.1점 예상)",
+        "summary_headline": "수원 KT 승리 유력 (50.3%) · 총득점 168.5 기준 OVER (170.2점 예상)",
         "deep_insights": [
           "에이스 매치업: 원주 DB 레이션 해먼즈(평균 21.2점·8.9리바운드) vs 수원 KT 패리스 배스(평균 25.4점·10.8리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.5(리그 평균 73.0)와 맞대결 평균 총득점 177.0점을 반영할 때 예상 총득점은 170.1점으로 기준점(168.5) 대비 +1.6점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.5(리그 평균 73.0)와 맞대결 평균 총득점 177.0점을 반영할 때 예상 총득점은 170.2점으로 기준점(168.5) 대비 +1.7점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 원주 DB은 최근 경기 평균 -5.2점 마진을 기록 중이며, 수원 KT은 -5.8점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 원주 DB 기준 평균 득실 마진 +11.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
@@ -860,9 +860,9 @@
           {
             "label": "시즌 공수 효율",
             "home_score": 38.9,
-            "away_score": 47.7,
+            "away_score": 49.5,
             "weight": 0.3,
-            "summary": "원주 DB Net -4.1 vs 수원 KT Net -0.1"
+            "summary": "원주 DB Net -4.1 vs 수원 KT Net +0.7"
           },
           {
             "label": "최근 5경기 득실점",
@@ -896,9 +896,9 @@
       },
       "actual_winner_code": "KT",
       "actual_total_points": 179,
-      "ai_win_correct": false,
+      "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_point_error": 8.9
+      "total_point_error": 8.8
     },
     {
       "game": {
@@ -1276,9 +1276,9 @@
           {
             "label": "시즌 공수 효율",
             "home_score": 63.5,
-            "away_score": 55.0,
+            "away_score": 54.9,
             "weight": 0.3,
-            "summary": "창원 LG Net +6.1 vs 고양 소노 Net +2.3"
+            "summary": "창원 LG Net +6.1 vs 고양 소노 Net +2.2"
           },
           {
             "label": "최근 5경기 득실점",
@@ -1520,11 +1520,11 @@
         "home_losses": 5,
         "away_wins": 8,
         "away_losses": 4,
-        "avg_scored": 80.9,
-        "avg_conceded": 85.3,
+        "avg_scored": 80.6,
+        "avg_conceded": 85.9,
         "pace": 72.4,
-        "off_rating": 111.7,
-        "def_rating": 117.8,
+        "off_rating": 111.3,
+        "def_rating": 118.6,
         "streak": "1패",
         "recent_games": [
           {
@@ -1694,22 +1694,22 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 62.4,
-        "away_win_prob": 37.6,
+        "home_win_prob": 63.0,
+        "away_win_prob": 37.0,
         "predicted_winner_code": "KOGAS",
         "predicted_winner_name": "대구 한국가스공사",
         "win_confidence": "MEDIUM",
-        "predicted_home_score": 86.4,
+        "predicted_home_score": 86.6,
         "predicted_away_score": 79.4,
-        "predicted_total_points": 165.8,
+        "predicted_total_points": 166.0,
         "total_line": 163.5,
         "total_pick": "OVER",
-        "total_prob": 68.3,
+        "total_prob": 69.7,
         "total_confidence": "MEDIUM",
-        "summary_headline": "대구 한국가스공사 승리 유력 (62.4%) · 총득점 163.5 기준 OVER (165.8점 예상)",
+        "summary_headline": "대구 한국가스공사 승리 유력 (63.0%) · 총득점 163.5 기준 OVER (166.0점 예상)",
         "deep_insights": [
           "에이스 매치업: 대구 한국가스공사 라건아(평균 19.4점·9.8리바운드) vs 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.2(리그 평균 73.0)와 맞대결 평균 총득점 151.0점을 반영할 때 예상 총득점은 165.8점으로 기준점(163.5) 대비 +2.3점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.2(리그 평균 73.0)와 맞대결 평균 총득점 151.0점을 반영할 때 예상 총득점은 166.0점으로 기준점(163.5) 대비 +2.5점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 대구 한국가스공사은 최근 경기 평균 +6.8점 마진을 기록 중이며, 서울 삼성은 +0.5점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 대구 한국가스공사 기준 평균 득실 마진 +13.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
@@ -1717,9 +1717,9 @@
           {
             "label": "시즌 공수 효율",
             "home_score": 72.1,
-            "away_score": 43.6,
+            "away_score": 41.4,
             "weight": 0.3,
-            "summary": "대구 한국가스공사 Net +9.0 vs 서울 삼성 Net -5.2"
+            "summary": "대구 한국가스공사 Net +9.0 vs 서울 삼성 Net -6.1"
           },
           {
             "label": "최근 5경기 득실점",
@@ -1755,7 +1755,7 @@
       "actual_total_points": 138,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_point_error": 27.8
+      "total_point_error": 28.0
     },
     {
       "game": {
@@ -2140,7 +2140,7 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 40.6,
+            "home_score": 40.7,
             "away_score": 29.6,
             "weight": 0.3,
             "summary": "서울 SK Net -4.6 vs 울산 현대모비스 Net -5.8"
@@ -2216,10 +2216,10 @@
         "home_losses": 6,
         "away_wins": 5,
         "away_losses": 8,
-        "avg_scored": 86.2,
+        "avg_scored": 86.8,
         "avg_conceded": 84.6,
         "pace": 72.9,
-        "off_rating": 118.2,
+        "off_rating": 119.1,
         "def_rating": 116.0,
         "streak": "2연승",
         "recent_games": [
@@ -2559,32 +2559,32 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 49.0,
-        "away_win_prob": 51.0,
+        "home_win_prob": 49.5,
+        "away_win_prob": 50.5,
         "predicted_winner_code": "KCC",
         "predicted_winner_name": "부산 KCC",
         "win_confidence": "LOW",
-        "predicted_home_score": 91.5,
+        "predicted_home_score": 91.6,
         "predicted_away_score": 90.9,
-        "predicted_total_points": 182.4,
+        "predicted_total_points": 182.5,
         "total_line": 177.5,
         "total_pick": "OVER",
         "total_prob": 82.0,
         "total_confidence": "HIGH",
-        "summary_headline": "부산 KCC 승리 유력 (51.0%) · 총득점 177.5 기준 OVER (182.4점 예상)",
+        "summary_headline": "부산 KCC 승리 유력 (50.5%) · 총득점 177.5 기준 OVER (182.5점 예상)",
         "deep_insights": [
           "에이스 매치업: 수원 KT 패리스 배스(평균 25.4점·10.8리바운드) vs 부산 KCC 숀 롱(평균 21.8점·10.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 74.2(리그 평균 73.0)와 맞대결 평균 총득점 203.0점을 반영할 때 예상 총득점은 182.4점으로 기준점(177.5) 대비 +4.9점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 74.2(리그 평균 73.0)와 맞대결 평균 총득점 203.0점을 반영할 때 예상 총득점은 182.5점으로 기준점(177.5) 대비 +5.0점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 수원 KT은 최근 경기 평균 -10.7점 마진을 기록 중이며, 부산 KCC은 +1.8점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 수원 KT 기준 평균 득실 마진 -1.0점으로 원정팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 46.8,
+            "home_score": 48.7,
             "away_score": 44.8,
             "weight": 0.3,
-            "summary": "수원 KT Net -0.5 vs 부산 KCC Net -1.1"
+            "summary": "수원 KT Net +0.4 vs 부산 KCC Net -1.1"
           },
           {
             "label": "최근 5경기 득실점",
@@ -2620,7 +2620,7 @@
       "actual_total_points": 165,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_point_error": 17.4
+      "total_point_error": 17.5
     },
     {
       "game": {
@@ -3267,11 +3267,11 @@
         "home_losses": 5,
         "away_wins": 8,
         "away_losses": 4,
-        "avg_scored": 80.9,
-        "avg_conceded": 85.3,
+        "avg_scored": 80.6,
+        "avg_conceded": 85.9,
         "pace": 72.4,
-        "off_rating": 111.7,
-        "def_rating": 117.8,
+        "off_rating": 111.3,
+        "def_rating": 118.6,
         "streak": "1패",
         "recent_games": [
           {
@@ -3450,32 +3450,32 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 53.1,
-        "away_win_prob": 46.9,
+        "home_win_prob": 53.8,
+        "away_win_prob": 46.2,
         "predicted_winner_code": "SK",
         "predicted_winner_name": "서울 SK",
         "win_confidence": "LOW",
-        "predicted_home_score": 82.8,
+        "predicted_home_score": 83.0,
         "predicted_away_score": 81.3,
-        "predicted_total_points": 164.1,
+        "predicted_total_points": 164.3,
         "total_line": 164.5,
         "total_pick": "UNDER",
-        "total_prob": 53.3,
+        "total_prob": 51.7,
         "total_confidence": "LOW",
-        "summary_headline": "서울 SK 승리 유력 (53.1%) · 총득점 164.5 기준 UNDER (164.1점 예상)",
+        "summary_headline": "서울 SK 승리 유력 (53.8%) · 총득점 164.5 기준 UNDER (164.3점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 SK 자밀 워니(평균 23.8점·11.4리바운드) vs 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.6(리그 평균 73.0)와 맞대결 평균 총득점 163.0점을 반영할 때 예상 총득점은 164.1점으로 기준점(164.5) 대비 -0.4점 낮은 언더 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 73.6(리그 평균 73.0)와 맞대결 평균 총득점 163.0점을 반영할 때 예상 총득점은 164.3점으로 기준점(164.5) 대비 -0.2점 낮은 언더 흐름입니다.",
           "최근 득실점 추세: 서울 SK은 최근 경기 평균 -4.0점 마진을 기록 중이며, 서울 삼성은 +0.3점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 2차례 맞대결에서 서울 SK 기준 평균 득실 마진 +1.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 40.8,
-            "away_score": 43.5,
+            "home_score": 40.9,
+            "away_score": 41.3,
             "weight": 0.3,
-            "summary": "서울 SK Net -4.6 vs 서울 삼성 Net -5.2"
+            "summary": "서울 SK Net -4.5 vs 서울 삼성 Net -6.2"
           },
           {
             "label": "최근 5경기 득실점",
@@ -3511,7 +3511,7 @@
       "actual_total_points": 189,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_point_error": 24.9
+      "total_point_error": 24.7
     },
     {
       "game": {
@@ -3874,8 +3874,8 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 45.8,
-        "away_win_prob": 54.2,
+        "home_win_prob": 45.9,
+        "away_win_prob": 54.1,
         "predicted_winner_code": "KOGAS",
         "predicted_winner_name": "대구 한국가스공사",
         "win_confidence": "LOW",
@@ -3886,7 +3886,7 @@
         "total_pick": "OVER",
         "total_prob": 78.6,
         "total_confidence": "HIGH",
-        "summary_headline": "대구 한국가스공사 승리 유력 (54.2%) · 총득점 157.5 기준 OVER (161.4점 예상)",
+        "summary_headline": "대구 한국가스공사 승리 유력 (54.1%) · 총득점 157.5 기준 OVER (161.4점 예상)",
         "deep_insights": [
           "에이스 매치업: 창원 LG 아셈 마레이(평균 19.8점·14.6리바운드) vs 대구 한국가스공사 라건아(평균 19.4점·9.8리바운드)의 효율 싸움이 승부처입니다.",
           "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 70.1(리그 평균 73.0)와 맞대결 평균 총득점 131.0점을 반영할 때 예상 총득점은 161.4점으로 기준점(157.5) 대비 +3.9점 높은 오버 흐름입니다.",
@@ -3897,7 +3897,7 @@
           {
             "label": "시즌 공수 효율",
             "home_score": 63.9,
-            "away_score": 71.7,
+            "away_score": 71.6,
             "weight": 0.3,
             "summary": "창원 LG Net +6.3 vs 대구 한국가스공사 Net +8.8"
           },
@@ -4303,7 +4303,7 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 54.7,
+            "home_score": 54.6,
             "away_score": 29.8,
             "weight": 0.3,
             "summary": "고양 소노 Net +2.1 vs 울산 현대모비스 Net -5.7"
@@ -4379,10 +4379,10 @@
         "home_losses": 6,
         "away_wins": 5,
         "away_losses": 8,
-        "avg_scored": 86.2,
+        "avg_scored": 86.8,
         "avg_conceded": 84.6,
         "pace": 72.9,
-        "off_rating": 118.2,
+        "off_rating": 119.1,
         "def_rating": 116.0,
         "streak": "2연승",
         "recent_games": [
@@ -4707,14 +4707,14 @@
         "away_code": "JKG",
         "home_wins": 1,
         "away_wins": 1,
-        "avg_total_points": 165.0,
-        "avg_home_margin": -1.0,
+        "avg_total_points": 166.0,
+        "avg_home_margin": 0.0,
         "recent_meetings": [
           {
             "date": "2026-10-20",
             "home_code": "KT",
             "away_code": "JKG",
-            "home_score": 83,
+            "home_score": 84,
             "away_score": 82,
             "season_id": "2026-27",
             "stage": "REGULAR"
@@ -4724,39 +4724,39 @@
             "home_code": "JKG",
             "away_code": "KT",
             "home_score": 84,
-            "away_score": 81,
+            "away_score": 82,
             "season_id": "2026-27",
             "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 53.4,
-        "away_win_prob": 46.6,
+        "home_win_prob": 54.2,
+        "away_win_prob": 45.8,
         "predicted_winner_code": "KT",
         "predicted_winner_name": "수원 KT",
         "win_confidence": "LOW",
-        "predicted_home_score": 85.3,
+        "predicted_home_score": 85.7,
         "predicted_away_score": 83.4,
-        "predicted_total_points": 168.7,
+        "predicted_total_points": 169.1,
         "total_line": 165.5,
         "total_pick": "OVER",
-        "total_prob": 74.4,
+        "total_prob": 76.9,
         "total_confidence": "HIGH",
-        "summary_headline": "수원 KT 승리 유력 (53.4%) · 총득점 165.5 기준 OVER (168.7점 예상)",
+        "summary_headline": "수원 KT 승리 유력 (54.2%) · 총득점 165.5 기준 OVER (169.1점 예상)",
         "deep_insights": [
           "에이스 매치업: 수원 KT 패리스 배스(평균 25.4점·10.8리바운드) vs 안양 정관장 라숀 토마스(평균 18.7점·9.4리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 72.3(리그 평균 73.0)와 맞대결 평균 총득점 165.0점을 반영할 때 예상 총득점은 168.7점으로 기준점(165.5) 대비 +3.2점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 72.3(리그 평균 73.0)와 맞대결 평균 총득점 166.0점을 반영할 때 예상 총득점은 169.1점으로 기준점(165.5) 대비 +3.6점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 수원 KT은 최근 경기 평균 -8.5점 마진을 기록 중이며, 안양 정관장은 -8.5점 마진을 보이고 있습니다.",
-          "상성 포인트: 최근 2차례 맞대결에서 수원 KT 기준 평균 득실 마진 -1.0점으로 원정팀 상성 우위가 확인됩니다."
+          "상성 포인트: 최근 2차례 맞대결에서 수원 KT 기준 평균 득실 마진 +0.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 48.3,
-            "away_score": 67.6,
+            "home_score": 50.4,
+            "away_score": 67.5,
             "weight": 0.3,
-            "summary": "수원 KT Net +0.2 vs 안양 정관장 Net +5.0"
+            "summary": "수원 KT Net +1.1 vs 안양 정관장 Net +4.9"
           },
           {
             "label": "최근 5경기 득실점",
@@ -4774,10 +4774,10 @@
           },
           {
             "label": "상대 전적 상성",
-            "home_score": 49.4,
-            "away_score": 50.6,
+            "home_score": 50.0,
+            "away_score": 50.0,
             "weight": 0.15,
-            "summary": "최근 맞대결 수원 KT 1승 1패 (평균 합계 165.0점)"
+            "summary": "최근 맞대결 수원 KT 1승 1패 (평균 합계 166.0점)"
           },
           {
             "label": "홈/원정 경기력",
@@ -4792,7 +4792,7 @@
       "actual_total_points": 155,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_point_error": 13.7
+      "total_point_error": 14.1
     },
     {
       "game": {
@@ -5203,7 +5203,7 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 42.7,
+            "home_score": 42.6,
             "away_score": 41.0,
             "weight": 0.3,
             "summary": "부산 KCC Net -2.1 vs 원주 DB Net -3.1"
@@ -5627,10 +5627,10 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 52.8,
-            "away_score": 73.3,
+            "home_score": 52.7,
+            "away_score": 73.2,
             "weight": 0.3,
-            "summary": "고양 소노 Net +1.3 vs 대구 한국가스공사 Net +9.6"
+            "summary": "고양 소노 Net +1.2 vs 대구 한국가스공사 Net +9.5"
           },
           {
             "label": "최근 5경기 득실점",
@@ -5703,11 +5703,11 @@
         "home_losses": 5,
         "away_wins": 8,
         "away_losses": 4,
-        "avg_scored": 80.9,
-        "avg_conceded": 85.3,
+        "avg_scored": 80.6,
+        "avg_conceded": 85.9,
         "pace": 72.4,
-        "off_rating": 111.7,
-        "def_rating": 117.8,
+        "off_rating": 111.3,
+        "def_rating": 118.6,
         "streak": "1패",
         "recent_games": [
           {
@@ -6038,32 +6038,32 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 58.3,
-        "away_win_prob": 41.7,
+        "home_win_prob": 57.6,
+        "away_win_prob": 42.4,
         "predicted_winner_code": "SAMSUNG",
         "predicted_winner_name": "서울 삼성",
         "win_confidence": "MEDIUM",
         "predicted_home_score": 82.8,
-        "predicted_away_score": 81.2,
-        "predicted_total_points": 164.0,
+        "predicted_away_score": 81.4,
+        "predicted_total_points": 164.2,
         "total_line": 165.5,
         "total_pick": "UNDER",
-        "total_prob": 62.2,
+        "total_prob": 60.7,
         "total_confidence": "MEDIUM",
-        "summary_headline": "서울 삼성 승리 유력 (58.3%) · 총득점 165.5 기준 UNDER (164.0점 예상)",
+        "summary_headline": "서울 삼성 승리 유력 (57.6%) · 총득점 165.5 기준 UNDER (164.2점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 울산 현대모비스 다리우스 베즐리(평균 18.9점·6.2리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 72.9(리그 평균 73.0)와 맞대결 평균 총득점 166.0점을 반영할 때 예상 총득점은 164.0점으로 기준점(165.5) 대비 -1.5점 낮은 언더 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 72.9(리그 평균 73.0)와 맞대결 평균 총득점 166.0점을 반영할 때 예상 총득점은 164.2점으로 기준점(165.5) 대비 -1.3점 낮은 언더 흐름입니다.",
           "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -1.0점 마진을 기록 중이며, 울산 현대모비스은 +6.5점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 2차례 맞대결에서 서울 삼성 기준 평균 득실 마진 +0.0점으로 홈팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 43.1,
-            "away_score": 30.2,
+            "home_score": 40.7,
+            "away_score": 30.4,
             "weight": 0.3,
-            "summary": "서울 삼성 Net -5.3 vs 울산 현대모비스 Net -5.5"
+            "summary": "서울 삼성 Net -6.4 vs 울산 현대모비스 Net -5.4"
           },
           {
             "label": "최근 5경기 득실점",
@@ -6099,7 +6099,7 @@
       "actual_total_points": 195,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_point_error": 31.0
+      "total_point_error": 30.8
     },
     {
       "game": {
@@ -6493,8 +6493,8 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 42.6,
-            "away_score": 64.3,
+            "home_score": 42.5,
+            "away_score": 64.4,
             "weight": 0.3,
             "summary": "부산 KCC Net -2.2 vs 창원 LG Net +6.5"
           },
@@ -6546,7 +6546,7 @@
         "status": "FINISHED",
         "home_code": "SAMSUNG",
         "away_code": "KT",
-        "total_line": 167.5,
+        "total_line": 168.5,
         "actual_home_score": 82,
         "actual_away_score": 76,
         "home_back_to_back": false,
@@ -6569,11 +6569,11 @@
         "home_losses": 5,
         "away_wins": 8,
         "away_losses": 4,
-        "avg_scored": 80.9,
-        "avg_conceded": 85.3,
+        "avg_scored": 80.6,
+        "avg_conceded": 85.9,
         "pace": 72.4,
-        "off_rating": 111.7,
-        "def_rating": 117.8,
+        "off_rating": 111.3,
+        "def_rating": 118.6,
         "streak": "1패",
         "recent_games": [
           {
@@ -6738,10 +6738,10 @@
         "home_losses": 6,
         "away_wins": 5,
         "away_losses": 8,
-        "avg_scored": 86.2,
+        "avg_scored": 86.8,
         "avg_conceded": 84.6,
         "pace": 72.9,
-        "off_rating": 118.2,
+        "off_rating": 119.1,
         "def_rating": 116.0,
         "streak": "2연승",
         "recent_games": [
@@ -6895,50 +6895,59 @@
       "h2h": {
         "home_code": "SAMSUNG",
         "away_code": "KT",
-        "home_wins": 1,
-        "away_wins": 0,
-        "avg_total_points": 163.0,
-        "avg_home_margin": 7.0,
+        "home_wins": 0,
+        "away_wins": 2,
+        "avg_total_points": 169.0,
+        "avg_home_margin": -3.0,
         "recent_meetings": [
           {
-            "date": "2026-11-09",
+            "date": "2026-10-20",
             "home_code": "SAMSUNG",
             "away_code": "KT",
-            "home_score": 85,
-            "away_score": 78,
+            "home_score": 84,
+            "away_score": 85,
+            "season_id": "2026-27",
+            "stage": "REGULAR"
+          },
+          {
+            "date": "2026-02-12",
+            "home_code": "KT",
+            "away_code": "SAMSUNG",
+            "home_score": 87,
+            "away_score": 82,
             "season_id": "2026-27",
             "stage": "REGULAR"
           }
         ]
       },
       "prediction": {
-        "home_win_prob": 47.8,
-        "away_win_prob": 52.2,
+        "home_win_prob": 45.2,
+        "away_win_prob": 54.8,
         "predicted_winner_code": "KT",
         "predicted_winner_name": "수원 KT",
         "win_confidence": "LOW",
         "predicted_home_score": 85.3,
-        "predicted_away_score": 83.3,
-        "predicted_total_points": 168.6,
-        "total_line": 167.5,
+        "predicted_away_score": 85.2,
+        "predicted_total_points": 170.5,
+        "total_line": 168.5,
         "total_pick": "OVER",
-        "total_prob": 59.1,
-        "total_confidence": "LOW",
-        "summary_headline": "수원 KT 승리 유력 (52.2%) · 총득점 167.5 기준 OVER (168.6점 예상)",
+        "total_prob": 66.1,
+        "total_confidence": "MEDIUM",
+        "summary_headline": "수원 KT 승리 유력 (54.8%) · 총득점 168.5 기준 OVER (170.5점 예상)",
         "deep_insights": [
           "에이스 매치업: 서울 삼성 케렘 칸터(평균 19.8점·9.6리바운드) vs 수원 KT 패리스 배스(평균 25.4점·10.8리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 72.7(리그 평균 73.0)와 맞대결 평균 총득점 163.0점을 반영할 때 예상 총득점은 168.6점으로 기준점(167.5) 대비 +1.1점 높은 오버 흐름입니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 72.7(리그 평균 73.0)와 맞대결 평균 총득점 169.0점을 반영할 때 예상 총득점은 170.5점으로 기준점(168.5) 대비 +2.0점 높은 오버 흐름입니다.",
           "최근 득실점 추세: 서울 삼성은 최근 경기 평균 -8.0점 마진을 기록 중이며, 수원 KT은 -11.0점 마진을 보이고 있습니다.",
-          "상성 포인트: 최근 1차례 맞대결에서 서울 삼성 기준 평균 득실 마진 +7.0점으로 홈팀 상성 우위가 확인됩니다.",
+          "상성 포인트: 최근 2차례 맞대결에서 서울 삼성 기준 평균 득실 마진 -3.0점으로 원정팀 상성 우위가 확인됩니다.",
           "체력 변수(백투백): 수원 KT은 전날 경기에 이어 2일 연속 경기(백투백)로 체력 저하 리스크가 승률 예측에 반영되었습니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 42.0,
-            "away_score": 49.4,
+            "home_score": 39.1,
+            "away_score": 52.0,
             "weight": 0.3,
-            "summary": "서울 삼성 Net -5.9 vs 수원 KT Net +0.7"
+            "summary": "서울 삼성 Net -7.2 vs 수원 KT Net +1.9"
           },
           {
             "label": "최근 5경기 득실점",
@@ -6956,10 +6965,10 @@
           },
           {
             "label": "상대 전적 상성",
-            "home_score": 52.6,
-            "away_score": 47.4,
+            "home_score": 48.1,
+            "away_score": 51.9,
             "weight": 0.15,
-            "summary": "최근 맞대결 서울 삼성 1승 0패 (평균 합계 163.0점)"
+            "summary": "최근 맞대결 서울 삼성 0승 2패 (평균 합계 169.0점)"
           },
           {
             "label": "홈/원정 경기력",
@@ -6974,7 +6983,7 @@
       "actual_total_points": 158,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_point_error": 10.6
+      "total_point_error": 12.5
     },
     {
       "game": {
@@ -7337,8 +7346,8 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 53.3,
-        "away_win_prob": 46.7,
+        "home_win_prob": 53.2,
+        "away_win_prob": 46.8,
         "predicted_winner_code": "SONO",
         "predicted_winner_name": "고양 소노",
         "win_confidence": "LOW",
@@ -7349,7 +7358,7 @@
         "total_pick": "UNDER",
         "total_prob": 80.7,
         "total_confidence": "HIGH",
-        "summary_headline": "고양 소노 승리 유력 (53.3%) · 총득점 161.5 기준 UNDER (157.2점 예상)",
+        "summary_headline": "고양 소노 승리 유력 (53.2%) · 총득점 161.5 기준 UNDER (157.2점 예상)",
         "deep_insights": [
           "에이스 매치업: 고양 소노 이정현(평균 19.6점·3.5리바운드) vs 서울 SK 자밀 워니(평균 23.8점·11.4리바운드)의 효율 싸움이 승부처입니다.",
           "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 74.9(리그 평균 73.0)와 맞대결 평균 총득점 154.0점을 반영할 때 예상 총득점은 157.2점으로 기준점(161.5) 대비 -4.3점 낮은 언더 흐름입니다.",
@@ -7360,10 +7369,10 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 53.7,
-            "away_score": 40.2,
+            "home_score": 53.5,
+            "away_score": 40.4,
             "weight": 0.3,
-            "summary": "고양 소노 Net +1.7 vs 서울 SK Net -4.8"
+            "summary": "고양 소노 Net +1.6 vs 서울 SK Net -4.7"
           },
           {
             "label": "최근 5경기 득실점",
@@ -7788,8 +7797,8 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 44.9,
-        "away_win_prob": 55.1,
+        "home_win_prob": 45.0,
+        "away_win_prob": 55.0,
         "predicted_winner_code": "KOGAS",
         "predicted_winner_name": "대구 한국가스공사",
         "win_confidence": "LOW",
@@ -7800,7 +7809,7 @@
         "total_pick": "OVER",
         "total_prob": 59.1,
         "total_confidence": "LOW",
-        "summary_headline": "대구 한국가스공사 승리 유력 (55.1%) · 총득점 162.5 기준 OVER (163.6점 예상)",
+        "summary_headline": "대구 한국가스공사 승리 유력 (55.0%) · 총득점 162.5 기준 OVER (163.6점 예상)",
         "deep_insights": [
           "에이스 매치업: 안양 정관장 라숀 토마스(평균 18.7점·9.4리바운드) vs 대구 한국가스공사 라건아(평균 19.4점·9.8리바운드)의 효율 싸움이 승부처입니다.",
           "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 70.8(리그 평균 73.0)와 맞대결 평균 총득점 162.0점을 반영할 때 예상 총득점은 163.6점으로 기준점(162.5) 대비 +1.1점 높은 오버 흐름입니다.",
@@ -7810,10 +7819,10 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 67.9,
-            "away_score": 72.5,
+            "home_score": 67.8,
+            "away_score": 72.3,
             "weight": 0.3,
-            "summary": "안양 정관장 Net +5.1 vs 대구 한국가스공사 Net +9.2"
+            "summary": "안양 정관장 Net +5.0 vs 대구 한국가스공사 Net +9.1"
           },
           {
             "label": "최근 5경기 득실점",
@@ -7886,10 +7895,10 @@
         "home_losses": 6,
         "away_wins": 5,
         "away_losses": 8,
-        "avg_scored": 86.2,
+        "avg_scored": 86.8,
         "avg_conceded": 84.6,
         "pace": 72.9,
-        "off_rating": 118.2,
+        "off_rating": 119.1,
         "def_rating": 116.0,
         "streak": "2연승",
         "recent_games": [
@@ -8212,39 +8221,39 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 54.9,
-        "away_win_prob": 45.1,
+        "home_win_prob": 55.7,
+        "away_win_prob": 44.3,
         "predicted_winner_code": "KT",
         "predicted_winner_name": "수원 KT",
         "win_confidence": "LOW",
-        "predicted_home_score": 83.4,
+        "predicted_home_score": 83.6,
         "predicted_away_score": 81.9,
-        "predicted_total_points": 165.3,
+        "predicted_total_points": 165.5,
         "total_line": 164.5,
         "total_pick": "OVER",
-        "total_prob": 56.6,
+        "total_prob": 58.3,
         "total_confidence": "LOW",
-        "summary_headline": "수원 KT 승리 유력 (54.9%) · 총득점 164.5 기준 OVER (165.3점 예상)",
+        "summary_headline": "수원 KT 승리 유력 (55.7%) · 총득점 164.5 기준 OVER (165.5점 예상)",
         "deep_insights": [
           "에이스 매치업: 수원 KT 패리스 배스(평균 25.4점·10.8리바운드) vs 창원 LG 아셈 마레이(평균 19.8점·14.6리바운드)의 효율 싸움이 승부처입니다.",
-          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.6(리그 평균 73.0)와 맞대결 평균 총득점 164.0점을 반영할 때 예상 총득점은 165.3점으로 기준점(164.5) 대비 +0.8점 높은 오버 흐름입니다.",
-          "최근 득실점 추세: 수원 KT은 최근 경기 평균 +1.6점 마진을 기록 중이며, 창원 LG은 +4.1점 마진을 보이고 있습니다.",
+          "페이스 & 득점 흐름: 양 팀 합산 평균 페이스 71.6(리그 평균 73.0)와 맞대결 평균 총득점 164.0점을 반영할 때 예상 총득점은 165.5점으로 기준점(164.5) 대비 +1.0점 높은 오버 흐름입니다.",
+          "최근 득실점 추세: 수원 KT은 최근 경기 평균 +2.2점 마진을 기록 중이며, 창원 LG은 +4.1점 마진을 보이고 있습니다.",
           "상성 포인트: 최근 1차례 맞대결에서 수원 KT 기준 평균 득실 마진 -2.0점으로 원정팀 상성 우위가 확인됩니다."
         ],
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 49.8,
-            "away_score": 63.0,
+            "home_score": 52.6,
+            "away_score": 62.9,
             "weight": 0.3,
-            "summary": "수원 KT Net +0.9 vs 창원 LG Net +5.9"
+            "summary": "수원 KT Net +2.1 vs 창원 LG Net +5.9"
           },
           {
             "label": "최근 5경기 득실점",
             "home_score": 50.0,
             "away_score": 50.0,
             "weight": 0.25,
-            "summary": "수원 KT 최근 86.2득/84.6실 vs 창원 LG 82.5득/78.4실"
+            "summary": "수원 KT 최근 86.8득/84.6실 vs 창원 LG 82.5득/78.4실"
           },
           {
             "label": "핵심 선수단 전력",
@@ -8273,7 +8282,7 @@
       "actual_total_points": 191,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_point_error": 25.7
+      "total_point_error": 25.5
     },
     {
       "game": {
@@ -8675,10 +8684,10 @@
         "factors": [
           {
             "label": "시즌 공수 효율",
-            "home_score": 39.7,
+            "home_score": 39.9,
             "away_score": 41.3,
             "weight": 0.3,
-            "summary": "서울 SK Net -5.0 vs 원주 DB Net -3.0"
+            "summary": "서울 SK Net -4.9 vs 원주 DB Net -3.0"
           },
           {
             "label": "최근 5경기 득실점",
