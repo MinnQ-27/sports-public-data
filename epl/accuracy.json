@@ -6,7 +6,7 @@
   "total_ou_hits": 10,
   "total_ou_misses": 10,
   "total_ou_accuracy_pct": 50.0,
-  "avg_total_error": 1.32,
+  "avg_total_error": 1.31,
   "recent_streak_text": "최근 승무패 예측 2연속 미적중",
   "by_confidence": [
     {
@@ -141,7 +141,7 @@
             "position": "FW",
             "goals": 10,
             "assists": 1,
-            "xg_per90": 0.53,
+            "xg_per90": 0.5,
             "rating": 7.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -153,7 +153,7 @@
             "position": "FW",
             "goals": 8,
             "assists": 0,
-            "xg_per90": 0.46,
+            "xg_per90": 0.43,
             "rating": 7.5,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -165,7 +165,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 8,
-            "xg_per90": 0.19,
+            "xg_per90": 0.17,
             "rating": 7.5,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -259,35 +259,35 @@
         "key_players": [
           {
             "player_id": "LIV-ESPN-1",
-            "name": "알렉산데르 이사크",
-            "position": "FW",
-            "goals": 7,
-            "assists": 0,
-            "xg_per90": 0.38,
-            "rating": 7.4,
+            "name": "플로리안 비르츠",
+            "position": "MF",
+            "goals": 4,
+            "assists": 8,
+            "xg_per90": 0.19,
+            "rating": 7.6,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "LIV-ESPN-2",
-            "name": "플로리안 비르츠",
-            "position": "MF",
-            "goals": 3,
-            "assists": 6,
-            "xg_per90": 0.15,
-            "rating": 7.3,
+            "name": "알렉산데르 이사크",
+            "position": "FW",
+            "goals": 7,
+            "assists": 0,
+            "xg_per90": 0.35,
+            "rating": 7.4,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "LIV-ESPN-3",
-            "name": "코디 각포",
-            "position": "FW",
+            "name": "Dominik Szoboszlai",
+            "position": "MF",
             "goals": 3,
-            "assists": 3,
-            "xg_per90": 0.26,
+            "assists": 4,
+            "xg_per90": 0.16,
             "rating": 7.1,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -315,25 +315,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 46.7,
-        "draw_prob": 25.9,
+        "home_win_prob": 46.6,
+        "draw_prob": 26.0,
         "away_win_prob": 27.4,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "빌라 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.6,
-        "predicted_away_goals": 1.16,
+        "predicted_home_goals": 1.59,
+        "predicted_away_goals": 1.15,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 2.76,
+        "predicted_total_goals": 2.74,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 51.3,
-        "btts_prob": 54.9,
-        "summary_headline": "빌라 승 (46.7%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 50.8,
+        "btts_prob": 54.6,
+        "summary_headline": "빌라 승 (46.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 빌라 1.60골 vs 리버풀 1.16골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.76골로 OVER 확률 51.3%, 양팀 모두 득점할 확률은 54.9%입니다.",
-          "핵심 선수 매치업: 빌라 니콜라 잭슨(10골 1도움) vs 리버풀 알렉산데르 이사크(7골 0도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 빌라 1.59골 vs 리버풀 1.15골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.74골로 OVER 확률 50.8%, 양팀 모두 득점할 확률은 54.6%입니다.",
+          "핵심 선수 매치업: 빌라 니콜라 잭슨(10골 1도움) vs 리버풀 플로리안 비르츠(4골 8도움)."
         ],
         "factors": [
           {
@@ -353,9 +353,9 @@
           {
             "label": "핵심 공격수/미드필더",
             "home_score": 95.6,
-            "away_score": 68.4,
+            "away_score": 75.8,
             "weight": 0.2,
-            "summary": "니콜라 잭슨(10골) vs 알렉산데르 이사크(7골)"
+            "summary": "니콜라 잭슨(10골) vs 플로리안 비르츠(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -377,7 +377,7 @@
       "actual_total_goals": 7,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 4.24
+      "total_goal_error": 4.26
     },
     {
       "game": {
@@ -485,7 +485,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 3,
-            "xg_per90": 0.16,
+            "xg_per90": 0.15,
             "rating": 7.1,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -509,7 +509,7 @@
             "position": "MF",
             "goals": 2,
             "assists": 3,
-            "xg_per90": 0.17,
+            "xg_per90": 0.16,
             "rating": 6.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -607,7 +607,7 @@
             "position": "FW",
             "goals": 6,
             "assists": 5,
-            "xg_per90": 0.3,
+            "xg_per90": 0.29,
             "rating": 7.6,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -619,7 +619,7 @@
             "position": "MF",
             "goals": 6,
             "assists": 1,
-            "xg_per90": 0.3,
+            "xg_per90": 0.29,
             "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -629,10 +629,10 @@
             "player_id": "BOU-ESPN-3",
             "name": "저스틴 클라위버르트",
             "position": "FW",
-            "goals": 3,
+            "goals": 4,
             "assists": 3,
-            "xg_per90": 0.19,
-            "rating": 7.1,
+            "xg_per90": 0.23,
+            "rating": 7.2,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -659,9 +659,9 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 38.7,
+        "home_win_prob": 38.6,
         "draw_prob": 26.4,
-        "away_win_prob": 34.9,
+        "away_win_prob": 35.0,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "팰리스 승",
         "win_confidence": "LOW",
@@ -673,7 +673,7 @@
         "total_pick": "OVER",
         "total_prob": 52.2,
         "btts_prob": 56.8,
-        "summary_headline": "팰리스 승 (38.7%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "summary_headline": "팰리스 승 (38.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.44골 vs 본머스 1.36골로 가장 유력한 스코어는 2 : 1입니다.",
           "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.80골로 OVER 확률 52.2%, 양팀 모두 득점할 확률은 56.8%입니다.",
@@ -697,7 +697,7 @@
           {
             "label": "핵심 공격수/미드필더",
             "home_score": 51.0,
-            "away_score": 73.3,
+            "away_score": 75.8,
             "weight": 0.2,
             "summary": "예레미 피노(3골) vs 에바니우송(6골)"
           },
@@ -829,7 +829,7 @@
             "position": "FW",
             "goals": 4,
             "assists": 1,
-            "xg_per90": 0.23,
+            "xg_per90": 0.22,
             "rating": 7.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -950,8 +950,8 @@
             "name": "카이 하베르츠",
             "position": "FW",
             "goals": 7,
-            "assists": 1,
-            "xg_per90": 0.35,
+            "assists": 2,
+            "xg_per90": 0.33,
             "rating": 7.5,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -963,7 +963,7 @@
             "position": "MF",
             "goals": 5,
             "assists": 2,
-            "xg_per90": 0.25,
+            "xg_per90": 0.24,
             "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -1012,16 +1012,16 @@
         "predicted_home_goals": 0.94,
         "predicted_away_goals": 1.78,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 2.73,
+        "predicted_total_goals": 2.72,
         "total_line": 2.5,
         "total_pick": "OVER",
         "total_prob": 50.5,
-        "btts_prob": 51.0,
+        "btts_prob": 50.9,
         "summary_headline": "아스널 승 (56.2%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.94골 vs 아스널 1.78골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.73골로 OVER 확률 50.5%, 양팀 모두 득점할 확률은 51.0%입니다.",
-          "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 아스널 카이 하베르츠(7골 1도움)."
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.72골로 OVER 확률 50.5%, 양팀 모두 득점할 확률은 50.9%입니다.",
+          "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 아스널 카이 하베르츠(7골 2도움)."
         ],
         "factors": [
           {
@@ -1065,7 +1065,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 0.27
+      "total_goal_error": 0.28
     },
     {
       "game": {
@@ -1185,7 +1185,7 @@
             "position": "DF",
             "goals": 3,
             "assists": 1,
-            "xg_per90": 0.15,
+            "xg_per90": 0.14,
             "rating": 6.9,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -1197,7 +1197,7 @@
             "position": "FW",
             "goals": 3,
             "assists": 1,
-            "xg_per90": 0.17,
+            "xg_per90": 0.16,
             "rating": 6.9,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -1293,10 +1293,10 @@
             "player_id": "CHE-ESPN-1",
             "name": "주앙 페드루",
             "position": "FW",
-            "goals": 8,
+            "goals": 9,
             "assists": 3,
             "xg_per90": 0.86,
-            "rating": 7.8,
+            "rating": 7.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -1305,10 +1305,10 @@
             "player_id": "CHE-ESPN-2",
             "name": "모건 로저스",
             "position": "MF",
-            "goals": 6,
-            "assists": 3,
-            "xg_per90": 0.3,
-            "rating": 7.5,
+            "goals": 7,
+            "assists": 4,
+            "xg_per90": 0.33,
+            "rating": 7.7,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -1319,7 +1319,7 @@
             "position": "MF",
             "goals": 4,
             "assists": 4,
-            "xg_per90": 0.2,
+            "xg_per90": 0.19,
             "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -1347,25 +1347,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 23.9,
+        "home_win_prob": 23.8,
         "draw_prob": 23.6,
-        "away_win_prob": 52.5,
+        "away_win_prob": 52.6,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "첼시 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.19,
-        "predicted_away_goals": 1.86,
+        "predicted_home_goals": 1.18,
+        "predicted_away_goals": 1.87,
         "predicted_score_text": "1 : 2",
         "predicted_total_goals": 3.05,
         "total_line": 2.5,
         "total_pick": "OVER",
         "total_prob": 57.9,
-        "btts_prob": 58.8,
-        "summary_headline": "첼시 승 (52.5%) · 예상 스코어 1 : 2 · 2.5 OVER",
+        "btts_prob": 58.7,
+        "summary_headline": "첼시 승 (52.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.19골 vs 첼시 1.86골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.05골로 OVER 확률 57.9%, 양팀 모두 득점할 확률은 58.8%입니다.",
-          "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 첼시 주앙 페드루(8골 3도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.18골 vs 첼시 1.87골로 가장 유력한 스코어는 1 : 2입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.05골로 OVER 확률 57.9%, 양팀 모두 득점할 확률은 58.7%입니다.",
+          "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 첼시 주앙 페드루(9골 3도움)."
         ],
         "factors": [
           {
@@ -1385,9 +1385,9 @@
           {
             "label": "핵심 공격수/미드필더",
             "home_score": 28.0,
-            "away_score": 88.2,
+            "away_score": 95.6,
             "weight": 0.2,
-            "summary": "훌리오 엔시소(2골) vs 주앙 페드루(8골)"
+            "summary": "훌리오 엔시소(2골) vs 주앙 페드루(9골)"
           },
           {
             "label": "상대 전적 상성",
@@ -1515,10 +1515,10 @@
             "player_id": "MUN-ESPN-1",
             "name": "브루노 페르난데스",
             "position": "MF",
-            "goals": 7,
+            "goals": 8,
             "assists": 5,
-            "xg_per90": 0.38,
-            "rating": 7.8,
+            "xg_per90": 0.4,
+            "rating": 7.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -1528,9 +1528,9 @@
             "name": "브라이언 음뵈모",
             "position": "FW",
             "goals": 5,
-            "assists": 1,
-            "xg_per90": 0.25,
-            "rating": 7.2,
+            "assists": 2,
+            "xg_per90": 0.24,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -1639,7 +1639,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 1,
-            "xg_per90": 0.22,
+            "xg_per90": 0.2,
             "rating": 6.9,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -1651,7 +1651,7 @@
             "position": "DF",
             "goals": 1,
             "assists": 4,
-            "xg_per90": 0.06,
+            "xg_per90": 0.05,
             "rating": 6.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -1663,7 +1663,7 @@
             "position": "FW",
             "goals": 3,
             "assists": 0,
-            "xg_per90": 0.19,
+            "xg_per90": 0.17,
             "rating": 6.8,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -1691,25 +1691,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 38.1,
+        "home_win_prob": 38.2,
         "draw_prob": 26.3,
-        "away_win_prob": 35.6,
+        "away_win_prob": 35.5,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "맨유 승",
         "win_confidence": "LOW",
         "predicted_home_goals": 1.43,
-        "predicted_away_goals": 1.38,
+        "predicted_away_goals": 1.37,
         "predicted_score_text": "2 : 1",
         "predicted_total_goals": 2.81,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 52.5,
-        "btts_prob": 57.1,
-        "summary_headline": "맨유 승 (38.1%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 52.4,
+        "btts_prob": 57.0,
+        "summary_headline": "맨유 승 (38.2%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 맨유 1.43골 vs 선덜랜드 1.38골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.81골로 OVER 확률 52.5%, 양팀 모두 득점할 확률은 57.1%입니다.",
-          "핵심 선수 매치업: 맨유 브루노 페르난데스(7골 5도움) vs 선덜랜드 엔조 르 페(3골 1도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 맨유 1.43골 vs 선덜랜드 1.37골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.81골로 OVER 확률 52.4%, 양팀 모두 득점할 확률은 57.0%입니다.",
+          "핵심 선수 매치업: 맨유 브루노 페르난데스(8골 5도움) vs 선덜랜드 엔조 르 페(3골 1도움)."
         ],
         "factors": [
           {
@@ -1728,10 +1728,10 @@
           },
           {
             "label": "핵심 공격수/미드필더",
-            "home_score": 73.3,
+            "home_score": 78.3,
             "away_score": 25.6,
             "weight": 0.2,
-            "summary": "브루노 페르난데스(7골) vs 엔조 르 페(3골)"
+            "summary": "브루노 페르난데스(8골) vs 엔조 르 페(3골)"
           },
           {
             "label": "상대 전적 상성",
@@ -1859,10 +1859,10 @@
             "player_id": "NEW-ESPN-1",
             "name": "하비 반스",
             "position": "MF",
-            "goals": 8,
+            "goals": 10,
             "assists": 3,
-            "xg_per90": 0.4,
-            "rating": 7.8,
+            "xg_per90": 0.48,
+            "rating": 8.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -1873,7 +1873,7 @@
             "position": "MF",
             "goals": 2,
             "assists": 4,
-            "xg_per90": 0.11,
+            "xg_per90": 0.1,
             "rating": 7.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -1885,7 +1885,7 @@
             "position": "FW",
             "goals": 3,
             "assists": 0,
-            "xg_per90": 0.26,
+            "xg_per90": 0.24,
             "rating": 6.8,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -1981,10 +1981,10 @@
             "player_id": "NFO-ESPN-1",
             "name": "모건 깁스-화이트",
             "position": "MF",
-            "goals": 3,
+            "goals": 4,
             "assists": 4,
-            "xg_per90": 0.16,
-            "rating": 7.1,
+            "xg_per90": 0.2,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -1993,10 +1993,10 @@
             "player_id": "NFO-ESPN-2",
             "name": "리암 델랍",
             "position": "FW",
-            "goals": 5,
+            "goals": 6,
             "assists": 0,
-            "xg_per90": 0.29,
-            "rating": 7.1,
+            "xg_per90": 0.32,
+            "rating": 7.2,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -2007,7 +2007,7 @@
             "position": "FW",
             "goals": 4,
             "assists": 1,
-            "xg_per90": 0.22,
+            "xg_per90": 0.2,
             "rating": 7.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -2035,25 +2035,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 46.9,
-        "draw_prob": 25.7,
+        "home_win_prob": 47.0,
+        "draw_prob": 25.6,
         "away_win_prob": 27.4,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "뉴캐슬 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.62,
+        "predicted_home_goals": 1.63,
         "predicted_away_goals": 1.18,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 2.79,
+        "predicted_total_goals": 2.81,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 52.1,
-        "btts_prob": 55.6,
-        "summary_headline": "뉴캐슬 승 (46.9%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 52.4,
+        "btts_prob": 55.8,
+        "summary_headline": "뉴캐슬 승 (47.0%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.62골 vs 노팅엄 1.18골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.79골로 OVER 확률 52.1%, 양팀 모두 득점할 확률은 55.6%입니다.",
-          "핵심 선수 매치업: 뉴캐슬 하비 반스(8골 3도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.63골 vs 노팅엄 1.18골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.81골로 OVER 확률 52.4%, 양팀 모두 득점할 확률은 55.8%입니다.",
+          "핵심 선수 매치업: 뉴캐슬 하비 반스(10골 3도움) vs 노팅엄 모건 깁스-화이트(4골 4도움)."
         ],
         "factors": [
           {
@@ -2072,10 +2072,10 @@
           },
           {
             "label": "핵심 공격수/미드필더",
-            "home_score": 57.0,
-            "away_score": 53.5,
+            "home_score": 61.9,
+            "away_score": 61.0,
             "weight": 0.2,
-            "summary": "하비 반스(8골) vs 모건 깁스-화이트(3골)"
+            "summary": "하비 반스(10골) vs 모건 깁스-화이트(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -2097,7 +2097,7 @@
       "actual_total_goals": 4,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 1.21
+      "total_goal_error": 1.19
     },
     {
       "game": {
@@ -2203,10 +2203,10 @@
             "player_id": "COV-ESPN-1",
             "name": "잭 루도니",
             "position": "MF",
-            "goals": 4,
+            "goals": 5,
             "assists": 3,
-            "xg_per90": 0.22,
-            "rating": 7.2,
+            "xg_per90": 0.25,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -2229,7 +2229,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 0,
-            "xg_per90": 0.2,
+            "xg_per90": 0.19,
             "rating": 6.8,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -2323,35 +2323,35 @@
         "key_players": [
           {
             "player_id": "BRE-ESPN-1",
-            "name": "킨 루이스-포터",
+            "name": "이고르 티아고",
             "position": "FW",
-            "goals": 5,
-            "assists": 1,
-            "xg_per90": 0.25,
-            "rating": 7.2,
+            "goals": 4,
+            "assists": 4,
+            "xg_per90": 0.23,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "BRE-ESPN-2",
-            "name": "당고 와타라",
+            "name": "킨 루이스-포터",
             "position": "FW",
-            "goals": 3,
-            "assists": 3,
-            "xg_per90": 0.15,
-            "rating": 7.1,
+            "goals": 5,
+            "assists": 1,
+            "xg_per90": 0.24,
+            "rating": 7.2,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "BRE-ESPN-3",
-            "name": "이고르 티아고",
+            "name": "제이든 앤서니",
             "position": "FW",
             "goals": 3,
-            "assists": 3,
-            "xg_per90": 0.19,
+            "assists": 4,
+            "xg_per90": 0.15,
             "rating": 7.1,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -2391,13 +2391,13 @@
         "predicted_total_goals": 2.79,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 51.9,
-        "btts_prob": 54.3,
+        "total_prob": 52.1,
+        "btts_prob": 54.4,
         "summary_headline": "브렌트포드 승 (50.9%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.09골 vs 브렌트포드 1.70골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.79골로 OVER 확률 51.9%, 양팀 모두 득점할 확률은 54.3%입니다.",
-          "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.79골로 OVER 확률 52.1%, 양팀 모두 득점할 확률은 54.4%입니다.",
+          "핵심 선수 매치업: 코벤트리 잭 루도니(5골 3도움) vs 브렌트포드 이고르 티아고(4골 4도움)."
         ],
         "factors": [
           {
@@ -2416,10 +2416,10 @@
           },
           {
             "label": "핵심 공격수/미드필더",
-            "home_score": 39.6,
-            "away_score": 58.5,
+            "home_score": 42.1,
+            "away_score": 63.4,
             "weight": 0.2,
-            "summary": "잭 루도니(4골) vs 킨 루이스-포터(5골)"
+            "summary": "잭 루도니(5골) vs 이고르 티아고(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -3579,10 +3579,10 @@
             "player_id": "MUN-ESPN-1",
             "name": "브루노 페르난데스",
             "position": "MF",
-            "goals": 7,
+            "goals": 8,
             "assists": 5,
-            "xg_per90": 0.38,
-            "rating": 7.8,
+            "xg_per90": 0.4,
+            "rating": 7.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -3592,9 +3592,9 @@
             "name": "브라이언 음뵈모",
             "position": "FW",
             "goals": 5,
-            "assists": 1,
-            "xg_per90": 0.25,
-            "rating": 7.2,
+            "assists": 2,
+            "xg_per90": 0.24,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -3701,10 +3701,10 @@
             "player_id": "NFO-ESPN-1",
             "name": "모건 깁스-화이트",
             "position": "MF",
-            "goals": 3,
+            "goals": 4,
             "assists": 4,
-            "xg_per90": 0.16,
-            "rating": 7.1,
+            "xg_per90": 0.2,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -3713,10 +3713,10 @@
             "player_id": "NFO-ESPN-2",
             "name": "리암 델랍",
             "position": "FW",
-            "goals": 5,
+            "goals": 6,
             "assists": 0,
-            "xg_per90": 0.29,
-            "rating": 7.1,
+            "xg_per90": 0.32,
+            "rating": 7.2,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -3727,7 +3727,7 @@
             "position": "FW",
             "goals": 4,
             "assists": 1,
-            "xg_per90": 0.22,
+            "xg_per90": 0.2,
             "rating": 7.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -3755,25 +3755,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 34.5,
+        "home_win_prob": 34.4,
         "draw_prob": 25.7,
-        "away_win_prob": 39.8,
+        "away_win_prob": 39.9,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "노팅엄 승",
         "win_confidence": "LOW",
-        "predicted_home_goals": 1.39,
-        "predicted_away_goals": 1.51,
+        "predicted_home_goals": 1.4,
+        "predicted_away_goals": 1.52,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 2.91,
+        "predicted_total_goals": 2.92,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 54.8,
-        "btts_prob": 58.7,
-        "summary_headline": "노팅엄 승 (39.8%) · 예상 스코어 1 : 2 · 2.5 OVER",
+        "total_prob": 55.0,
+        "btts_prob": 58.9,
+        "summary_headline": "노팅엄 승 (39.9%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 맨유 1.39골 vs 노팅엄 1.51골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.91골로 OVER 확률 54.8%, 양팀 모두 득점할 확률은 58.7%입니다.",
-          "핵심 선수 매치업: 맨유 브루노 페르난데스(7골 5도움) vs 노팅엄 모건 깁스-화이트(3골 4도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 맨유 1.40골 vs 노팅엄 1.52골로 가장 유력한 스코어는 1 : 2입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.92골로 OVER 확률 55.0%, 양팀 모두 득점할 확률은 58.9%입니다.",
+          "핵심 선수 매치업: 맨유 브루노 페르난데스(8골 5도움) vs 노팅엄 모건 깁스-화이트(4골 4도움)."
         ],
         "factors": [
           {
@@ -3792,10 +3792,10 @@
           },
           {
             "label": "핵심 공격수/미드필더",
-            "home_score": 73.3,
-            "away_score": 53.5,
+            "home_score": 78.3,
+            "away_score": 61.0,
             "weight": 0.2,
-            "summary": "브루노 페르난데스(7골) vs 모건 깁스-화이트(3골)"
+            "summary": "브루노 페르난데스(8골) vs 모건 깁스-화이트(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -3817,7 +3817,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 0.91
+      "total_goal_error": 0.92
     },
     {
       "game": {
@@ -3925,7 +3925,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 3,
-            "xg_per90": 0.16,
+            "xg_per90": 0.15,
             "rating": 7.1,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -3949,7 +3949,7 @@
             "position": "MF",
             "goals": 2,
             "assists": 3,
-            "xg_per90": 0.17,
+            "xg_per90": 0.16,
             "rating": 6.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -4046,8 +4046,8 @@
             "name": "카이 하베르츠",
             "position": "FW",
             "goals": 7,
-            "assists": 1,
-            "xg_per90": 0.35,
+            "assists": 2,
+            "xg_per90": 0.33,
             "rating": 7.5,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -4059,7 +4059,7 @@
             "position": "MF",
             "goals": 5,
             "assists": 2,
-            "xg_per90": 0.25,
+            "xg_per90": 0.24,
             "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -4100,24 +4100,24 @@
       },
       "prediction": {
         "home_win_prob": 29.3,
-        "draw_prob": 24.5,
-        "away_win_prob": 46.2,
+        "draw_prob": 24.6,
+        "away_win_prob": 46.1,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "아스널 승",
         "win_confidence": "MEDIUM",
         "predicted_home_goals": 1.33,
-        "predicted_away_goals": 1.73,
+        "predicted_away_goals": 1.72,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 3.06,
+        "predicted_total_goals": 3.05,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 58.1,
-        "btts_prob": 60.6,
-        "summary_headline": "아스널 승 (46.2%) · 예상 스코어 1 : 2 · 2.5 OVER",
+        "total_prob": 58.0,
+        "btts_prob": 60.4,
+        "summary_headline": "아스널 승 (46.1%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.33골 vs 아스널 1.73골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.06골로 OVER 확률 58.1%, 양팀 모두 득점할 확률은 60.6%입니다.",
-          "핵심 선수 매치업: 팰리스 예레미 피노(3골 3도움) vs 아스널 카이 하베르츠(7골 1도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 팰리스 1.33골 vs 아스널 1.72골로 가장 유력한 스코어는 1 : 2입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.05골로 OVER 확률 58.0%, 양팀 모두 득점할 확률은 60.4%입니다.",
+          "핵심 선수 매치업: 팰리스 예레미 피노(3골 3도움) vs 아스널 카이 하베르츠(7골 2도움)."
         ],
         "factors": [
           {
@@ -4161,7 +4161,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 1.06
+      "total_goal_error": 1.05
     },
     {
       "game": {
@@ -4391,7 +4391,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 1,
-            "xg_per90": 0.22,
+            "xg_per90": 0.2,
             "rating": 6.9,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -4403,7 +4403,7 @@
             "position": "DF",
             "goals": 1,
             "assists": 4,
-            "xg_per90": 0.06,
+            "xg_per90": 0.05,
             "rating": 6.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -4415,7 +4415,7 @@
             "position": "FW",
             "goals": 3,
             "assists": 0,
-            "xg_per90": 0.19,
+            "xg_per90": 0.17,
             "rating": 6.8,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -4443,24 +4443,24 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 40.4,
-        "draw_prob": 26.7,
-        "away_win_prob": 32.9,
+        "home_win_prob": 40.6,
+        "draw_prob": 26.8,
+        "away_win_prob": 32.6,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "에버튼 승",
         "win_confidence": "LOW",
         "predicted_home_goals": 1.44,
-        "predicted_away_goals": 1.28,
+        "predicted_away_goals": 1.27,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 2.72,
+        "predicted_total_goals": 2.71,
         "total_line": 2.5,
         "total_pick": "OVER",
         "total_prob": 50.5,
-        "btts_prob": 55.2,
-        "summary_headline": "에버튼 승 (40.4%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "btts_prob": 55.1,
+        "summary_headline": "에버튼 승 (40.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.44골 vs 선덜랜드 1.28골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.72골로 OVER 확률 50.5%, 양팀 모두 득점할 확률은 55.2%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 에버튼 1.44골 vs 선덜랜드 1.27골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.71골로 OVER 확률 50.5%, 양팀 모두 득점할 확률은 55.1%입니다.",
           "핵심 선수 매치업: 에버튼 티에르노 바리(7골 2도움) vs 선덜랜드 엔조 르 페(3골 1도움)."
         ],
         "factors": [
@@ -4505,7 +4505,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 0.72
+      "total_goal_error": 0.71
     },
     {
       "game": {
@@ -4625,7 +4625,7 @@
             "position": "DF",
             "goals": 3,
             "assists": 1,
-            "xg_per90": 0.15,
+            "xg_per90": 0.14,
             "rating": 6.9,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -4637,7 +4637,7 @@
             "position": "FW",
             "goals": 3,
             "assists": 1,
-            "xg_per90": 0.17,
+            "xg_per90": 0.16,
             "rating": 6.9,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -4731,35 +4731,35 @@
         "key_players": [
           {
             "player_id": "BRE-ESPN-1",
-            "name": "킨 루이스-포터",
+            "name": "이고르 티아고",
             "position": "FW",
-            "goals": 5,
-            "assists": 1,
-            "xg_per90": 0.25,
-            "rating": 7.2,
+            "goals": 4,
+            "assists": 4,
+            "xg_per90": 0.23,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "BRE-ESPN-2",
-            "name": "당고 와타라",
+            "name": "킨 루이스-포터",
             "position": "FW",
-            "goals": 3,
-            "assists": 3,
-            "xg_per90": 0.15,
-            "rating": 7.1,
+            "goals": 5,
+            "assists": 1,
+            "xg_per90": 0.24,
+            "rating": 7.2,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "BRE-ESPN-3",
-            "name": "이고르 티아고",
+            "name": "제이든 앤서니",
             "position": "FW",
             "goals": 3,
-            "assists": 3,
-            "xg_per90": 0.19,
+            "assists": 4,
+            "xg_per90": 0.15,
             "rating": 7.1,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -4787,25 +4787,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 25.3,
+        "home_win_prob": 25.2,
         "draw_prob": 24.7,
-        "away_win_prob": 50.0,
+        "away_win_prob": 50.1,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "브렌트포드 승",
         "win_confidence": "MEDIUM",
         "predicted_home_goals": 1.17,
         "predicted_away_goals": 1.74,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 2.9,
+        "predicted_total_goals": 2.91,
         "total_line": 2.5,
         "total_pick": "OVER",
         "total_prob": 54.7,
         "btts_prob": 56.9,
-        "summary_headline": "브렌트포드 승 (50.0%) · 예상 스코어 1 : 2 · 2.5 OVER",
+        "summary_headline": "브렌트포드 승 (50.1%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 입스위치 1.17골 vs 브렌트포드 1.74골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.90골로 OVER 확률 54.7%, 양팀 모두 득점할 확률은 56.9%입니다.",
-          "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 브렌트포드 킨 루이스-포터(5골 1도움)."
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.91골로 OVER 확률 54.7%, 양팀 모두 득점할 확률은 56.9%입니다.",
+          "핵심 선수 매치업: 입스위치 훌리오 엔시소(2골 3도움) vs 브렌트포드 이고르 티아고(4골 4도움)."
         ],
         "factors": [
           {
@@ -4825,9 +4825,9 @@
           {
             "label": "핵심 공격수/미드필더",
             "home_score": 28.0,
-            "away_score": 58.5,
+            "away_score": 63.4,
             "weight": 0.2,
-            "summary": "훌리오 엔시소(2골) vs 킨 루이스-포터(5골)"
+            "summary": "훌리오 엔시소(2골) vs 이고르 티아고(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -4849,7 +4849,7 @@
       "actual_total_goals": 0,
       "ai_win_correct": false,
       "ai_total_correct": false,
-      "total_goal_error": 2.9
+      "total_goal_error": 2.91
     },
     {
       "game": {
@@ -4955,10 +4955,10 @@
             "player_id": "COV-ESPN-1",
             "name": "잭 루도니",
             "position": "MF",
-            "goals": 4,
+            "goals": 5,
             "assists": 3,
-            "xg_per90": 0.22,
-            "rating": 7.2,
+            "xg_per90": 0.25,
+            "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -4981,7 +4981,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 0,
-            "xg_per90": 0.2,
+            "xg_per90": 0.19,
             "rating": 6.8,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -5077,10 +5077,10 @@
             "player_id": "CHE-ESPN-1",
             "name": "주앙 페드루",
             "position": "FW",
-            "goals": 8,
+            "goals": 9,
             "assists": 3,
             "xg_per90": 0.86,
-            "rating": 7.8,
+            "rating": 7.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -5089,10 +5089,10 @@
             "player_id": "CHE-ESPN-2",
             "name": "모건 로저스",
             "position": "MF",
-            "goals": 6,
-            "assists": 3,
-            "xg_per90": 0.3,
-            "rating": 7.5,
+            "goals": 7,
+            "assists": 4,
+            "xg_per90": 0.33,
+            "rating": 7.7,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -5103,7 +5103,7 @@
             "position": "MF",
             "goals": 4,
             "assists": 4,
-            "xg_per90": 0.2,
+            "xg_per90": 0.19,
             "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -5140,16 +5140,16 @@
         "predicted_home_goals": 1.43,
         "predicted_away_goals": 1.93,
         "predicted_score_text": "1 : 2",
-        "predicted_total_goals": 3.36,
+        "predicted_total_goals": 3.37,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 64.4,
-        "btts_prob": 65.1,
+        "total_prob": 64.6,
+        "btts_prob": 65.2,
         "summary_headline": "첼시 승 (48.6%) · 예상 스코어 1 : 2 · 2.5 OVER",
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 코벤트리 1.43골 vs 첼시 1.93골로 가장 유력한 스코어는 1 : 2입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.36골로 OVER 확률 64.4%, 양팀 모두 득점할 확률은 65.1%입니다.",
-          "핵심 선수 매치업: 코벤트리 잭 루도니(4골 3도움) vs 첼시 주앙 페드루(8골 3도움)."
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.37골로 OVER 확률 64.6%, 양팀 모두 득점할 확률은 65.2%입니다.",
+          "핵심 선수 매치업: 코벤트리 잭 루도니(5골 3도움) vs 첼시 주앙 페드루(9골 3도움)."
         ],
         "factors": [
           {
@@ -5168,10 +5168,10 @@
           },
           {
             "label": "핵심 공격수/미드필더",
-            "home_score": 39.6,
-            "away_score": 88.2,
+            "home_score": 42.1,
+            "away_score": 95.6,
             "weight": 0.2,
-            "summary": "잭 루도니(4골) vs 주앙 페드루(8골)"
+            "summary": "잭 루도니(5골) vs 주앙 페드루(9골)"
           },
           {
             "label": "상대 전적 상성",
@@ -5193,7 +5193,7 @@
       "actual_total_goals": 4,
       "ai_win_correct": true,
       "ai_total_correct": true,
-      "total_goal_error": 0.64
+      "total_goal_error": 0.63
     },
     {
       "game": {
@@ -5301,7 +5301,7 @@
             "position": "FW",
             "goals": 4,
             "assists": 1,
-            "xg_per90": 0.23,
+            "xg_per90": 0.22,
             "rating": 7.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -5475,9 +5475,9 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 19.1,
+        "home_win_prob": 19.0,
         "draw_prob": 24.3,
-        "away_win_prob": 56.6,
+        "away_win_prob": 56.7,
         "predicted_outcome": "AWAY",
         "predicted_outcome_label": "브라이튼 승",
         "win_confidence": "HIGH",
@@ -5488,11 +5488,11 @@
         "total_line": 2.5,
         "total_pick": "UNDER",
         "total_prob": 50.5,
-        "btts_prob": 50.3,
-        "summary_headline": "브라이튼 승 (56.6%) · 예상 스코어 0 : 1 · 2.5 UNDER",
+        "btts_prob": 50.2,
+        "summary_headline": "브라이튼 승 (56.7%) · 예상 스코어 0 : 1 · 2.5 UNDER",
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 풀럼 0.92골 vs 브라이튼 1.78골로 가장 유력한 스코어는 0 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.70골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 50.3%입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.70골로 UNDER 확률 50.5%, 양팀 모두 득점할 확률은 50.2%입니다.",
           "핵심 선수 매치업: 풀럼 호드리구 무니스(4골 1도움) vs 브라이튼 파스칼 그로스(6골 5도움)."
         ],
         "factors": [
@@ -5763,35 +5763,35 @@
         "key_players": [
           {
             "player_id": "LIV-ESPN-1",
-            "name": "알렉산데르 이사크",
-            "position": "FW",
-            "goals": 7,
-            "assists": 0,
-            "xg_per90": 0.38,
-            "rating": 7.4,
+            "name": "플로리안 비르츠",
+            "position": "MF",
+            "goals": 4,
+            "assists": 8,
+            "xg_per90": 0.19,
+            "rating": 7.6,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "LIV-ESPN-2",
-            "name": "플로리안 비르츠",
-            "position": "MF",
-            "goals": 3,
-            "assists": 6,
-            "xg_per90": 0.15,
-            "rating": 7.3,
+            "name": "알렉산데르 이사크",
+            "position": "FW",
+            "goals": 7,
+            "assists": 0,
+            "xg_per90": 0.35,
+            "rating": 7.4,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
           },
           {
             "player_id": "LIV-ESPN-3",
-            "name": "코디 각포",
-            "position": "FW",
+            "name": "Dominik Szoboszlai",
+            "position": "MF",
             "goals": 3,
-            "assists": 3,
-            "xg_per90": 0.26,
+            "assists": 4,
+            "xg_per90": 0.16,
             "rating": 7.1,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -5819,25 +5819,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 38.1,
+        "home_win_prob": 38.3,
         "draw_prob": 28.2,
-        "away_win_prob": 33.7,
+        "away_win_prob": 33.5,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "헐 시티 승",
         "win_confidence": "LOW",
         "predicted_home_goals": 1.3,
-        "predicted_away_goals": 1.2,
+        "predicted_away_goals": 1.19,
         "predicted_score_text": "1 : 0",
-        "predicted_total_goals": 2.5,
+        "predicted_total_goals": 2.49,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 55.1,
-        "btts_prob": 51.0,
-        "summary_headline": "헐 시티 승 (38.1%) · 예상 스코어 1 : 0 · 2.5 UNDER",
+        "total_prob": 55.4,
+        "btts_prob": 50.8,
+        "summary_headline": "헐 시티 승 (38.3%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.30골 vs 리버풀 1.20골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.50골로 UNDER 확률 55.1%, 양팀 모두 득점할 확률은 51.0%입니다.",
-          "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 리버풀 알렉산데르 이사크(7골 0도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 헐 시티 1.30골 vs 리버풀 1.19골로 가장 유력한 스코어는 1 : 0입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.49골로 UNDER 확률 55.4%, 양팀 모두 득점할 확률은 50.8%입니다.",
+          "핵심 선수 매치업: 헐 시티 올리버 맥버니(7골 3도움) vs 리버풀 플로리안 비르츠(4골 8도움)."
         ],
         "factors": [
           {
@@ -5857,9 +5857,9 @@
           {
             "label": "핵심 공격수/미드필더",
             "home_score": 54.6,
-            "away_score": 68.4,
+            "away_score": 75.8,
             "weight": 0.2,
-            "summary": "올리버 맥버니(7골) vs 알렉산데르 이사크(7골)"
+            "summary": "올리버 맥버니(7골) vs 플로리안 비르츠(4골)"
           },
           {
             "label": "상대 전적 상성",
@@ -5881,7 +5881,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 0.5
+      "total_goal_error": 0.49
     },
     {
       "game": {
@@ -5987,10 +5987,10 @@
             "player_id": "NEW-ESPN-1",
             "name": "하비 반스",
             "position": "MF",
-            "goals": 8,
+            "goals": 10,
             "assists": 3,
-            "xg_per90": 0.4,
-            "rating": 7.8,
+            "xg_per90": 0.48,
+            "rating": 8.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -6001,7 +6001,7 @@
             "position": "MF",
             "goals": 2,
             "assists": 4,
-            "xg_per90": 0.11,
+            "xg_per90": 0.1,
             "rating": 7.0,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -6013,7 +6013,7 @@
             "position": "FW",
             "goals": 3,
             "assists": 0,
-            "xg_per90": 0.26,
+            "xg_per90": 0.24,
             "rating": 6.8,
             "form_trend": "STEADY",
             "status": "ACTIVE",
@@ -6163,25 +6163,25 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 46.3,
-        "draw_prob": 23.6,
-        "away_win_prob": 30.1,
+        "home_win_prob": 46.5,
+        "draw_prob": 23.5,
+        "away_win_prob": 30.0,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "뉴캐슬 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.84,
+        "predicted_home_goals": 1.85,
         "predicted_away_goals": 1.45,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 3.29,
+        "predicted_total_goals": 3.3,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 63.0,
-        "btts_prob": 64.4,
-        "summary_headline": "뉴캐슬 승 (46.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 63.1,
+        "btts_prob": 64.5,
+        "summary_headline": "뉴캐슬 승 (46.5%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.84골 vs 맨시티 1.45골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.29골로 OVER 확률 63.0%, 양팀 모두 득점할 확률은 64.4%입니다.",
-          "핵심 선수 매치업: 뉴캐슬 하비 반스(8골 3도움) vs 맨시티 엘링 홀란드(16골 1도움)."
+          "포아송 기대득점(xG) 시뮬레이션: 뉴캐슬 1.85골 vs 맨시티 1.45골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 3.30골로 OVER 확률 63.1%, 양팀 모두 득점할 확률은 64.5%입니다.",
+          "핵심 선수 매치업: 뉴캐슬 하비 반스(10골 3도움) vs 맨시티 엘링 홀란드(16골 1도움)."
         ],
         "factors": [
           {
@@ -6200,10 +6200,10 @@
           },
           {
             "label": "핵심 공격수/미드필더",
-            "home_score": 57.0,
+            "home_score": 61.9,
             "away_score": 93.1,
             "weight": 0.2,
-            "summary": "하비 반스(8골) vs 엘링 홀란드(16골)"
+            "summary": "하비 반스(10골) vs 엘링 홀란드(16골)"
           },
           {
             "label": "상대 전적 상성",
@@ -6225,7 +6225,7 @@
       "actual_total_goals": 3,
       "ai_win_correct": false,
       "ai_total_correct": true,
-      "total_goal_error": 0.29
+      "total_goal_error": 0.3
     },
     {
       "game": {
@@ -6455,7 +6455,7 @@
             "position": "FW",
             "goals": 6,
             "assists": 5,
-            "xg_per90": 0.3,
+            "xg_per90": 0.29,
             "rating": 7.6,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -6467,7 +6467,7 @@
             "position": "MF",
             "goals": 6,
             "assists": 1,
-            "xg_per90": 0.3,
+            "xg_per90": 0.29,
             "rating": 7.3,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -6477,10 +6477,10 @@
             "player_id": "BOU-ESPN-3",
             "name": "저스틴 클라위버르트",
             "position": "FW",
-            "goals": 3,
+            "goals": 4,
             "assists": 3,
-            "xg_per90": 0.19,
-            "rating": 7.1,
+            "xg_per90": 0.23,
+            "rating": 7.2,
             "form_trend": "HOT",
             "status": "ACTIVE",
             "status_reason": null
@@ -6519,12 +6519,12 @@
         "predicted_total_goals": 2.61,
         "total_line": 2.5,
         "total_pick": "UNDER",
-        "total_prob": 52.4,
+        "total_prob": 52.3,
         "btts_prob": 53.1,
         "summary_headline": "토트넘 승 (40.2%) · 예상 스코어 1 : 0 · 2.5 UNDER",
         "deep_insights": [
           "포아송 기대득점(xG) 시뮬레이션: 토트넘 1.39골 vs 본머스 1.22골로 가장 유력한 스코어는 1 : 0입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.61골로 UNDER 확률 52.4%, 양팀 모두 득점할 확률은 53.1%입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.61골로 UNDER 확률 52.3%, 양팀 모두 득점할 확률은 53.1%입니다.",
           "핵심 선수 매치업: 토트넘 제임스 매디슨(5골 0도움) vs 본머스 에바니우송(6골 5도움)."
         ],
         "factors": [
@@ -6545,7 +6545,7 @@
           {
             "label": "핵심 공격수/미드필더",
             "home_score": 37.1,
-            "away_score": 73.3,
+            "away_score": 75.8,
             "weight": 0.2,
             "summary": "제임스 매디슨(5골) vs 에바니우송(6골)"
           },
@@ -6677,7 +6677,7 @@
             "position": "FW",
             "goals": 10,
             "assists": 1,
-            "xg_per90": 0.53,
+            "xg_per90": 0.5,
             "rating": 7.9,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -6689,7 +6689,7 @@
             "position": "FW",
             "goals": 8,
             "assists": 0,
-            "xg_per90": 0.46,
+            "xg_per90": 0.43,
             "rating": 7.5,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -6701,7 +6701,7 @@
             "position": "MF",
             "goals": 3,
             "assists": 8,
-            "xg_per90": 0.19,
+            "xg_per90": 0.17,
             "rating": 7.5,
             "form_trend": "HOT",
             "status": "ACTIVE",
@@ -6851,24 +6851,24 @@
         ]
       },
       "prediction": {
-        "home_win_prob": 46.6,
-        "draw_prob": 25.4,
-        "away_win_prob": 28.0,
+        "home_win_prob": 46.3,
+        "draw_prob": 25.5,
+        "away_win_prob": 28.2,
         "predicted_outcome": "HOME",
         "predicted_outcome_label": "빌라 승",
         "win_confidence": "MEDIUM",
-        "predicted_home_goals": 1.64,
+        "predicted_home_goals": 1.63,
         "predicted_away_goals": 1.22,
         "predicted_score_text": "2 : 1",
-        "predicted_total_goals": 2.86,
+        "predicted_total_goals": 2.84,
         "total_line": 2.5,
         "total_pick": "OVER",
-        "total_prob": 53.6,
-        "btts_prob": 56.8,
-        "summary_headline": "빌라 승 (46.6%) · 예상 스코어 2 : 1 · 2.5 OVER",
+        "total_prob": 53.3,
+        "btts_prob": 56.7,
+        "summary_headline": "빌라 승 (46.3%) · 예상 스코어 2 : 1 · 2.5 OVER",
         "deep_insights": [
-          "포아송 기대득점(xG) 시뮬레이션: 빌라 1.64골 vs 리즈 1.22골로 가장 유력한 스코어는 2 : 1입니다.",
-          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.86골로 OVER 확률 53.6%, 양팀 모두 득점할 확률은 56.8%입니다.",
+          "포아송 기대득점(xG) 시뮬레이션: 빌라 1.63골 vs 리즈 1.22골로 가장 유력한 스코어는 2 : 1입니다.",
+          "총득점(2.5골) & 양팀 득점(BTTS): 예상 합계 2.84골로 OVER 확률 53.3%, 양팀 모두 득점할 확률은 56.7%입니다.",
           "핵심 선수 매치업: 빌라 니콜라 잭슨(10골 1도움) vs 리즈 도미닉 칼버트-르윈(10골 2도움)."
         ],
         "factors": [
@@ -6913,7 +6913,7 @@
       "actual_total_goals": 2,
       "ai_win_correct": true,
       "ai_total_correct": false,
-      "total_goal_error": 0.86
+      "total_goal_error": 0.84
     }
   ]
 }
