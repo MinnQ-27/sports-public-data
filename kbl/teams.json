@@ -352,11 +352,11 @@
     "home_losses": 4,
     "away_wins": 7,
     "away_losses": 6,
-    "avg_scored": 85.8,
-    "avg_conceded": 78.9,
+    "avg_scored": 85.7,
+    "avg_conceded": 78.0,
     "pace": 69.9,
-    "off_rating": 122.7,
-    "def_rating": 112.9,
+    "off_rating": 122.6,
+    "def_rating": 111.6,
     "streak": "3연승",
     "recent_games": [
       {
@@ -842,11 +842,11 @@
     "home_losses": 5,
     "away_wins": 5,
     "away_losses": 8,
-    "avg_scored": 82.3,
-    "avg_conceded": 80.7,
+    "avg_scored": 81.7,
+    "avg_conceded": 80.1,
     "pace": 75.1,
-    "off_rating": 109.6,
-    "def_rating": 107.5,
+    "off_rating": 108.8,
+    "def_rating": 106.7,
     "streak": "1패",
     "recent_games": [
       {
